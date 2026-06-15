@@ -2,7 +2,7 @@
 ### A Tale of Betrayal and Vengeance
 
 <p align="center">
-  <img src="assets/revenant-banner.gif" width="800">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXZwNWczeGlrNjZsN2huaWt4cjBrem96NXdtcWhtNnRiZDg0N2V5bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TRebCjNbc4dIA/giphy.gif" width="800">
 </p>
 
 > "When the kingdom fell, vengeance became his only path."
