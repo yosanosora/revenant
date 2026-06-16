@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: e7810b965b75bb54ebb84aa6d165b5c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5778600454793302751
+    second: captain_knight_attack2_0
+  - first:
+      213: 2396258163115858203
+    second: captain_knight_attack2_1
+  - first:
+      213: 1408275395798972682
+    second: captain_knight_attack2_2
+  - first:
+      213: 5997693903876156011
+    second: captain_knight_attack2_3
+  - first:
+      213: 3713227436397590317
+    second: captain_knight_attack2_4
+  - first:
+      213: 6724326081106483931
+    second: captain_knight_attack2_5
+  - first:
+      213: 2835210013099797751
+    second: captain_knight_attack2_6
+  - first:
+      213: 3748357338793047440
+    second: captain_knight_attack2_7
+  - first:
+      213: 5412481185294016606
+    second: captain_knight_attack2_8
+  - first:
+      213: -5490075320849898199
+    second: captain_knight_attack2_9
+  - first:
+      213: 8429006733891570345
+    second: captain_knight_attack2_10
+  - first:
+      213: -6291420270494375201
+    second: captain_knight_attack2_11
+  - first:
+      213: 422745302129923493
+    second: captain_knight_attack2_12
+  - first:
+      213: 7914132142466309561
+    second: captain_knight_attack2_13
+  - first:
+      213: -5538807356131751046
+    second: captain_knight_attack2_14
+  - first:
+      213: 8442396848591226077
+    second: captain_knight_attack2_15
+  - first:
+      213: -6075756218959742266
+    second: captain_knight_attack2_16
+  - first:
+      213: -795496607863041651
+    second: captain_knight_attack2_17
+  - first:
+      213: -3043501826446063799
+    second: captain_knight_attack2_18
+  - first:
+      213: -6700379135977730561
+    second: captain_knight_attack2_19
+  - first:
+      213: -3717059919260040423
+    second: captain_knight_attack2_20
+  - first:
+      213: -880543216520312136
+    second: captain_knight_attack2_21
+  - first:
+      213: -1539084478710162825
+    second: captain_knight_attack2_22
+  - first:
+      213: 9143486327533701614
+    second: captain_knight_attack2_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: captain_knight_attack2_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 639
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd29dde4f76b13050800000000000000
+      internalID: 5778600454793302751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_1
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 639
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1996aa7a18314120800000000000000
+      internalID: 2396258163115858203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_2
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 639
+        width: 83
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a093588d2033b8310800000000000000
+      internalID: 1408275395798972682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_3
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 639
+        width: 68
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a601414d61c3350800000000000000
+      internalID: 5997693903876156011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_4
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 639
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2776bc0ea8088330800000000000000
+      internalID: 3713227436397590317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_5
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 640
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda1f3a91fa915d50800000000000000
+      internalID: 6724326081106483931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_6
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 447
+        width: 43
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fca17e3c70b85720800000000000000
+      internalID: 2835210013099797751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_7
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 447
+        width: 66
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095fcf5d327d40430800000000000000
+      internalID: 3748357338793047440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_8
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 447
+        width: 96
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e506fe226fefc1b40800000000000000
+      internalID: 5412481185294016606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_9
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 447
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9256a9655955fc3b0800000000000000
+      internalID: -5490075320849898199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_10
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 447
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa8bf637f8d9f470800000000000000
+      internalID: 8429006733891570345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_11
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 447
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2ad7ce89260b8a0800000000000000
+      internalID: -6291420270494375201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_12
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 256
+        width: 75
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a55bebcc94edd500800000000000000
+      internalID: 422745302129923493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 256
+        width: 81
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd9431b045a4dd60800000000000000
+      internalID: 7914132142466309561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_14
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 256
+        width: 87
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b42723e043223b0800000000000000
+      internalID: -5538807356131751046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_15
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 253
+        width: 80
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4482d343b692570800000000000000
+      internalID: 8442396848591226077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_16
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 255
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cab80bd8e39eaba0800000000000000
+      internalID: -6075756218959742266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_17
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 254
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d819b44cc04d5f4f0800000000000000
+      internalID: -795496607863041651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_18
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 63
+        width: 101
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9470e69c63f43c5d0800000000000000
+      internalID: -3043501826446063799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_19
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 63
+        width: 102
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdcb9b0da87303a0800000000000000
+      internalID: -6700379135977730561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_20
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 63
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913c9af72b95a6cc0800000000000000
+      internalID: -3717059919260040423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_21
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 63
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba4de12c9ea7c3f0800000000000000
+      internalID: -880543216520312136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_22
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 63
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ad92f22d214aae0800000000000000
+      internalID: -1539084478710162825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: captain_knight_attack2_23
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 63
+        width: 63
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee98941ee5034ee70800000000000000
+      internalID: 9143486327533701614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      captain_knight_attack2_0: 5778600454793302751
+      captain_knight_attack2_1: 2396258163115858203
+      captain_knight_attack2_10: 8429006733891570345
+      captain_knight_attack2_11: -6291420270494375201
+      captain_knight_attack2_12: 422745302129923493
+      captain_knight_attack2_13: 7914132142466309561
+      captain_knight_attack2_14: -5538807356131751046
+      captain_knight_attack2_15: 8442396848591226077
+      captain_knight_attack2_16: -6075756218959742266
+      captain_knight_attack2_17: -795496607863041651
+      captain_knight_attack2_18: -3043501826446063799
+      captain_knight_attack2_19: -6700379135977730561
+      captain_knight_attack2_2: 1408275395798972682
+      captain_knight_attack2_20: -3717059919260040423
+      captain_knight_attack2_21: -880543216520312136
+      captain_knight_attack2_22: -1539084478710162825
+      captain_knight_attack2_23: 9143486327533701614
+      captain_knight_attack2_3: 5997693903876156011
+      captain_knight_attack2_4: 3713227436397590317
+      captain_knight_attack2_5: 6724326081106483931
+      captain_knight_attack2_6: 2835210013099797751
+      captain_knight_attack2_7: 3748357338793047440
+      captain_knight_attack2_8: 5412481185294016606
+      captain_knight_attack2_9: -5490075320849898199
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

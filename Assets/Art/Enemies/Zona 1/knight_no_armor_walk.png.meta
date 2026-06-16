@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 5196fea688467c54b94f730da71f80e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2114623315031903693
+    second: knight_no_armor_walk_0
+  - first:
+      213: -8156606808993696332
+    second: knight_no_armor_walk_1
+  - first:
+      213: -7363716235627632304
+    second: knight_no_armor_walk_2
+  - first:
+      213: -7692180476195839421
+    second: knight_no_armor_walk_3
+  - first:
+      213: 6082777444172374479
+    second: knight_no_armor_walk_4
+  - first:
+      213: 3351025106547977795
+    second: knight_no_armor_walk_5
+  - first:
+      213: 1398428781506812806
+    second: knight_no_armor_walk_6
+  - first:
+      213: -3453955462047327766
+    second: knight_no_armor_walk_7
+  - first:
+      213: -99945767752476195
+    second: knight_no_armor_walk_8
+  - first:
+      213: -7031315670602398472
+    second: knight_no_armor_walk_9
+  - first:
+      213: -1671912792644281832
+    second: knight_no_armor_walk_10
+  - first:
+      213: 2776202781985432586
+    second: knight_no_armor_walk_11
+  - first:
+      213: -5977739332811386843
+    second: knight_no_armor_walk_12
+  - first:
+      213: -3285139520555915034
+    second: knight_no_armor_walk_13
+  - first:
+      213: 1980445087404233027
+    second: knight_no_armor_walk_14
+  - first:
+      213: -4536560211412678059
+    second: knight_no_armor_walk_15
+  - first:
+      213: -8478750342545705080
+    second: knight_no_armor_walk_16
+  - first:
+      213: -175492804960099383
+    second: knight_no_armor_walk_17
+  - first:
+      213: 911930297924138254
+    second: knight_no_armor_walk_18
+  - first:
+      213: -782958181198176439
+    second: knight_no_armor_walk_19
+  - first:
+      213: 4222733339205738970
+    second: knight_no_armor_walk_20
+  - first:
+      213: 990421054704640207
+    second: knight_no_armor_walk_21
+  - first:
+      213: -4940608638337169756
+    second: knight_no_armor_walk_22
+  - first:
+      213: 8796923395522978365
+    second: knight_no_armor_walk_23
+  - first:
+      213: 8834398899186054541
+    second: knight_no_armor_walk_24
+  - first:
+      213: -8914491334055027576
+    second: knight_no_armor_walk_25
+  - first:
+      213: 7560003941537429758
+    second: knight_no_armor_walk_26
+  - first:
+      213: 6214980147389091245
+    second: knight_no_armor_walk_27
+  - first:
+      213: 3126000965090985502
+    second: knight_no_armor_walk_28
+  - first:
+      213: -8951343747116443997
+    second: knight_no_armor_walk_29
+  - first:
+      213: -7341588591062199295
+    second: knight_no_armor_walk_30
+  - first:
+      213: -1052914617654503668
+    second: knight_no_armor_walk_31
+  - first:
+      213: 1300097428497529911
+    second: knight_no_armor_walk_32
+  - first:
+      213: 4968944165490004122
+    second: knight_no_armor_walk_33
+  - first:
+      213: 1250677460475121710
+    second: knight_no_armor_walk_34
+  - first:
+      213: 1580131262430864922
+    second: knight_no_armor_walk_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_no_armor_walk_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 193
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd4c3683b6a85d10800000000000000
+      internalID: 2114623315031903693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 194
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5f561a259edce80800000000000000
+      internalID: -8156606808993696332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 193
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05963ac2913dec990800000000000000
+      internalID: -7363716235627632304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 192
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342e620ac92ef3590800000000000000
+      internalID: -7692180476195839421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 193
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc127a78bdd5a6450800000000000000
+      internalID: 6082777444172374479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 194
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e2535749b318e20800000000000000
+      internalID: 3351025106547977795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 193
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b556d4197386310800000000000000
+      internalID: 1398428781506812806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_7
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 192
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae916ae9ec51110d0800000000000000
+      internalID: -3453955462047327766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 193
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd95f409adbec9ef0800000000000000
+      internalID: -99945767752476195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_9
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 129
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f44b1ea6afbb6e90800000000000000
+      internalID: -7031315670602398472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_10
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 129
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a910b5c2c2cc8e0800000000000000
+      internalID: -1671912792644281832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_11
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 128
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0461b4a8bd078620800000000000000
+      internalID: 2776202781985432586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_12
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 130
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52095eb8fbdca0da0800000000000000
+      internalID: -5977739332811386843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 129
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8eaafe207d862d0800000000000000
+      internalID: -3285139520555915034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_14
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 129
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34195eb6054fb7b10800000000000000
+      internalID: 1980445087404233027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 129
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a83900686ea01c0800000000000000
+      internalID: -4536560211412678059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_16
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 129
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887775d5c7d655a80800000000000000
+      internalID: -8478750342545705080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_17
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 129
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c367b34936809df0800000000000000
+      internalID: -175492804960099383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 65
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e053fab36c3d7ac00800000000000000
+      internalID: 911930297924138254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 65
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f52b7beaf5225f0800000000000000
+      internalID: -782958181198176439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_20
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1ae8859992a9a30800000000000000
+      internalID: 4222733339205738970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_21
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 64
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0ecb7a3beaebd00800000000000000
+      internalID: 990421054704640207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 64
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6cfa1be9e6f6bb0800000000000000
+      internalID: -4940608638337169756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_23
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 65
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32687a5833f41a70800000000000000
+      internalID: 8796923395522978365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_24
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85361efdf61a9a70800000000000000
+      internalID: 8834398899186054541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_25
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 64
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c1a58dc5d594480800000000000000
+      internalID: -8914491334055027576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_26
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 64
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef834ebb7878ae860800000000000000
+      internalID: 7560003941537429758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_27
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad4b33048b004650800000000000000
+      internalID: 6214980147389091245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16c6c3c059c16b20800000000000000
+      internalID: 3126000965090985502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_29
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6d5bac94076c380800000000000000
+      internalID: -8951343747116443997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_30
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 2
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1045da6e2107d1a90800000000000000
+      internalID: -7341588591062199295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_31
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0713ebdbbb4361f0800000000000000
+      internalID: -1052914617654503668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_32
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c7ef619bfda0210800000000000000
+      internalID: 1300097428497529911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_33
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9018c4546c35f440800000000000000
+      internalID: 4968944165490004122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_34
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e201530268c4b5110800000000000000
+      internalID: 1250677460475121710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_no_armor_walk_35
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a166ea3e201cde510800000000000000
+      internalID: 1580131262430864922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_no_armor_walk_0: 2114623315031903693
+      knight_no_armor_walk_1: -8156606808993696332
+      knight_no_armor_walk_10: -1671912792644281832
+      knight_no_armor_walk_11: 2776202781985432586
+      knight_no_armor_walk_12: -5977739332811386843
+      knight_no_armor_walk_13: -3285139520555915034
+      knight_no_armor_walk_14: 1980445087404233027
+      knight_no_armor_walk_15: -4536560211412678059
+      knight_no_armor_walk_16: -8478750342545705080
+      knight_no_armor_walk_17: -175492804960099383
+      knight_no_armor_walk_18: 911930297924138254
+      knight_no_armor_walk_19: -782958181198176439
+      knight_no_armor_walk_2: -7363716235627632304
+      knight_no_armor_walk_20: 4222733339205738970
+      knight_no_armor_walk_21: 990421054704640207
+      knight_no_armor_walk_22: -4940608638337169756
+      knight_no_armor_walk_23: 8796923395522978365
+      knight_no_armor_walk_24: 8834398899186054541
+      knight_no_armor_walk_25: -8914491334055027576
+      knight_no_armor_walk_26: 7560003941537429758
+      knight_no_armor_walk_27: 6214980147389091245
+      knight_no_armor_walk_28: 3126000965090985502
+      knight_no_armor_walk_29: -8951343747116443997
+      knight_no_armor_walk_3: -7692180476195839421
+      knight_no_armor_walk_30: -7341588591062199295
+      knight_no_armor_walk_31: -1052914617654503668
+      knight_no_armor_walk_32: 1300097428497529911
+      knight_no_armor_walk_33: 4968944165490004122
+      knight_no_armor_walk_34: 1250677460475121710
+      knight_no_armor_walk_35: 1580131262430864922
+      knight_no_armor_walk_4: 6082777444172374479
+      knight_no_armor_walk_5: 3351025106547977795
+      knight_no_armor_walk_6: 1398428781506812806
+      knight_no_armor_walk_7: -3453955462047327766
+      knight_no_armor_walk_8: -99945767752476195
+      knight_no_armor_walk_9: -7031315670602398472
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
