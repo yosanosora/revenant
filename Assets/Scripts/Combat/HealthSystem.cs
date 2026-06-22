@@ -50,8 +50,6 @@ public class HealthSystem : MonoBehaviour
 
             Combat combat = GetComponent<Combat>();
             if (combat != null) combat.enabled = false;
-
-            // Panggil sistem Game Over
         }
         else
         {

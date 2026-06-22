@@ -21,6 +21,16 @@ public class PlayerController : MonoBehaviour
     [Header("State")]
     public bool hasWeapon = false;
 
+    [Header("Attack")]
+    public float attackCooldown = 0.5f;
+    private float lastAttackTime;
+    private bool isAttacking = false;
+
+    [Header("Combat Hitbox")]
+    public Transform attackPoint;
+    public Vector2 attackBoxSize = new Vector2(2f, 1.5f);
+    public LayerMask enemyLayer;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -44,6 +54,22 @@ public class PlayerController : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
         }
 
+        if (Input.GetMouseButtonDown(0) && !isAttacking && hasWeapon)
+        {
+            TryAttack();
+        }
+
+        if (isAttacking)
+        {
+            anim.SetFloat("speed", 0);
+            return;
+        }
+
+        if (!isAttacking)
+        {
+            anim.SetFloat("speed", Mathf.Abs(moveInput));
+        }
+
         anim.SetFloat("speed", Mathf.Abs(moveInput));
         anim.SetBool("isGrounded", isGrounded);
         anim.SetFloat("yVelocity", rb.linearVelocity.y);
@@ -51,6 +77,12 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (isAttacking)
+        {
+            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            return;
+        }
+
         rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
     }
 
@@ -60,9 +92,50 @@ public class PlayerController : MonoBehaviour
         UpdateAnimationState();
     }
 
+    void TryAttack()
+    {
+        if (Time.time < lastAttackTime + attackCooldown) return;
+
+        lastAttackTime = Time.time;
+        isAttacking = true;
+
+        anim.SetTrigger("Attack");
+    }
+
+    public void EndAttack()
+    {
+        isAttacking = false;
+        anim.ResetTrigger("Attack");
+    }
+
     void UpdateAnimationState()
     {
         anim.SetBool("hasWeapon", hasWeapon);
+    }
+
+    public void DealDamage()
+    {
+       if (attackPoint == null) return;
+       Collider2D[] hitEnemies = Physics2D.OverlapBoxAll(attackPoint.position, attackBoxSize, 0f, enemyLayer);
+
+        foreach (Collider2D enemy in hitEnemies)
+        {
+            HealthSystem enemyHealth = enemy.GetComponent<HealthSystem>();
+            
+            if (enemyHealth != null && enemyHealth.currentHP > 0)
+            {
+                GetComponent<Combat>().AttackTarget(enemyHealth);
+
+                if (enemyHealth.currentHP <= 0)
+                {
+                    EnemyXP enemyXP = enemy.GetComponent<EnemyXP>();
+                    if (enemyXP != null)
+                    {
+                        GetComponent<PlayerLevel>().GainXP(enemyXP.GetXP());
+                    }
+                }
+            }
+        }
     }
 
     void OnDrawGizmosSelected()
@@ -71,6 +144,12 @@ public class PlayerController : MonoBehaviour
         {
             Gizmos.color = Color.green;
             Gizmos.DrawWireSphere(groundCheck.position, groundRadius);
+        }
+        
+        if (attackPoint != null)
+        {
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireCube(attackPoint.position, attackBoxSize);
         }
     }
 }
