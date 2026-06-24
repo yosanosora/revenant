@@ -42,19 +42,19 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: Background
-    uniqueID: 2964311791
+    uniqueID: 2402808761
     locked: 0
-  - name: Decoration
-    uniqueID: 292190075
+  - name: Decor
+    uniqueID: 3544075395
     locked: 0
   - name: Ground
-    uniqueID: 287097111
+    uniqueID: 361550687
     locked: 0
   - name: Player
-    uniqueID: 980821219
+    uniqueID: 1736587849
     locked: 0
   - name: Foreground
-    uniqueID: 2809236751
+    uniqueID: 2201706947
     locked: 0
   m_RenderingLayers:
   - Default
