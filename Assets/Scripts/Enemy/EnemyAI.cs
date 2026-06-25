@@ -29,9 +29,6 @@ public class EnemyAI : MonoBehaviour
         anim = GetComponent<Animator>();
         combat = GetComponent<Combat>();
         health = GetComponent<HealthSystem>();
-
-        if (target != null)
-            targetHealth = target.GetComponent<HealthSystem>();
     }
 
     void Update()
@@ -40,6 +37,16 @@ public class EnemyAI : MonoBehaviour
         {
             ChangeState(EnemyState.Dead);
             return;
+        }
+
+        if (target == null)
+        {
+            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+            if (playerObj != null)
+            {
+                target = playerObj.transform;
+                targetHealth = target.GetComponent<HealthSystem>();
+            }
         }
 
         if (target == null || (targetHealth != null && targetHealth.currentHP <= 0))

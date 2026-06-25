@@ -118,19 +118,19 @@ TextureImporter:
       name: skeleton_hurt_0
       rect:
         serializedVersion: 2
-        x: 17
-        y: 2
-        width: 30
-        height: 47
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d90890482ab5d7740800000000000000
+      spriteID: 5e03658d18c60df40833ae5100c95719
       internalID: 5151374302339760285
       vertices: []
       indices: 
@@ -140,19 +140,19 @@ TextureImporter:
       name: skeleton_hurt_1
       rect:
         serializedVersion: 2
-        x: 82
-        y: 2
-        width: 31
-        height: 46
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9da8fdeb01092e4c0800000000000000
+      spriteID: cbe3ead3d3611144084078ef19fcf36f
       internalID: -4259683895942870311
       vertices: []
       indices: 
@@ -162,19 +162,19 @@ TextureImporter:
       name: skeleton_hurt_2
       rect:
         serializedVersion: 2
-        x: 147
-        y: 2
-        width: 31
-        height: 39
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 972bfe5770b101250800000000000000
+      spriteID: a036ed30dda004648a590806997e5fd7
       internalID: 5913256029594825337
       vertices: []
       indices: 
@@ -184,19 +184,19 @@ TextureImporter:
       name: skeleton_hurt_3
       rect:
         serializedVersion: 2
-        x: 211
-        y: 3
-        width: 30
-        height: 34
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1abb059014fc09830800000000000000
+      spriteID: f23e764673f220940b1117a21e091c3e
       internalID: 4075985541006408609
       vertices: []
       indices: 
@@ -206,19 +206,19 @@ TextureImporter:
       name: skeleton_hurt_4
       rect:
         serializedVersion: 2
-        x: 275
+        x: 256
         y: 0
-        width: 31
-        height: 31
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4591a45c8a84e2bb0800000000000000
+      spriteID: e98a916933f2dec4790d8506aa0917be
       internalID: -4958946249986664108
       vertices: []
       indices: 
@@ -228,19 +228,19 @@ TextureImporter:
       name: skeleton_hurt_5
       rect:
         serializedVersion: 2
-        x: 338
-        y: 1
-        width: 34
-        height: 35
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: beaf9210c3c9addc0800000000000000
+      spriteID: 508a3bda584923e4280ae7f7f0c3e9e1
       internalID: -3613403969479902485
       vertices: []
       indices: 

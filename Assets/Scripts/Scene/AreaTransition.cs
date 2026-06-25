@@ -15,21 +15,27 @@ public class AreaTransition : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            StartCoroutine(Transition());
+            StartCoroutine(Transition(other.gameObject));
         }
     }
 
-    IEnumerator Transition()
+    IEnumerator Transition(GameObject player)
     {
+        Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
+        if (rb != null) rb.linearVelocity = Vector2.zero;
+
+        MonoBehaviour playerMoveScript = (MonoBehaviour)player.GetComponent("PlayerController");
+        if (playerMoveScript != null) playerMoveScript.enabled = false;
+
         yield return StartCoroutine(Fade(1));
 
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
         player.transform.position = playerSpawnPoint.position;
-
         cam.minX = newMinX;
         cam.maxX = newMaxX;
 
         yield return StartCoroutine(Fade(0));
+
+        if (playerMoveScript != null) playerMoveScript.enabled = true;
     }
 
     IEnumerator Fade(float target)
