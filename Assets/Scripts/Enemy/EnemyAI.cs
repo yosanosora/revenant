@@ -98,10 +98,28 @@ public class EnemyAI : MonoBehaviour
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
         }
 
-        if (currentState == EnemyState.Idle || currentState == EnemyState.Dead)
+        if (currentState == EnemyState.Dead)
+        {
+            isAttacking = false;
+            anim.SetBool("isMoving", false);
+            anim.ResetTrigger("Attack");
+            rb.linearVelocity = Vector2.zero;
+            this.enabled = false;
+        }
+        else if (currentState == EnemyState.Idle)
         {
             anim.ResetTrigger("Attack");
         }
+    }
+
+    void FaceTarget()
+    {
+        if (target == null) return;
+        Vector2 direction = (target.position - transform.position).normalized;
+        if (direction.x > 0.01f)
+            transform.localScale = new Vector3(1, 1, 1);
+        else if (direction.x < -0.01f)
+            transform.localScale = new Vector3(-1, 1, 1);
     }
 
     void MoveToTarget()
@@ -111,14 +129,13 @@ public class EnemyAI : MonoBehaviour
         Vector2 direction = (target.position - transform.position).normalized;
         rb.linearVelocity = new Vector2(direction.x * moveSpeed, rb.linearVelocity.y);
 
-        if (direction.x > 0.01f)
-            transform.localScale = new Vector3(1, 1, 1);
-        else if (direction.x < -0.01f)
-            transform.localScale = new Vector3(-1, 1, 1);
+        FaceTarget();
     }
 
     void TryAttack()
     {
+        FaceTarget();
+
         if (Time.time >= lastAttackTime + attackCooldown)
         {
             lastAttackTime = Time.time;

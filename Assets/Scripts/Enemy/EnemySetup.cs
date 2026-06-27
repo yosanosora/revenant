@@ -25,6 +25,7 @@ public class EnemySetup : MonoBehaviour
     {
         stats = new Stats();
 
+        stats.name = data.enemyName;
         stats.baseHP = data.baseHP;
         stats.baseAttack = data.baseAttack;
         stats.baseDefense = data.baseDefense;

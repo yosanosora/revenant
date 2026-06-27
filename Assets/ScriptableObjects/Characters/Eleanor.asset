@@ -12,7 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81ed92c534ab1424f835825c87d91b0b, type: 3}
   m_Name: Eleanor
   m_EditorClassIdentifier: 
+  characterName: Eleanor
   baseHP: 130
+  baseMana: 45
   baseAttack: 25
   baseDefense: 9
   baseSpeed: 5

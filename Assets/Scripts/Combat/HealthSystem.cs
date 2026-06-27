@@ -6,6 +6,9 @@ public class HealthSystem : MonoBehaviour
     public float currentHP;
     private bool isDead = false;
 
+    [Header("VFX")]
+    public Transform vfxSpawnPoint;
+
      public void Init(Stats s)
     {
         stats = s;
@@ -13,7 +16,7 @@ public class HealthSystem : MonoBehaviour
         isDead = false;
     }
 
-    float GetMaxHP()
+    public float GetMaxHP()
     {
         return stats.baseHP + (stats.level * 10f);
     }
@@ -23,20 +26,34 @@ public class HealthSystem : MonoBehaviour
         return stats.baseDefense + (stats.level * 1.5f);
     }
 
-    public void TakeDamage(float dmg)
+    public bool TakeDamage(float dmg)
     {
-        if (isDead) return;
+        if (isDead) return false;
         currentHP -= dmg;
+
+        if (VFXManager.instance != null)
+        {
+            Vector3 spawnPos = (vfxSpawnPoint != null) ? vfxSpawnPoint.position : transform.position;
+            VFXManager.instance.PlayHitVFX(spawnPos);
+        }
 
         if (currentHP <= 0)
         {
             Die();
+            return true;
         }
+        return false;
     }
 
     void Die()
     {
         isDead = true; 
+
+        if (VFXManager.instance != null)
+        {
+            Vector3 spawnPos = (vfxSpawnPoint != null) ? vfxSpawnPoint.position : transform.position;
+            VFXManager.instance.PlayDeathVFX(spawnPos);
+        } 
 
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
         if (rb != null) rb.linearVelocity = Vector2.zero;
@@ -53,7 +70,7 @@ public class HealthSystem : MonoBehaviour
         }
         else
         {
-            Destroy(gameObject, 2f);
+            Destroy(gameObject, 1.5f);
         }
     }
 }

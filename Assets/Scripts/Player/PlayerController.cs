@@ -3,12 +3,12 @@ using UnityEngine;
 public class PlayerController : MonoBehaviour
 {
     [Header("Movement")]
-    public float moveSpeed = 5f;
+    public float moveSpeed = 4f;
     private Rigidbody2D rb;
     private float moveInput;
 
     [Header("Jumping")]
-    public float jumpForce = 8f;
+    public float jumpForce = 10f;
     public Transform groundCheck;
     public Vector2 groundBoxSize = new Vector2(0.8f, 0.1f);
     public LayerMask groundLayer;
@@ -51,6 +51,7 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
+            GetComponent<CharacterSFX>().PlayJump();
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
         }
 

@@ -31,6 +31,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8175440754544803152}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7205043407698124946
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 629379316360803066}
+  m_Layer: 0
+  m_Name: LevelUpVFX
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &629379316360803066
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7205043407698124946}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.0574522, y: -0.729, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8175440754544803152}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7590742593060047347
 GameObject:
   m_ObjectHideFlags: 0
@@ -50,6 +81,7 @@ GameObject:
   - component: {fileID: 7049502615599023921}
   - component: {fileID: 1245825519923096860}
   - component: {fileID: 7554827247484923775}
+  - component: {fileID: 6113484131351641153}
   - component: {fileID: -1307424616434511525}
   m_Layer: 6
   m_Name: Lugh
@@ -73,6 +105,7 @@ Transform:
   m_Children:
   - {fileID: 8156874278492028094}
   - {fileID: 8414701480263661571}
+  - {fileID: 629379316360803066}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6667208176852545265
@@ -142,11 +175,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f041c59ab4731874589d6e28daabca6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  attackSFX: {fileID: 8300000, guid: a2277edd96a5d8442844f6bf88aa519e, type: 3}
+  levelUpSFX: {fileID: 8300000, guid: 6934405023a83cf468060178c6bef7d4, type: 3}
+  attackSFX: {fileID: 8300000, guid: 2670533f98b94d0409ef98f0d2ca0f1b, type: 3}
   hurtSFX: {fileID: 0}
   dieSFX: {fileID: 0}
-  jumpSFX: {fileID: 0}
-  footstepSFX: {fileID: 0}
+  jumpSFX: {fileID: 8300000, guid: 685686981830c2e439a66fc8cfba9e24, type: 3}
+  footstepSFX: {fileID: 8300000, guid: a61bcaeb910a0894bac26103307aa630, type: 3}
 --- !u!95 &7587498333773323148
 Animator:
   serializedVersion: 7
@@ -280,6 +314,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f6cd3d349917ba84cb78bd15655e17f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  vfxSpawnPoint: {fileID: 629379316360803066}
 --- !u!114 &7049502615599023921
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -294,7 +329,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   data: {fileID: 11400000, guid: 455664356d0716d4dac7dc66f78f0923, type: 2}
   stats:
+    name: 
     baseHP: 0
+    baseMana: 0
     baseAttack: 0
     baseDefense: 0
     baseSpeed: 0
@@ -324,6 +361,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   currentHP: 0
+  vfxSpawnPoint: {fileID: 0}
+--- !u!114 &6113484131351641153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7590742593060047347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5042ef929fdc7d49ba253e90d13e1db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!82 &-1307424616434511525
 AudioSource:
   m_ObjectHideFlags: 0

@@ -6,6 +6,7 @@ public class CharacterSFX : MonoBehaviour
     private AudioSource audioSource;
 
     [Header("Audio Clips")]
+    public AudioClip levelUpSFX;
     public AudioClip attackSFX;
     public AudioClip hurtSFX;
     public AudioClip dieSFX;
@@ -16,6 +17,11 @@ public class CharacterSFX : MonoBehaviour
     {
         audioSource = GetComponent<AudioSource>();
         audioSource.playOnAwake = false;
+    }
+
+    public void PlayLevelUp()
+    {
+        if (levelUpSFX != null) audioSource.PlayOneShot(levelUpSFX);
     }
 
     public void PlayAttack()

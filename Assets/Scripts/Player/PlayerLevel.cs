@@ -3,14 +3,17 @@ using UnityEngine;
 public class PlayerLevel : MonoBehaviour
 {
     private Stats stats;
-    private float currentXP = 0;
+    public float currentXP { get; private set; } = 0;
+
+    [Header("VFX")]
+    public Transform vfxSpawnPoint;
 
     public void Init(Stats s)
     {
         stats = s;
     }
 
-    float GetXPRequired()
+    public float GetXPRequired()
     {
         return 50f * Mathf.Pow(stats.level, 1.5f);
     }
@@ -28,7 +31,31 @@ public class PlayerLevel : MonoBehaviour
 
     void LevelUp()
     {
+        CharacterSFX sfx = GetComponent<CharacterSFX>();
+        if (sfx != null)
+        {
+            sfx.PlayLevelUp();
+        }
+
+        if (VFXManager.instance != null)
+        {
+            Transform spawnTarget = (vfxSpawnPoint != null) ? vfxSpawnPoint : transform;
+            VFXManager.instance.PlayLevelUpVFX(spawnTarget);
+        }
+
         stats.level++;
         Debug.Log("Level Up! Lv " + stats.level);
+
+        HealthSystem health = GetComponent<HealthSystem>();
+        if (health != null)
+        {
+            health.currentHP = health.GetMaxHP();
+        }
+
+        ManaSystem mana = GetComponent<ManaSystem>();
+        if (mana != null)
+        {
+            mana.RestoreManaPercentage(1f);
+        }
     }
 }
