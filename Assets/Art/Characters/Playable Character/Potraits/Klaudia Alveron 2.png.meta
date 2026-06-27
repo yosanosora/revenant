@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 293060aa37a02a74b8b1492611d3d4ee
+guid: ad93b0e6a45f1ab47bdfcbcb3376bfb1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2664490279973960601
-    second: ChatGPT Image Jun 24, 2026, 03_13_54 PM_0
+      213: 2557646561057696927
+    second: Klaudia Alveron 2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image Jun 24, 2026, 03_13_54 PM_0
+      name: Klaudia Alveron 2_0
       rect:
         serializedVersion: 2
-        x: 156
+        x: 122
         y: 0
-        width: 943
-        height: 1190
+        width: 1004
+        height: 1198
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 99b3455eacb2af420800000000000000
-      internalID: 2664490279973960601
+      spriteID: f9ce7dc0ff59e7320800000000000000
+      internalID: 2557646561057696927
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image Jun 24, 2026, 03_13_54 PM_0: 2664490279973960601
+      Klaudia Alveron 2_0: 2557646561057696927
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

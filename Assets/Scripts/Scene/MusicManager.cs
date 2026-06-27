@@ -20,9 +20,10 @@ public class MusicManager : MonoBehaviour
     private AudioSource inactiveSource;
     private AudioClip currentClip;
 
+    private Coroutine fadeCoroutine;
+
     private void Start()
     {
-        EnterArea(1);
     }
 
     private void Awake()
@@ -61,7 +62,13 @@ public class MusicManager : MonoBehaviour
             return;
 
         currentClip = targetClip;
-        StartCoroutine(CrossFade(targetClip));
+
+        if (fadeCoroutine != null)
+        {
+            StopCoroutine(fadeCoroutine);
+        }
+        
+        fadeCoroutine = StartCoroutine(CrossFade(targetClip));
     }
 
     private IEnumerator CrossFade(AudioClip newClip)

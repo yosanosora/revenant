@@ -12,7 +12,7 @@ public class EnemyAI : MonoBehaviour
 
     [Header("Hitbox Setup")]
     public Transform attackPoint;
-    public float attackRadius = 0.5f;
+    public Vector2 attackBoxSize = new Vector2(2f, 1.5f);
     public LayerMask playerLayer;
 
     private bool isAttacking = false;
@@ -133,7 +133,7 @@ public class EnemyAI : MonoBehaviour
 
     public void DealDamage()
     {
-        Collider2D[] hitPlayers = Physics2D.OverlapCircleAll(attackPoint.position, attackRadius, playerLayer);
+        Collider2D[] hitPlayers = Physics2D.OverlapBoxAll(attackPoint.position, attackBoxSize, 0f, playerLayer);
 
         foreach (Collider2D player in hitPlayers)
         {
@@ -149,7 +149,7 @@ public class EnemyAI : MonoBehaviour
     {
         if (attackPoint == null) return;
         Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(attackPoint.position, attackRadius);
+        Gizmos.DrawWireCube(attackPoint.position, attackBoxSize);
     }
 
     public void EndAttack()

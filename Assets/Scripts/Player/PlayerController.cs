@@ -10,7 +10,7 @@ public class PlayerController : MonoBehaviour
     [Header("Jumping")]
     public float jumpForce = 8f;
     public Transform groundCheck;
-    public float groundRadius = 0.2f;
+    public Vector2 groundBoxSize = new Vector2(0.8f, 0.1f);
     public LayerMask groundLayer;
     private bool isGrounded;
 
@@ -42,12 +42,12 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundRadius, groundLayer);
+        isGrounded = Physics2D.OverlapBox(groundCheck.position, groundBoxSize, 0f, groundLayer);
 
         moveInput = Input.GetAxis("Horizontal");
 
-        if (moveInput > 0) sr.flipX = false;
-        else if (moveInput < 0) sr.flipX = true;
+        if (moveInput > 0) transform.localScale = new Vector3(1, 1, 1);
+        else if (moveInput < 0) transform.localScale = new Vector3(-1, 1, 1);
 
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
@@ -143,7 +143,7 @@ public class PlayerController : MonoBehaviour
         if (groundCheck != null)
         {
             Gizmos.color = Color.green;
-            Gizmos.DrawWireSphere(groundCheck.position, groundRadius);
+            Gizmos.DrawWireCube(groundCheck.position, groundBoxSize);
         }
         
         if (attackPoint != null)
