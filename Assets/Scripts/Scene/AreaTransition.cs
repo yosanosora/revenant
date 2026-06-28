@@ -6,6 +6,8 @@ public class AreaTransition : MonoBehaviour
     public CameraFollow cam;
     public float newMinX;
     public float newMaxX;
+    public float newMinY = -5f;
+    public float newMaxY = 5f;
     public Transform playerSpawnPoint;
 
     public GameObject fadePanel;
@@ -21,17 +23,20 @@ public class AreaTransition : MonoBehaviour
 
     IEnumerator Transition(GameObject player)
     {
-        Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
-        if (rb != null) rb.linearVelocity = Vector2.zero;
-
-        MonoBehaviour playerMoveScript = (MonoBehaviour)player.GetComponent("PlayerController");
-        if (playerMoveScript != null) playerMoveScript.enabled = false;
+        PlayerController playerMoveScript = player.GetComponent<PlayerController>();
+        if (playerMoveScript != null)
+        {
+            playerMoveScript.StopMovement();
+            playerMoveScript.enabled = false;
+        }
 
         yield return StartCoroutine(Fade(1));
 
         player.transform.position = playerSpawnPoint.position;
         cam.minX = newMinX;
         cam.maxX = newMaxX;
+        cam.minY = newMinY;
+        cam.maxY = newMaxY;
 
         yield return StartCoroutine(Fade(0));
 

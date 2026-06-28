@@ -139,6 +139,21 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public void StopMovement()
+    {
+        moveInput = 0;
+        if (rb != null) 
+        {
+            rb.linearVelocity = Vector2.zero;
+        }
+        if (anim != null) 
+        {
+            anim.SetFloat("speed", 0);
+            anim.SetFloat("yVelocity", 0);
+            anim.SetBool("isGrounded", true);
+        }
+    }
+
     void OnDrawGizmosSelected()
     {
         if (groundCheck != null)
