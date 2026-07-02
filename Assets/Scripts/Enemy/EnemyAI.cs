@@ -2,13 +2,14 @@ using UnityEngine;
 
 public class EnemyAI : MonoBehaviour
 {
-    public enum EnemyState { Idle, Chase, Attack, Dead }
+    public enum EnemyState { Idle, Chase, Attack, Stunned, Dead }
     public EnemyState currentState = EnemyState.Idle;
 
     public Transform target;
     public float moveSpeed = 2f;
     public float attackRange = 2f;
     public float attackCooldown = 1.5f;
+    public float attackKnockback = 3f;
 
     [Header("Hitbox Setup")]
     public Transform attackPoint;
@@ -22,6 +23,7 @@ public class EnemyAI : MonoBehaviour
     private Combat combat;
     private HealthSystem health;
     private HealthSystem targetHealth;
+    private Vector3 originalScale;
 
     void Start()
     {
@@ -29,6 +31,7 @@ public class EnemyAI : MonoBehaviour
         anim = GetComponent<Animator>();
         combat = GetComponent<Combat>();
         health = GetComponent<HealthSystem>();
+        originalScale = transform.localScale;
     }
 
     void Update()
@@ -59,6 +62,8 @@ public class EnemyAI : MonoBehaviour
 
         switch (currentState)
         {
+            case EnemyState.Stunned:
+                break;
             case EnemyState.Idle:
                 if (dist <= attackRange * 3f)
                     ChangeState(EnemyState.Chase);
@@ -86,16 +91,17 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
-    void ChangeState(EnemyState newState)
+    public void ChangeState(EnemyState newState)
     {
         if (currentState == newState) return;
         
         currentState = newState;
 
-        if (currentState == EnemyState.Idle || currentState == EnemyState.Attack)
+        if (currentState == EnemyState.Idle || currentState == EnemyState.Attack || currentState == EnemyState.Stunned)
         {
             anim.SetBool("isMoving", false);
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            if (currentState != EnemyState.Stunned) 
+                rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
         }
 
         if (currentState == EnemyState.Dead)
@@ -117,9 +123,9 @@ public class EnemyAI : MonoBehaviour
         if (target == null) return;
         Vector2 direction = (target.position - transform.position).normalized;
         if (direction.x > 0.01f)
-            transform.localScale = new Vector3(1, 1, 1);
+            transform.localScale = new Vector3(Mathf.Abs(originalScale.x), originalScale.y, originalScale.z);
         else if (direction.x < -0.01f)
-            transform.localScale = new Vector3(-1, 1, 1);
+            transform.localScale = new Vector3(-Mathf.Abs(originalScale.x), originalScale.y, originalScale.z);
     }
 
     void MoveToTarget()
@@ -157,7 +163,7 @@ public class EnemyAI : MonoBehaviour
             HealthSystem ph = player.GetComponent<HealthSystem>();
             if (ph != null && ph.currentHP > 0)
             {
-                combat.AttackTarget(ph);
+                combat.AttackTarget(ph, attackKnockback);
             }
         }
     }

@@ -8,6 +8,8 @@ public class SceneSpawnPoint : MonoBehaviour
     public CameraFollow cam;
     public float areaMinX;
     public float areaMaxX;
+    public float areaMinY;
+    public float areaMaxY;
 
     void Start()
     {
@@ -22,9 +24,11 @@ public class SceneSpawnPoint : MonoBehaviour
                 {
                     cam.minX = areaMinX;
                     cam.maxX = areaMaxX;
-
+                    cam.minY = areaMinY;
+                    cam.maxY = areaMaxY;
                     float clampedX = Mathf.Clamp(player.transform.position.x, areaMinX, areaMaxX);
-                    cam.transform.position = new Vector3(clampedX, cam.transform.position.y, cam.transform.position.z);
+                    float clampedY = Mathf.Clamp(player.transform.position.y, areaMinY, areaMaxY);
+                    cam.transform.position = new Vector3(clampedX, clampedY, cam.transform.position.z);
                 }
 
                 MonoBehaviour playerMoveScript = (MonoBehaviour)player.GetComponent("PlayerController");

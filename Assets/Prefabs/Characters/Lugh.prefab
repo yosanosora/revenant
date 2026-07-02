@@ -215,15 +215,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 202cc1924dd02374fb4493ac7799a460, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 10
+  moveSpeed: 8
   jumpForce: 8
   groundCheck: {fileID: 8156874278492028094}
-  groundBoxSize: {x: 0.8, y: 0.05}
+  groundBoxSize: {x: 0.9, y: 0.05}
   groundLayer:
     serializedVersion: 2
     m_Bits: 128
-  hasWeapon: 1
+  hasWeapon: 0
+  isStunned: 0
   attackCooldown: 0.5
+  attackKnockback: 5
   attackPoint: {fileID: 8414701480263661571}
   attackBoxSize: {x: 2.3, y: 1.5}
   enemyLayer:
@@ -245,7 +247,7 @@ Rigidbody2D:
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 2
-  m_Material: {fileID: 6200000, guid: 9cf575e87c84725429916b4f3272e563, type: 2}
+  m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -361,6 +363,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   currentHP: 0
+  isTutorialTarget: 0
+  onDeathEvent:
+    m_PersistentCalls:
+      m_Calls: []
   vfxSpawnPoint: {fileID: 0}
 --- !u!114 &6113484131351641153
 MonoBehaviour:

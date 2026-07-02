@@ -132,7 +132,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 20
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -184,12 +184,12 @@ TextureImporter:
       name: spellcast_0
       rect:
         serializedVersion: 2
-        x: 16
-        y: 193
-        width: 32
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 17
+        y: 194
+        width: 30
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -206,12 +206,12 @@ TextureImporter:
       name: spellcast_1
       rect:
         serializedVersion: 2
-        x: 81
-        y: 193
-        width: 30
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 82
+        y: 194
+        width: 28
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,12 +228,12 @@ TextureImporter:
       name: spellcast_2
       rect:
         serializedVersion: 2
-        x: 145
-        y: 193
-        width: 30
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 146
+        y: 194
+        width: 28
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,12 +250,12 @@ TextureImporter:
       name: spellcast_3
       rect:
         serializedVersion: 2
-        x: 205
-        y: 193
-        width: 38
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 206
+        y: 194
+        width: 36
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -272,12 +272,12 @@ TextureImporter:
       name: spellcast_4
       rect:
         serializedVersion: 2
-        x: 262
-        y: 193
-        width: 52
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 263
+        y: 194
+        width: 50
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -294,12 +294,12 @@ TextureImporter:
       name: spellcast_5
       rect:
         serializedVersion: 2
-        x: 327
-        y: 193
-        width: 50
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 328
+        y: 194
+        width: 48
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -316,12 +316,12 @@ TextureImporter:
       name: spellcast_6
       rect:
         serializedVersion: 2
-        x: 397
-        y: 193
-        width: 38
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 398
+        y: 194
+        width: 36
+        height: 49
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -338,12 +338,12 @@ TextureImporter:
       name: spellcast_7
       rect:
         serializedVersion: 2
-        x: 20
-        y: 129
-        width: 24
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 21
+        y: 130
+        width: 22
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -360,12 +360,12 @@ TextureImporter:
       name: spellcast_8
       rect:
         serializedVersion: 2
-        x: 84
-        y: 129
-        width: 25
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 85
+        y: 130
+        width: 23
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -382,12 +382,12 @@ TextureImporter:
       name: spellcast_9
       rect:
         serializedVersion: 2
-        x: 148
-        y: 129
-        width: 25
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 149
+        y: 130
+        width: 23
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -404,12 +404,12 @@ TextureImporter:
       name: spellcast_10
       rect:
         serializedVersion: 2
-        x: 211
-        y: 129
-        width: 28
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 212
+        y: 130
+        width: 26
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -426,12 +426,12 @@ TextureImporter:
       name: spellcast_11
       rect:
         serializedVersion: 2
-        x: 273
-        y: 129
-        width: 35
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 274
+        y: 130
+        width: 33
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -448,12 +448,12 @@ TextureImporter:
       name: spellcast_12
       rect:
         serializedVersion: 2
-        x: 337
-        y: 129
-        width: 35
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 338
+        y: 130
+        width: 33
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -470,12 +470,12 @@ TextureImporter:
       name: spellcast_13
       rect:
         serializedVersion: 2
-        x: 403
-        y: 129
-        width: 30
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 404
+        y: 130
+        width: 28
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -492,12 +492,12 @@ TextureImporter:
       name: spellcast_14
       rect:
         serializedVersion: 2
-        x: 16
-        y: 65
-        width: 32
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 17
+        y: 66
+        width: 30
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -514,12 +514,12 @@ TextureImporter:
       name: spellcast_15
       rect:
         serializedVersion: 2
-        x: 80
-        y: 65
-        width: 32
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 81
+        y: 66
+        width: 30
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -536,12 +536,12 @@ TextureImporter:
       name: spellcast_16
       rect:
         serializedVersion: 2
-        x: 145
-        y: 65
-        width: 30
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 146
+        y: 66
+        width: 28
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -558,12 +558,12 @@ TextureImporter:
       name: spellcast_17
       rect:
         serializedVersion: 2
-        x: 205
-        y: 65
-        width: 38
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 206
+        y: 66
+        width: 36
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -580,12 +580,12 @@ TextureImporter:
       name: spellcast_18
       rect:
         serializedVersion: 2
-        x: 262
-        y: 65
-        width: 52
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 263
+        y: 66
+        width: 50
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -602,12 +602,12 @@ TextureImporter:
       name: spellcast_19
       rect:
         serializedVersion: 2
-        x: 327
-        y: 65
-        width: 50
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 328
+        y: 66
+        width: 48
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -624,12 +624,12 @@ TextureImporter:
       name: spellcast_20
       rect:
         serializedVersion: 2
-        x: 398
-        y: 65
-        width: 36
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 399
+        y: 66
+        width: 34
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -646,12 +646,12 @@ TextureImporter:
       name: spellcast_21
       rect:
         serializedVersion: 2
-        x: 20
-        y: 1
-        width: 23
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 21
+        y: 2
+        width: 21
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -668,12 +668,12 @@ TextureImporter:
       name: spellcast_22
       rect:
         serializedVersion: 2
-        x: 83
-        y: 1
-        width: 25
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 84
+        y: 2
+        width: 23
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -690,12 +690,12 @@ TextureImporter:
       name: spellcast_23
       rect:
         serializedVersion: 2
-        x: 147
-        y: 1
-        width: 24
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 148
+        y: 2
+        width: 22
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -712,12 +712,12 @@ TextureImporter:
       name: spellcast_24
       rect:
         serializedVersion: 2
-        x: 209
-        y: 1
-        width: 28
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 210
+        y: 2
+        width: 26
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -734,12 +734,12 @@ TextureImporter:
       name: spellcast_25
       rect:
         serializedVersion: 2
-        x: 268
-        y: 1
-        width: 35
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 269
+        y: 2
+        width: 33
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -756,12 +756,12 @@ TextureImporter:
       name: spellcast_26
       rect:
         serializedVersion: 2
-        x: 332
-        y: 1
-        width: 35
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 333
+        y: 2
+        width: 33
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -778,12 +778,12 @@ TextureImporter:
       name: spellcast_27
       rect:
         serializedVersion: 2
-        x: 399
-        y: 1
-        width: 30
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 2
+        width: 28
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -800,7 +800,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 75c512e90fd0895448c98d3d88f847d7
     internalID: 0
     vertices: []
     indices: 

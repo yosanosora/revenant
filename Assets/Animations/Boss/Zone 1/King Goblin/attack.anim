@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: attack
+  m_Name: Attack
   serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
@@ -21,37 +21,17 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: -586290720695765730, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+      value: {fileID: 1198204825, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
     - time: 0.2
-      value: {fileID: -586290720695765730, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+      value: {fileID: -282023439, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
     - time: 0.4
-      value: {fileID: -3406073575797293537, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+      value: {fileID: 1540086423, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
     - time: 0.6
-      value: {fileID: -4196207698979255353, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+      value: {fileID: 987181405, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
     - time: 0.8
-      value: {fileID: 3375666114972841086, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+      value: {fileID: 1523211692, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
     - time: 1
-      value: {fileID: -614752019613185640, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 1.2
-      value: {fileID: -1124326033911560744, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 1.4
-      value: {fileID: 4847444161745254327, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 1.6
-      value: {fileID: 2424318485376610539, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 1.8
-      value: {fileID: -7689639453976801874, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 2
-      value: {fileID: 5341501591436131783, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 2.2
-      value: {fileID: 7529495686888824550, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 2.4
-      value: {fileID: -436451749495783377, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 2.6
-      value: {fileID: 5572835657703511369, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 2.8
-      value: {fileID: 4471981126129470137, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - time: 3
-      value: {fileID: 5435441763058716108, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+      value: {fileID: -1336097139, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
@@ -74,28 +54,18 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: -586290720695765730, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: -586290720695765730, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: -3406073575797293537, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: -4196207698979255353, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 3375666114972841086, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: -614752019613185640, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: -1124326033911560744, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 4847444161745254327, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 2424318485376610539, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: -7689639453976801874, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 5341501591436131783, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 7529495686888824550, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: -436451749495783377, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 5572835657703511369, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 4471981126129470137, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
-    - {fileID: 5435441763058716108, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+    - {fileID: 1198204825, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+    - {fileID: -282023439, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+    - {fileID: 1540086423, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+    - {fileID: 987181405, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+    - {fileID: 1523211692, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
+    - {fileID: -1336097139, guid: a454e79c6c25e6c4e8c290937f3abd96, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 3.2
+    m_StopTime: 1.2
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -114,4 +84,25 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.4
+    functionName: PlayAttack
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.6
+    functionName: DealDamage
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 1
+    functionName: EndAttack
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

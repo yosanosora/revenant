@@ -20,9 +20,11 @@ public class PlayerController : MonoBehaviour
 
     [Header("State")]
     public bool hasWeapon = false;
+    public bool isStunned = false;
 
     [Header("Attack")]
     public float attackCooldown = 0.5f;
+    public float attackKnockback = 5f;
     private float lastAttackTime;
     private bool isAttacking = false;
 
@@ -31,18 +33,44 @@ public class PlayerController : MonoBehaviour
     public Vector2 attackBoxSize = new Vector2(2f, 1.5f);
     public LayerMask enemyLayer;
 
-    void Start()
+    private RigidbodyConstraints2D originalConstraints;
+    private PhysicsMaterial2D dynamicMat;
+
+    void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        if (rb != null) originalConstraints = rb.constraints;
+    }
+
+    void Start()
+    {
+        if (rb == null) rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
 
+        dynamicMat = new PhysicsMaterial2D("DynamicPlayerMat");
+        rb.sharedMaterial = dynamicMat;
+
         UpdateAnimationState();
+    }
+
+    void OnEnable()
+    {
+        if (rb != null && originalConstraints != 0)
+        {
+            rb.constraints = originalConstraints;
+        }
     }
 
     void Update()
     {
         isGrounded = Physics2D.OverlapBox(groundCheck.position, groundBoxSize, 0f, groundLayer);
+
+        if (dynamicMat != null)
+        {
+            if (isGrounded) dynamicMat.friction = 1f;
+            else dynamicMat.friction = 0f;
+        }
 
         moveInput = Input.GetAxis("Horizontal");
 
@@ -78,6 +106,8 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (isStunned) return;
+
         if (isAttacking)
         {
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
@@ -125,7 +155,7 @@ public class PlayerController : MonoBehaviour
             
             if (enemyHealth != null && enemyHealth.currentHP > 0)
             {
-                GetComponent<Combat>().AttackTarget(enemyHealth);
+                GetComponent<Combat>().AttackTarget(enemyHealth, attackKnockback);
 
                 if (enemyHealth.currentHP <= 0)
                 {
@@ -145,6 +175,7 @@ public class PlayerController : MonoBehaviour
         if (rb != null) 
         {
             rb.linearVelocity = Vector2.zero;
+            rb.constraints = originalConstraints | RigidbodyConstraints2D.FreezePositionX;
         }
         if (anim != null) 
         {

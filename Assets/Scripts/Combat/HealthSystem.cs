@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class HealthSystem : MonoBehaviour
 {
@@ -6,10 +7,13 @@ public class HealthSystem : MonoBehaviour
     public float currentHP;
     private bool isDead = false;
 
+    [HideInInspector] public bool isTutorialTarget = false;
+    public UnityEvent onDeathEvent;
+
     [Header("VFX")]
     public Transform vfxSpawnPoint;
 
-     public void Init(Stats s)
+    public void Init(Stats s)
     {
         stats = s;
         currentHP = GetMaxHP();
@@ -26,7 +30,7 @@ public class HealthSystem : MonoBehaviour
         return stats.baseDefense + (stats.level * 1.5f);
     }
 
-    public bool TakeDamage(float dmg)
+    public bool TakeDamage(float dmg, Vector2 knockbackForce = default)
     {
         if (isDead) return false;
         currentHP -= dmg;
@@ -37,6 +41,19 @@ public class HealthSystem : MonoBehaviour
             VFXManager.instance.PlayHitVFX(spawnPos);
         }
 
+        if (knockbackForce != Vector2.zero)
+        {
+            bool isBoss = false;
+            EnemySetup setup = GetComponent<EnemySetup>();
+            if (setup != null) isBoss = setup.IsBoss();
+
+            if (!isBoss)
+            {
+                StartCoroutine(KnockbackRoutine(knockbackForce));
+            }
+        }
+        StartCoroutine(HitFlashRoutine());
+
         if (currentHP <= 0)
         {
             Die();
@@ -45,9 +62,52 @@ public class HealthSystem : MonoBehaviour
         return false;
     }
 
+    System.Collections.IEnumerator HitFlashRoutine()
+    {
+        SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
+        if (sr != null)
+        {
+            Color orig = sr.color;
+            sr.color = new Color(1f, 0.5f, 0.5f, 1f); 
+            yield return new WaitForSeconds(0.15f);
+            sr.color = orig;
+        }
+    }
+
+    System.Collections.IEnumerator KnockbackRoutine(Vector2 force)
+    {
+        Rigidbody2D rb = GetComponent<Rigidbody2D>();
+        if (rb != null)
+        {
+            PlayerController pc = GetComponent<PlayerController>();
+            if (pc != null)
+            {
+                pc.isStunned = true;
+                rb.linearVelocity = force;
+                yield return new WaitForSeconds(0.2f);
+                pc.isStunned = false;
+            }
+            else
+            {
+                EnemyAI ai = GetComponent<EnemyAI>();
+                if (ai != null)
+                {
+                    ai.ChangeState(EnemyAI.EnemyState.Stunned);
+                    rb.linearVelocity = force;
+                    yield return new WaitForSeconds(0.2f);
+                    if (ai.currentState == EnemyAI.EnemyState.Stunned)
+                        ai.ChangeState(EnemyAI.EnemyState.Idle);
+                }
+            }
+        }
+    }
+
     void Die()
     {
         isDead = true; 
+        onDeathEvent?.Invoke();
+
+        if (isTutorialTarget) return;
 
         if (VFXManager.instance != null)
         {

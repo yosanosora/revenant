@@ -8,12 +8,20 @@ public class Combat : MonoBehaviour
         stats = s;
     }
 
-    public void AttackTarget(HealthSystem target)
+    public void AttackTarget(HealthSystem target, float knockbackPower = 0f)
     {
         float damage = (stats.baseAttack * 0.8f) - (target.GetDefense() * 0.5f);
         damage = Mathf.Max(damage, 1f);
 
-        bool killed = target.TakeDamage(damage);
+        Vector2 knockbackForce = Vector2.zero;
+        if (knockbackPower > 0f)
+        {
+            Vector2 dir = (target.transform.position - transform.position).normalized;
+            dir.y = 0.5f;
+            knockbackForce = dir.normalized * knockbackPower;
+        }
+
+        bool killed = target.TakeDamage(damage, knockbackForce);
 
         if (gameObject.CompareTag("Player"))
         {

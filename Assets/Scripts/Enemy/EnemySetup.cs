@@ -9,6 +9,8 @@ public class EnemySetup : MonoBehaviour
     public int maxLevel;
     public bool isBoss;
     public int fixedLevel;
+    public bool isTutorial;
+    public int tutorLevel;
 
     public int GetLevel()
     {
@@ -18,6 +20,11 @@ public class EnemySetup : MonoBehaviour
     public bool IsBoss()
     {
         return isBoss;
+    }
+
+    public bool IsTutorial()
+    {
+        return isTutorial;
     }
 
 
@@ -33,6 +40,8 @@ public class EnemySetup : MonoBehaviour
 
         if (isBoss)
             stats.level = fixedLevel;
+        else if (isTutorial)
+            stats.level = tutorLevel;    
         else
             stats.level = Random.Range(minLevel, maxLevel + 1);
 

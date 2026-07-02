@@ -120,9 +120,9 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 20
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
-  spriteGenerateFallbackPhysicsShape: 1
+  spriteGenerateFallbackPhysicsShape: 0
   alphaUsage: 1
   alphaIsTransparency: 1
   spriteTessellationDetail: -1
@@ -172,12 +172,12 @@ TextureImporter:
       name: slash_oversize_0
       rect:
         serializedVersion: 2
-        x: 71
-        y: 641
-        width: 41
-        height: 51
+        x: 64
+        y: 640
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -194,12 +194,12 @@ TextureImporter:
       name: slash_oversize_1
       rect:
         serializedVersion: 2
-        x: 254
+        x: 244
         y: 640
-        width: 49
-        height: 51
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -216,12 +216,12 @@ TextureImporter:
       name: slash_oversize_2
       rect:
         serializedVersion: 2
-        x: 447
+        x: 424
         y: 640
-        width: 47
-        height: 51
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -238,12 +238,12 @@ TextureImporter:
       name: slash_oversize_3
       rect:
         serializedVersion: 2
-        x: 628
+        x: 604
         y: 640
-        width: 60
-        height: 52
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -260,12 +260,12 @@ TextureImporter:
       name: slash_oversize_4
       rect:
         serializedVersion: 2
-        x: 820
+        x: 784
         y: 640
-        width: 83
-        height: 69
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -282,12 +282,12 @@ TextureImporter:
       name: slash_oversize_5
       rect:
         serializedVersion: 2
-        x: 1041
+        x: 964
         y: 640
-        width: 79
-        height: 66
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -304,12 +304,12 @@ TextureImporter:
       name: slash_oversize_6
       rect:
         serializedVersion: 2
-        x: 51
-        y: 447
-        width: 57
-        height: 54
+        x: 64
+        y: 384
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -326,12 +326,12 @@ TextureImporter:
       name: slash_oversize_7
       rect:
         serializedVersion: 2
-        x: 266
-        y: 449
-        width: 33
-        height: 50
+        x: 244
+        y: 384
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -348,12 +348,12 @@ TextureImporter:
       name: slash_oversize_8
       rect:
         serializedVersion: 2
-        x: 465
-        y: 449
-        width: 38
-        height: 52
+        x: 424
+        y: 384
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -370,12 +370,12 @@ TextureImporter:
       name: slash_oversize_9
       rect:
         serializedVersion: 2
-        x: 645
-        y: 449
-        width: 59
-        height: 52
+        x: 604
+        y: 384
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -392,12 +392,12 @@ TextureImporter:
       name: slash_oversize_10
       rect:
         serializedVersion: 2
-        x: 782
-        y: 449
-        width: 95
-        height: 52
+        x: 784
+        y: 384
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -414,12 +414,12 @@ TextureImporter:
       name: slash_oversize_11
       rect:
         serializedVersion: 2
-        x: 976
-        y: 449
-        width: 93
-        height: 52
+        x: 964
+        y: 384
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -436,12 +436,12 @@ TextureImporter:
       name: slash_oversize_12
       rect:
         serializedVersion: 2
-        x: 71
-        y: 254
-        width: 41
-        height: 55
+        x: 64
+        y: 256
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -458,12 +458,12 @@ TextureImporter:
       name: slash_oversize_13
       rect:
         serializedVersion: 2
-        x: 254
-        y: 257
-        width: 48
-        height: 52
+        x: 244
+        y: 256
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -480,12 +480,12 @@ TextureImporter:
       name: slash_oversize_14
       rect:
         serializedVersion: 2
-        x: 447
-        y: 257
-        width: 47
-        height: 50
+        x: 424
+        y: 256
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -502,12 +502,12 @@ TextureImporter:
       name: slash_oversize_15
       rect:
         serializedVersion: 2
-        x: 631
-        y: 257
-        width: 56
-        height: 51
+        x: 604
+        y: 256
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -524,12 +524,12 @@ TextureImporter:
       name: slash_oversize_16
       rect:
         serializedVersion: 2
-        x: 820
-        y: 238
-        width: 83
-        height: 71
+        x: 784
+        y: 256
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -546,12 +546,12 @@ TextureImporter:
       name: slash_oversize_17
       rect:
         serializedVersion: 2
-        x: 1042
-        y: 241
-        width: 78
-        height: 68
+        x: 964
+        y: 256
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -568,12 +568,12 @@ TextureImporter:
       name: slash_oversize_18
       rect:
         serializedVersion: 2
-        x: 84
-        y: 63
-        width: 57
-        height: 54
+        x: 64
+        y: 128
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -590,12 +590,12 @@ TextureImporter:
       name: slash_oversize_19
       rect:
         serializedVersion: 2
-        x: 277
-        y: 65
-        width: 33
-        height: 50
+        x: 784
+        y: 128
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -612,12 +612,12 @@ TextureImporter:
       name: slash_oversize_20
       rect:
         serializedVersion: 2
-        x: 457
-        y: 65
-        width: 38
-        height: 52
+        x: 964
+        y: 128
+        width: 180
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -634,12 +634,12 @@ TextureImporter:
       name: slash_oversize_21
       rect:
         serializedVersion: 2
-        x: 640
-        y: 65
-        width: 59
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 180
+        height: 128
+      alignment: 9
+      pivot: {x: 0.175, y: 0.518}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -656,12 +656,12 @@ TextureImporter:
       name: slash_oversize_22
       rect:
         serializedVersion: 2
-        x: 851
-        y: 65
-        width: 95
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 244
+        y: 0
+        width: 180
+        height: 128
+      alignment: 9
+      pivot: {x: 0.248, y: 0.518}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -678,12 +678,12 @@ TextureImporter:
       name: slash_oversize_23
       rect:
         serializedVersion: 2
-        x: 1043
-        y: 65
-        width: 93
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 424
+        y: 0
+        width: 180
+        height: 128
+      alignment: 9
+      pivot: {x: 0.31316122, y: 0.518}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -696,11 +696,77 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: slash_oversize_24
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 0
+        width: 180
+        height: 128
+      alignment: 9
+      pivot: {x: 0.38057318, y: 0.518}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cf792b82a5755d4d9f3b2f2ddeed6ac
+      internalID: -1970603108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slash_oversize_25
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 0
+        width: 180
+        height: 128
+      alignment: 9
+      pivot: {x: 0.4473887, y: 0.518}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c99f08993945604199b5e3ab894bcc1
+      internalID: -455529478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slash_oversize_26
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 0
+        width: 180
+        height: 128
+      alignment: 9
+      pivot: {x: 0.51432157, y: 0.518}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5bfd7ec94a24964bae283deb0dc6e88
+      internalID: -842902226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fa42928be8097244dbcbb05dde5cdcac
     internalID: 0
     vertices: []
     indices: 
@@ -727,6 +793,9 @@ TextureImporter:
       slash_oversize_21: -6316643133835765223
       slash_oversize_22: -3678055170991468522
       slash_oversize_23: 7722908284331791771
+      slash_oversize_24: -1970603108
+      slash_oversize_25: -455529478
+      slash_oversize_26: -842902226
       slash_oversize_3: 6879791002002361628
       slash_oversize_4: 4124531738108296769
       slash_oversize_5: 3486549137225422394

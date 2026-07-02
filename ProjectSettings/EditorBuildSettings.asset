@@ -18,7 +18,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Shoreham 1.unity
     guid: d5fa3a5bd29d0fa4599ac3b98d13a473
   - enabled: 1
-    path: Assets/Scenes/OutsideShoreham.unity
+    path: Assets/Scenes/Dawnfield.unity
     guid: c6573f4cbfcd76c4a9fe5457601ab0a7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

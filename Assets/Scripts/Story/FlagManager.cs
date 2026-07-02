@@ -4,6 +4,7 @@ using System.Collections.Generic;
 public class FlagManager : MonoBehaviour
 {
     public static FlagManager instance;
+    public static event System.Action<string> OnFlagChanged;
 
     private HashSet<string> flags = new HashSet<string>();
 
@@ -28,6 +29,7 @@ public class FlagManager : MonoBehaviour
         {
             flags.Add(flagId);
             Debug.Log("Flag Set: " + flagId);
+            OnFlagChanged?.Invoke(flagId);
             // TODO: SAVE DATA
         }
     }
