@@ -159,11 +159,7 @@ public class PlayerController : MonoBehaviour
 
                 if (enemyHealth.currentHP <= 0)
                 {
-                    EnemyXP enemyXP = enemy.GetComponent<EnemyXP>();
-                    if (enemyXP != null)
-                    {
-                        GetComponent<PlayerLevel>().GainXP(enemyXP.GetXP());
-                    }
+                    // XP akan otomatis didistribusikan oleh musuh saat mati via HealthSystem
                 }
             }
         }

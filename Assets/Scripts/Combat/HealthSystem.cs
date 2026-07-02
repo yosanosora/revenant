@@ -98,6 +98,18 @@ public class HealthSystem : MonoBehaviour
                     if (ai.currentState == EnemyAI.EnemyState.Stunned)
                         ai.ChangeState(EnemyAI.EnemyState.Idle);
                 }
+                else
+                {
+                    AllyAI ally = GetComponent<AllyAI>();
+                    if (ally != null)
+                    {
+                        ally.ChangeState(AllyAI.AllyState.Stunned);
+                        rb.linearVelocity = force;
+                        yield return new WaitForSeconds(0.2f);
+                        if (ally.currentState == AllyAI.AllyState.Stunned)
+                            ally.ChangeState(AllyAI.AllyState.Idle);
+                    }
+                }
             }
         }
     }
@@ -114,6 +126,9 @@ public class HealthSystem : MonoBehaviour
             Vector3 spawnPos = (vfxSpawnPoint != null) ? vfxSpawnPoint.position : transform.position;
             VFXManager.instance.PlayDeathVFX(spawnPos);
         } 
+
+        EnemyXP xpGiver = GetComponent<EnemyXP>();
+        if (xpGiver != null) xpGiver.DistributeXP(); 
 
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
         if (rb != null) rb.linearVelocity = Vector2.zero;

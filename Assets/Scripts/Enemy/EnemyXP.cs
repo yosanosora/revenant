@@ -9,7 +9,7 @@ public class EnemyXP : MonoBehaviour
         setup = GetComponent<EnemySetup>();
     }
 
-    public float GetXP()
+    public void DistributeXP()
     {
         int level = setup.GetLevel();
         bool isBoss = setup.IsBoss();
@@ -19,6 +19,16 @@ public class EnemyXP : MonoBehaviour
         if (isBoss) xp *= 5;
         if (isTutorial) xp = 0;
 
-        return xp;
+        if (xp <= 0) return;
+
+        // Berikan XP ke semua anggota party (Player + Ally) yang aktif
+        PlayerLevel[] partyMembers = FindObjectsByType<PlayerLevel>(FindObjectsSortMode.None);
+        foreach (PlayerLevel member in partyMembers)
+        {
+            if (member.gameObject.activeInHierarchy)
+            {
+                member.GainXP(xp);
+            }
+        }
     }
 }

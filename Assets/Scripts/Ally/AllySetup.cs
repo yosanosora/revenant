@@ -1,0 +1,33 @@
+using UnityEngine;
+
+public class AllySetup : MonoBehaviour
+{
+    public CharacterData data;
+    [HideInInspector] public Stats stats;
+
+    void Awake()
+    {
+        if (data == null) return;
+
+        stats = new Stats();
+        stats.name = data.characterName;
+        stats.baseHP = data.baseHP;
+        stats.baseMana = data.baseMana;
+        stats.baseAttack = data.baseAttack;
+        stats.baseDefense = data.baseDefense;
+        stats.baseSpeed = data.baseSpeed;
+        stats.level = 1;
+
+        HealthSystem health = GetComponent<HealthSystem>();
+        if (health != null) health.Init(stats);
+
+        Combat combat = GetComponent<Combat>();
+        if (combat != null) combat.Init(stats);
+
+        PlayerLevel level = GetComponent<PlayerLevel>();
+        if (level != null) level.Init(stats);
+
+        ManaSystem mana = GetComponent<ManaSystem>();
+        if (mana != null) mana.Init(stats);
+    }
+}
