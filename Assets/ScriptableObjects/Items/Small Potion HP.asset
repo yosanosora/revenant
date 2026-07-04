@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf26a1a5d61e81443b42e46d2b758139, type: 3}
+  m_Name: Small Potion HP
+  m_EditorClassIdentifier: 
+  itemName: Small Potion HP
+  icon: {fileID: 21300000, guid: 2d4d9f9b9dd9fc848872d944480e6e9d, type: 3}
+  description: A basic healing potion brewed from medicinal herbs. Restores 50 HP
+    instantly. Perfect for beginners and short adventures.
+  itemType: 0
+  stackable: 1
+  maxStack: 15
+  healHP: 50
+  healMP: 0
+  buyPrice: 200
+  sellPrice: 100
