@@ -49,6 +49,8 @@ public class PlayerController : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
 
         dynamicMat = new PhysicsMaterial2D("DynamicPlayerMat");
+        dynamicMat.friction = 0f;
+        dynamicMat.bounciness = 0f;
         rb.sharedMaterial = dynamicMat;
 
         UpdateAnimationState();
@@ -65,12 +67,6 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
         isGrounded = Physics2D.OverlapBox(groundCheck.position, groundBoxSize, 0f, groundLayer);
-
-        if (dynamicMat != null)
-        {
-            if (isGrounded) dynamicMat.friction = 1f;
-            else dynamicMat.friction = 0f;
-        }
 
         moveInput = Input.GetAxis("Horizontal");
 
@@ -159,7 +155,6 @@ public class PlayerController : MonoBehaviour
 
                 if (enemyHealth.currentHP <= 0)
                 {
-                    // XP akan otomatis didistribusikan oleh musuh saat mati via HealthSystem
                 }
             }
         }

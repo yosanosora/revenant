@@ -701,8 +701,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   data: {fileID: 11400000, guid: 3049f1cfe76634b4284dcfd73baeab32, type: 2}
-  minLevel: 3
-  maxLevel: 4
+  minLevel: 1
+  maxLevel: 3
   isBoss: 0
   fixedLevel: 0
   isTutorial: 0
@@ -771,7 +771,7 @@ MonoBehaviour:
   attackBoxSize: {x: 1.95, y: 2}
   playerLayer:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 1088
 --- !u!82 &2149645109119502602
 AudioSource:
   m_ObjectHideFlags: 0

@@ -33,6 +33,17 @@ public class AreaTransition : MonoBehaviour
         yield return StartCoroutine(Fade(1));
 
         player.transform.position = playerSpawnPoint.position;
+
+        GameObject ally = GameObject.FindGameObjectWithTag("Ally");
+        if (ally != null)
+        {
+            AllyAI allyAI = ally.GetComponent<AllyAI>();
+            if (allyAI != null && allyAI.isCompanionActive)
+            {
+                ally.transform.position = playerSpawnPoint.position;
+            }
+        }
+
         cam.minX = newMinX;
         cam.maxX = newMaxX;
         cam.minY = newMinY;

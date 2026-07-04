@@ -10,8 +10,8 @@ public class AllyAI : MonoBehaviour
 
     [Header("Movement & AI")]
     public float moveSpeed = 3f;
-    public float followDistance = 3f; // Jarak maksimum dari player sebelum mengejar
-    public float sightRange = 8f;     // Jarak pandang mencari musuh
+    public float followDistance = 3f;
+    public float sightRange = 8f;
 
     [Header("Combat")]
     public float attackRange = 1.5f;
@@ -32,17 +32,33 @@ public class AllyAI : MonoBehaviour
     private bool isAttacking = false;
     private Vector3 originalScale;
 
+    public bool isCompanionActive
+    {
+        get
+        {
+            if (string.IsNullOrEmpty(requiredFlag)) return true;
+            if (FlagManager.instance == null) return false;
+            return FlagManager.instance.HasFlag(requiredFlag);
+        }
+    }
+    
+    public static AllyAI instance;
+
+    void Awake()
+    {
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        
+        instance = this;
+        DontDestroyOnLoad(gameObject);
+
+    }
+
     void Start()
     {
-        // 1. Cek Flag
-        if (!string.IsNullOrEmpty(requiredFlag))
-        {
-            if (FlagManager.instance == null || !FlagManager.instance.HasFlag(requiredFlag))
-            {
-                gameObject.SetActive(false);
-                return;
-            }
-        }
 
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
@@ -52,10 +68,13 @@ public class AllyAI : MonoBehaviour
 
         GameObject p = GameObject.FindGameObjectWithTag("Player");
         if (p != null) playerTarget = p.transform;
+
     }
 
     void Update()
     {
+        if (!isCompanionActive) return;
+
         if (health != null && health.currentHP <= 0)
         {
             ChangeState(AllyState.Dead);
@@ -70,12 +89,10 @@ public class AllyAI : MonoBehaviour
 
         if (currentState == AllyState.Dead || currentState == AllyState.Stunned || playerTarget == null) return;
 
-        // Cari Musuh
         FindNearestEnemy();
 
         if (currentEnemyTarget != null)
         {
-            // Ada Musuh
             float distToEnemy = Vector2.Distance(transform.position, currentEnemyTarget.position);
             
             if (distToEnemy <= attackRange)
@@ -90,7 +107,6 @@ public class AllyAI : MonoBehaviour
         }
         else
         {
-            // Tidak Ada Musuh, Ikuti Player
             float distToPlayer = Vector2.Distance(transform.position, playerTarget.position);
 
             if (distToPlayer > followDistance)
@@ -194,12 +210,10 @@ public class AllyAI : MonoBehaviour
         }
         else
         {
-            // Jika masih cooldown, ubah ke idle sebentar
             ChangeState(AllyState.Idle);
         }
     }
 
-    // Dipanggil dari Animation Event
     public void DealDamage()
     {
         if (attackPoint == null) return;
@@ -215,7 +229,6 @@ public class AllyAI : MonoBehaviour
         }
     }
 
-    // Dipanggil dari Animation Event
     public void EndAttack()
     {
         isAttacking = false;

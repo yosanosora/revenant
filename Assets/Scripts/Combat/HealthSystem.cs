@@ -7,6 +7,10 @@ public class HealthSystem : MonoBehaviour
     public float currentHP;
     private bool isDead = false;
 
+    private Coroutine flashCoroutine;
+    private Color originalColor;
+    private bool colorInitialized = false;
+
     [HideInInspector] public bool isTutorialTarget = false;
     public UnityEvent onDeathEvent;
 
@@ -52,7 +56,9 @@ public class HealthSystem : MonoBehaviour
                 StartCoroutine(KnockbackRoutine(knockbackForce));
             }
         }
-        StartCoroutine(HitFlashRoutine());
+        
+        if (flashCoroutine != null) StopCoroutine(flashCoroutine);
+        flashCoroutine = StartCoroutine(HitFlashRoutine());
 
         if (currentHP <= 0)
         {
@@ -67,10 +73,14 @@ public class HealthSystem : MonoBehaviour
         SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
         if (sr != null)
         {
-            Color orig = sr.color;
+            if (!colorInitialized) 
+            {
+                originalColor = sr.color;
+                colorInitialized = true;
+            }
             sr.color = new Color(1f, 0.5f, 0.5f, 1f); 
             yield return new WaitForSeconds(0.15f);
-            sr.color = orig;
+            sr.color = originalColor;
         }
     }
 

@@ -42,17 +42,9 @@ public class EnemyAI : MonoBehaviour
             return;
         }
 
-        if (target == null)
-        {
-            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
-            if (playerObj != null)
-            {
-                target = playerObj.transform;
-                targetHealth = target.GetComponent<HealthSystem>();
-            }
-        }
+        FindNearestTarget();
 
-        if (target == null || (targetHealth != null && targetHealth.currentHP <= 0))
+        if (target == null)
         {
             ChangeState(EnemyState.Idle);
             return;
@@ -178,5 +170,47 @@ public class EnemyAI : MonoBehaviour
     public void EndAttack()
     {
         isAttacking = false;
+    }
+
+    void FindNearestTarget()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        GameObject ally = GameObject.FindGameObjectWithTag("Ally");
+
+        Transform closest = null;
+        float closestDist = Mathf.Infinity;
+
+        if (player != null)
+        {
+            HealthSystem ph = player.GetComponent<HealthSystem>();
+            if (ph != null && ph.currentHP > 0)
+            {
+                closestDist = Vector2.Distance(transform.position, player.transform.position);
+                closest = player.transform;
+            }
+        }
+
+        if (ally != null)
+        {
+            HealthSystem ah = ally.GetComponent<HealthSystem>();
+            if (ah != null && ah.currentHP > 0)
+            {
+                float dist = Vector2.Distance(transform.position, ally.transform.position);
+                if (dist < closestDist)
+                {
+                    closest = ally.transform;
+                }
+            }
+        }
+
+        target = closest;
+        if (target != null)
+        {
+            targetHealth = target.GetComponent<HealthSystem>();
+        }
+        else
+        {
+            targetHealth = null;
+        }
     }
 }

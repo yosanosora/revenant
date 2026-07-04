@@ -19,6 +19,16 @@ public class SceneSpawnPoint : MonoBehaviour
             if (player != null)
             {
                 player.transform.position = transform.position;
+
+                GameObject ally = GameObject.FindGameObjectWithTag("Ally");
+                if (ally != null && ally.activeInHierarchy)
+                {
+                    AllyAI allyAI = ally.GetComponent<AllyAI>();
+                    if (allyAI != null && allyAI.isCompanionActive)
+                    {
+                        ally.transform.position = transform.position;
+                    }
+                }
                 
                 if (cam != null)
                 {

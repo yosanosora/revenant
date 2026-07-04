@@ -914,15 +914,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentState: 0
   target: {fileID: 0}
-  moveSpeed: 4
-  attackRange: 3
+  moveSpeed: 2.5
+  attackRange: 4.5
   attackCooldown: 2
-  attackKnockback: 6
+  attackKnockback: 10
   attackPoint: {fileID: 5957742573055735641}
   attackBoxSize: {x: 3.7, y: 4.5}
   playerLayer:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 1088
 --- !u!82 &9189884346373573075
 AudioSource:
   m_ObjectHideFlags: 0
