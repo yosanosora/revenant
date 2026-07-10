@@ -35,7 +35,7 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler,
         inventoryItem = item;
 
         itemPortrait.sprite = item.item.icon;
-        quantity.text = item.quantity.ToString();
+        quantity.text = item.quantity > 1 ? item.quantity.ToString() : "";
     }
 
     public void SetSelected(bool selected)
@@ -87,5 +87,15 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler,
         {
             Destroy(gameObject);
         }
+    }
+
+    public void SetEmpty()
+    {
+        inventoryItem = null;
+
+        itemPortrait.enabled = false;
+        quantity.text = "";
+
+        SetBorderAlpha(0.3f);
     }
 }

@@ -8,7 +8,7 @@ public class InventoryManager : MonoBehaviour
     public static event Action OnGoldChanged;
 
     [Header("Inventory")]
-    public int maxSlots = 31;
+    public int maxSlots = 32;
     public List<InventoryItem> items = new();
 
     [Header("Gold")]

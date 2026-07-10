@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 591d3633f3ac22b48a70888a2d302720, type: 3}
+  m_Name: Whirlwind
+  m_EditorClassIdentifier: 
+  skillName: Whirlwind
+  icon: {fileID: 21300000, guid: 1e4c00ec32702a94195794d939f6e581, type: 3}
+  description: Spin rapidly with blade, dealing medium damage to all surrounding
+    enemies
+  baseDamage: 15
+  manaCost: 10
+  cooldown: 10
+  skillType: 1
+  requiredLevel: 8

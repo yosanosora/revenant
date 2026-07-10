@@ -62,19 +62,25 @@ public class InventoryUI : MonoBehaviour
 
     public void RefreshInventory()
     {
-        // Hapus semua slot lama
         foreach (Transform child in itemGrid)
         {
             Destroy(child.gameObject);
         }
 
-        // Buat slot baru
-        foreach (InventoryItem item in InventoryManager.Instance.items)
+        for (int i = 0; i < InventoryManager.Instance.maxSlots; i++)
         {
             GameObject slot = Instantiate(itemSlotPrefab, itemGrid);
 
             ItemSlotUI slotUI = slot.GetComponent<ItemSlotUI>();
-            slotUI.Setup(item);
+
+            if (i < InventoryManager.Instance.items.Count)
+            {
+                slotUI.Setup(InventoryManager.Instance.items[i]);
+            }
+            else
+            {
+                slotUI.SetEmpty();
+            }
         }
     }
 
