@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [System.Serializable]
@@ -14,6 +15,8 @@ public class Stats
     private float atkGrowth = 2f;
     private float defGrowth = 1.5f;
     private float spdGrowth = 0.5f;
+
+    public List<SkillData> unlockedSkills = new();
 
     public float MaxHP => baseHP + (level * hpGrowth);
     public float Attack => baseAttack + (level * atkGrowth);

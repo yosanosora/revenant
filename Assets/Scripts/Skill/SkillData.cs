@@ -19,6 +19,22 @@ public class SkillData : ScriptableObject
     public SkillType skillType;
     public int requiredLevel;
 
+    public enum SkillState
+    {
+        Locked,
+        Unlocked,
+        Equipped
+    }
+
+    [HideInInspector]
+    public SkillState state;
+
+    [HideInInspector]
+    public bool isUnlocked;
+
+    [HideInInspector]
+    public bool isEquipped;
+
     public int GetDamage(int playerLevel)
     {
         return baseDamage * playerLevel;

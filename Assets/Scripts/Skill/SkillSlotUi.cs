@@ -6,7 +6,13 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
 {
     [SerializeField] private Image icon;
     [SerializeField] private Image border;
-    
+
+    [SerializeField] private Image stateIcon;
+
+    [SerializeField] private Sprite lockIcon;
+    [SerializeField] private Sprite unlockIcon;
+    [SerializeField] private Sprite equippedIcon;
+
     public int playerLevel = 1;
 
     private SkillData skill;
@@ -25,24 +31,78 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
         if (ps != null && ps.stats != null)
             playerLevel = ps.stats.level;
 
-        isLocked = playerLevel < skill.requiredLevel;
+        bool isUnlocked = ps != null && ps.stats != null && ps.stats.unlockedSkills != null && ps.stats.unlockedSkills.Contains(skill)
+                          || skill.isUnlocked;
 
-        if (isLocked)
-            icon.color = new Color(1, 1, 1, 0.4f);
+        if (!isUnlocked)
+        {
+            if (playerLevel < skill.requiredLevel)
+            {
+                icon.color = new Color(1, 1, 1, 0.4f);
+
+                if (stateIcon != null)
+                {
+                    stateIcon.enabled = true;
+                    stateIcon.sprite = lockIcon;
+                }
+            }
+            else
+            {
+                icon.color = Color.white;
+
+                if (stateIcon != null)
+                {
+                    stateIcon.enabled = true;
+                    stateIcon.sprite = unlockIcon;
+                }
+            }
+        }
         else
+        {
             icon.color = Color.white;
+
+            if (skill.isEquipped)
+            {
+                if (stateIcon != null)
+                {
+                    stateIcon.enabled = true;
+                    stateIcon.sprite = equippedIcon;
+                }
+
+                if (border != null)
+                    border.color = Color.green;
+            }
+            else
+            {
+                if (stateIcon != null)
+                    stateIcon.enabled = false;
+
+                if (border != null)
+                    border.color = Color.white;
+            }
+        }
+
+        isLocked = !isUnlocked && (playerLevel < skill.requiredLevel);
 
         SetBorderAlpha(0.3f);
     }
 
     public void OnPointerClick(PointerEventData eventData)
     {
-        // Always show detail so player can view info even if locked.
-        SkillDetailUI.Instance.ShowSkill(skill);
+        if (eventData.button == PointerEventData.InputButton.Left)
+        {
+            SkillDetailUI.Instance.ShowSkill(skill);
 
-        // Only select the slot if it's not locked.
-        if (!isLocked)
-            SkillUI.Instance.SelectSlot(this);
+            if (!isLocked)
+                SkillUI.Instance.SelectSlot(this);
+        }
+
+        if (eventData.button == PointerEventData.InputButton.Right)
+        {
+            Debug.Log("Klik kanan");
+
+            UnlockModalUI.Instance.Show(skill);
+        }
     }
 
     private void SetBorderAlpha(float alpha)
