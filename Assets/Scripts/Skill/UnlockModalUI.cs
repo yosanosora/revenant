@@ -6,7 +6,19 @@ using UnityEngine.EventSystems;
 
 public class UnlockModalUI : MonoBehaviour
 {
-    public static UnlockModalUI Instance;
+    private static UnlockModalUI instance;
+    public static UnlockModalUI Instance
+    {
+        get
+        {
+            if (instance == null)
+            {
+                instance = FindInstance();
+            }
+            return instance;
+        }
+        private set => instance = value;
+    }
 
     [Header("UI")]
     [SerializeField] private GameObject panel;
@@ -35,6 +47,18 @@ public class UnlockModalUI : MonoBehaviour
 
         if (unlockButton != null)
             unlockButton.onClick.AddListener(UnlockSkill);
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
+    }
+
+    private static UnlockModalUI FindInstance()
+    {
+        var found = Object.FindObjectsOfType<UnlockModalUI>(true);
+        return found != null && found.Length > 0 ? found[0] : null;
     }
 
     public void Show(SkillData skill)

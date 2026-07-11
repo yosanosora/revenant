@@ -91,17 +91,28 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
     {
         if (eventData.button == PointerEventData.InputButton.Left)
         {
-            SkillDetailUI.Instance.ShowSkill(skill);
+            if (SkillDetailUI.Instance != null)
+                SkillDetailUI.Instance.ShowSkill(skill);
+            else
+                Debug.LogWarning("SkillDetailUI.Instance is null on left-click.");
 
             if (!isLocked)
-                SkillUI.Instance.SelectSlot(this);
+            {
+                if (SkillUI.Instance != null)
+                    SkillUI.Instance.SelectSlot(this);
+                else
+                    Debug.LogWarning("SkillUI.Instance is null when selecting slot.");
+            }
         }
 
         if (eventData.button == PointerEventData.InputButton.Right)
         {
             Debug.Log("Klik kanan");
 
-            UnlockModalUI.Instance.Show(skill);
+            if (UnlockModalUI.Instance != null)
+                UnlockModalUI.Instance.Show(skill);
+            else
+                Debug.LogWarning("UnlockModalUI.Instance is null when opening unlock modal.");
         }
     }
 
