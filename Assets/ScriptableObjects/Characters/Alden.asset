@@ -12,7 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81ed92c534ab1424f835825c87d91b0b, type: 3}
   m_Name: Alden
   m_EditorClassIdentifier: 
+  characterName: Alden
   baseHP: 120
+  baseMana: 40
   baseAttack: 30
   baseDefense: 7
   baseSpeed: 5

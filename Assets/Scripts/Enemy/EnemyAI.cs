@@ -2,17 +2,18 @@ using UnityEngine;
 
 public class EnemyAI : MonoBehaviour
 {
-    public enum EnemyState { Idle, Chase, Attack, Dead }
+    public enum EnemyState { Idle, Chase, Attack, Stunned, Dead }
     public EnemyState currentState = EnemyState.Idle;
 
     public Transform target;
     public float moveSpeed = 2f;
     public float attackRange = 2f;
     public float attackCooldown = 1.5f;
+    public float attackKnockback = 3f;
 
     [Header("Hitbox Setup")]
     public Transform attackPoint;
-    public float attackRadius = 0.5f;
+    public Vector2 attackBoxSize = new Vector2(2f, 1.5f);
     public LayerMask playerLayer;
 
     private bool isAttacking = false;
@@ -22,6 +23,7 @@ public class EnemyAI : MonoBehaviour
     private Combat combat;
     private HealthSystem health;
     private HealthSystem targetHealth;
+    private Vector3 originalScale;
 
     void Start()
     {
@@ -29,9 +31,7 @@ public class EnemyAI : MonoBehaviour
         anim = GetComponent<Animator>();
         combat = GetComponent<Combat>();
         health = GetComponent<HealthSystem>();
-
-        if (target != null)
-            targetHealth = target.GetComponent<HealthSystem>();
+        originalScale = transform.localScale;
     }
 
     void Update()
@@ -42,7 +42,9 @@ public class EnemyAI : MonoBehaviour
             return;
         }
 
-        if (target == null || (targetHealth != null && targetHealth.currentHP <= 0))
+        FindNearestTarget();
+
+        if (target == null)
         {
             ChangeState(EnemyState.Idle);
             return;
@@ -52,6 +54,8 @@ public class EnemyAI : MonoBehaviour
 
         switch (currentState)
         {
+            case EnemyState.Stunned:
+                break;
             case EnemyState.Idle:
                 if (dist <= attackRange * 3f)
                     ChangeState(EnemyState.Chase);
@@ -79,22 +83,41 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
-    void ChangeState(EnemyState newState)
+    public void ChangeState(EnemyState newState)
     {
         if (currentState == newState) return;
         
         currentState = newState;
 
-        if (currentState == EnemyState.Idle || currentState == EnemyState.Attack)
+        if (currentState == EnemyState.Idle || currentState == EnemyState.Attack || currentState == EnemyState.Stunned)
         {
             anim.SetBool("isMoving", false);
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            if (currentState != EnemyState.Stunned) 
+                rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
         }
 
-        if (currentState == EnemyState.Idle || currentState == EnemyState.Dead)
+        if (currentState == EnemyState.Dead)
+        {
+            isAttacking = false;
+            anim.SetBool("isMoving", false);
+            anim.ResetTrigger("Attack");
+            rb.linearVelocity = Vector2.zero;
+            this.enabled = false;
+        }
+        else if (currentState == EnemyState.Idle)
         {
             anim.ResetTrigger("Attack");
         }
+    }
+
+    void FaceTarget()
+    {
+        if (target == null) return;
+        Vector2 direction = (target.position - transform.position).normalized;
+        if (direction.x > 0.01f)
+            transform.localScale = new Vector3(Mathf.Abs(originalScale.x), originalScale.y, originalScale.z);
+        else if (direction.x < -0.01f)
+            transform.localScale = new Vector3(-Mathf.Abs(originalScale.x), originalScale.y, originalScale.z);
     }
 
     void MoveToTarget()
@@ -104,14 +127,13 @@ public class EnemyAI : MonoBehaviour
         Vector2 direction = (target.position - transform.position).normalized;
         rb.linearVelocity = new Vector2(direction.x * moveSpeed, rb.linearVelocity.y);
 
-        if (direction.x > 0.01f)
-            transform.localScale = new Vector3(1, 1, 1);
-        else if (direction.x < -0.01f)
-            transform.localScale = new Vector3(-1, 1, 1);
+        FaceTarget();
     }
 
     void TryAttack()
     {
+        FaceTarget();
+
         if (Time.time >= lastAttackTime + attackCooldown)
         {
             lastAttackTime = Time.time;
@@ -126,14 +148,14 @@ public class EnemyAI : MonoBehaviour
 
     public void DealDamage()
     {
-        Collider2D[] hitPlayers = Physics2D.OverlapCircleAll(attackPoint.position, attackRadius, playerLayer);
+        Collider2D[] hitPlayers = Physics2D.OverlapBoxAll(attackPoint.position, attackBoxSize, 0f, playerLayer);
 
         foreach (Collider2D player in hitPlayers)
         {
             HealthSystem ph = player.GetComponent<HealthSystem>();
             if (ph != null && ph.currentHP > 0)
             {
-                combat.AttackTarget(ph);
+                combat.AttackTarget(ph, attackKnockback);
             }
         }
     }
@@ -142,11 +164,53 @@ public class EnemyAI : MonoBehaviour
     {
         if (attackPoint == null) return;
         Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(attackPoint.position, attackRadius);
+        Gizmos.DrawWireCube(attackPoint.position, attackBoxSize);
     }
 
     public void EndAttack()
     {
         isAttacking = false;
+    }
+
+    void FindNearestTarget()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        GameObject ally = GameObject.FindGameObjectWithTag("Ally");
+
+        Transform closest = null;
+        float closestDist = Mathf.Infinity;
+
+        if (player != null)
+        {
+            HealthSystem ph = player.GetComponent<HealthSystem>();
+            if (ph != null && ph.currentHP > 0)
+            {
+                closestDist = Vector2.Distance(transform.position, player.transform.position);
+                closest = player.transform;
+            }
+        }
+
+        if (ally != null)
+        {
+            HealthSystem ah = ally.GetComponent<HealthSystem>();
+            if (ah != null && ah.currentHP > 0)
+            {
+                float dist = Vector2.Distance(transform.position, ally.transform.position);
+                if (dist < closestDist)
+                {
+                    closest = ally.transform;
+                }
+            }
+        }
+
+        target = closest;
+        if (target != null)
+        {
+            targetHealth = target.GetComponent<HealthSystem>();
+        }
+        else
+        {
+            targetHealth = null;
+        }
     }
 }

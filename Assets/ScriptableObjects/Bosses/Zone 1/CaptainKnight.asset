@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a14142920d1a8c84a80ee8d87000a82a, type: 3}
   m_Name: CaptainKnight
   m_EditorClassIdentifier: 
+  enemyName: Captain Knight
   baseHP: 300
   baseAttack: 35
   baseDefense: 10

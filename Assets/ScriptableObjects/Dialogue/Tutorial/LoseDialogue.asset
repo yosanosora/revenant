@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a059e02b636bb48a3c7368cff62dfe, type: 3}
+  m_Name: LoseDialogue
+  m_EditorClassIdentifier: 
+  lines:
+  - speakerName: Alden
+    sentence: What's up, Lugh? Losing your edge?
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: Tch, come on, give me a break. I just slipped up a little.
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: Well, I guess that covers everything.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: ' Yeah, we''ve grown a lot over the past several years. Now, maybe
+      I can beat him.'
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: Hold on. You've still got a long way to go. For now, let's just see
+      what's going on in the city.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}

@@ -6,6 +6,8 @@ public class AreaTransition : MonoBehaviour
     public CameraFollow cam;
     public float newMinX;
     public float newMaxX;
+    public float newMinY = -5f;
+    public float newMaxY = 5f;
     public Transform playerSpawnPoint;
 
     public GameObject fadePanel;
@@ -15,21 +17,41 @@ public class AreaTransition : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            StartCoroutine(Transition());
+            StartCoroutine(Transition(other.gameObject));
         }
     }
 
-    IEnumerator Transition()
+    IEnumerator Transition(GameObject player)
     {
+        PlayerController playerMoveScript = player.GetComponent<PlayerController>();
+        if (playerMoveScript != null)
+        {
+            playerMoveScript.StopMovement();
+            playerMoveScript.enabled = false;
+        }
+
         yield return StartCoroutine(Fade(1));
 
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
         player.transform.position = playerSpawnPoint.position;
+
+        GameObject ally = GameObject.FindGameObjectWithTag("Ally");
+        if (ally != null)
+        {
+            AllyAI allyAI = ally.GetComponent<AllyAI>();
+            if (allyAI != null && allyAI.isCompanionActive)
+            {
+                ally.transform.position = playerSpawnPoint.position;
+            }
+        }
 
         cam.minX = newMinX;
         cam.maxX = newMaxX;
+        cam.minY = newMinY;
+        cam.maxY = newMaxY;
 
         yield return StartCoroutine(Fade(0));
+
+        if (playerMoveScript != null) playerMoveScript.enabled = true;
     }
 
     IEnumerator Fade(float target)

@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: e04f86c331587d244b53d6424c4d68d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3026186990901495480
+    second: knight_iron_walk_0
+  - first:
+      213: -6417602910380753542
+    second: knight_iron_walk_1
+  - first:
+      213: -3161570428790787823
+    second: knight_iron_walk_2
+  - first:
+      213: 42710634594101026
+    second: knight_iron_walk_3
+  - first:
+      213: -8912176916975880721
+    second: knight_iron_walk_4
+  - first:
+      213: 3075171394203383408
+    second: knight_iron_walk_5
+  - first:
+      213: 9011037795369271110
+    second: knight_iron_walk_6
+  - first:
+      213: 8537726142630670499
+    second: knight_iron_walk_7
+  - first:
+      213: 6077471886086027691
+    second: knight_iron_walk_8
+  - first:
+      213: -3703340106869089208
+    second: knight_iron_walk_9
+  - first:
+      213: 4811443432256400385
+    second: knight_iron_walk_10
+  - first:
+      213: -3313354445811914652
+    second: knight_iron_walk_11
+  - first:
+      213: 2895323082398669048
+    second: knight_iron_walk_12
+  - first:
+      213: 2566221595315480157
+    second: knight_iron_walk_13
+  - first:
+      213: 7124535422911443919
+    second: knight_iron_walk_14
+  - first:
+      213: -6704538870753462233
+    second: knight_iron_walk_15
+  - first:
+      213: 8971647302026572717
+    second: knight_iron_walk_16
+  - first:
+      213: -5596047518555669779
+    second: knight_iron_walk_17
+  - first:
+      213: -7737456087463738222
+    second: knight_iron_walk_18
+  - first:
+      213: -7481457112583554410
+    second: knight_iron_walk_19
+  - first:
+      213: 2863769205357079072
+    second: knight_iron_walk_20
+  - first:
+      213: 8955346273696213758
+    second: knight_iron_walk_21
+  - first:
+      213: -6599580245630544576
+    second: knight_iron_walk_22
+  - first:
+      213: -4869612652451648223
+    second: knight_iron_walk_23
+  - first:
+      213: 4348052185225837345
+    second: knight_iron_walk_24
+  - first:
+      213: -2455338296568327862
+    second: knight_iron_walk_25
+  - first:
+      213: -670445492750466166
+    second: knight_iron_walk_26
+  - first:
+      213: 146294070245445729
+    second: knight_iron_walk_27
+  - first:
+      213: 3106214899582311847
+    second: knight_iron_walk_28
+  - first:
+      213: 6043279588798808612
+    second: knight_iron_walk_29
+  - first:
+      213: 4891161059409318667
+    second: knight_iron_walk_30
+  - first:
+      213: -5701777700687682761
+    second: knight_iron_walk_31
+  - first:
+      213: -6721427742028091032
+    second: knight_iron_walk_32
+  - first:
+      213: 2861353508936410128
+    second: knight_iron_walk_33
+  - first:
+      213: 1466907389162168002
+    second: knight_iron_walk_34
+  - first:
+      213: -6524063569452260343
+    second: knight_iron_walk_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knight_iron_walk_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 192
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849786717f2d006d0800000000000000
+      internalID: -3026186990901495480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 193
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7dfd39a72810f6a0800000000000000
+      internalID: -6417602910380753542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 192
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111bb8b1278df14d0800000000000000
+      internalID: -3161570428790787823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 191
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227ec1b881db79000800000000000000
+      internalID: 42710634594101026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 191
+        width: 38
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe577301056915480800000000000000
+      internalID: -8912176916975880721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 193
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0767fee07143daa20800000000000000
+      internalID: 3075171394203383408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 192
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fba92e123ad0d70800000000000000
+      internalID: 9011037795369271110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_7
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 191
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0311121b81c7670800000000000000
+      internalID: 8537726142630670499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 191
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9b4960b74875450800000000000000
+      internalID: 6077471886086027691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_9
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 128
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c5c9f3bc71b9cc0800000000000000
+      internalID: -3703340106869089208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_10
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 128
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c678c3f4ea5c240800000000000000
+      internalID: 4811443432256400385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_11
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 129
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4686b6abfa99402d0800000000000000
+      internalID: -3313354445811914652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_12
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 129
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f89c5cd0014e2820800000000000000
+      internalID: 2895323082398669048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_13
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 129
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5627bbc1fc0d9320800000000000000
+      internalID: 2566221595315480157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_14
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 129
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3f250483f6fd260800000000000000
+      internalID: 7124535422911443919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_15
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 128
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728f0f15b61b4f2a0800000000000000
+      internalID: -6704538870753462233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_16
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 128
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3b267ffa1b18c70800000000000000
+      internalID: 8971647302026572717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_17
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 128
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea78465e68d652b0800000000000000
+      internalID: -5596047518555669779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_18
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 63
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2944a89eea80f9490800000000000000
+      internalID: -7737456087463738222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 63
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a332205668c2890800000000000000
+      internalID: -7481457112583554410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_20
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ae20c5be62eb720800000000000000
+      internalID: 2863769205357079072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_21
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 63
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efae74c0df7c74c70800000000000000
+      internalID: 8955346273696213758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 63
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04591809bb49964a0800000000000000
+      internalID: -6599580245630544576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_23
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 63
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d2fd8c719ab6cb0800000000000000
+      internalID: -4869612652451648223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_24
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 32
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b3f3dec62675c30800000000000000
+      internalID: 4348052185225837345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_25
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 63
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41d1a504d2ecedd0800000000000000
+      internalID: -2455338296568327862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_26
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 63
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83c853606912b6f0800000000000000
+      internalID: -670445492750466166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_27
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160d9b98eadb70200800000000000000
+      internalID: 146294070245445729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad11a56efd7b1b20800000000000000
+      internalID: 3106214899582311847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_29
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422c8b074ca0ed350800000000000000
+      internalID: 6043279588798808612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_30
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03d05da115e0e340800000000000000
+      internalID: 4891161059409318667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_31
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733644af3673fd0b0800000000000000
+      internalID: -5701777700687682761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_32
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861b5fc8411b8b2a0800000000000000
+      internalID: -6721427742028091032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_33
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 0
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014e8f43bd195b720800000000000000
+      internalID: 2861353508936410128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_34
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 0
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce18699f708b5410800000000000000
+      internalID: 1466907389162168002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knight_iron_walk_35
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 0
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9042bb2efbed575a0800000000000000
+      internalID: -6524063569452260343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      knight_iron_walk_0: -3026186990901495480
+      knight_iron_walk_1: -6417602910380753542
+      knight_iron_walk_10: 4811443432256400385
+      knight_iron_walk_11: -3313354445811914652
+      knight_iron_walk_12: 2895323082398669048
+      knight_iron_walk_13: 2566221595315480157
+      knight_iron_walk_14: 7124535422911443919
+      knight_iron_walk_15: -6704538870753462233
+      knight_iron_walk_16: 8971647302026572717
+      knight_iron_walk_17: -5596047518555669779
+      knight_iron_walk_18: -7737456087463738222
+      knight_iron_walk_19: -7481457112583554410
+      knight_iron_walk_2: -3161570428790787823
+      knight_iron_walk_20: 2863769205357079072
+      knight_iron_walk_21: 8955346273696213758
+      knight_iron_walk_22: -6599580245630544576
+      knight_iron_walk_23: -4869612652451648223
+      knight_iron_walk_24: 4348052185225837345
+      knight_iron_walk_25: -2455338296568327862
+      knight_iron_walk_26: -670445492750466166
+      knight_iron_walk_27: 146294070245445729
+      knight_iron_walk_28: 3106214899582311847
+      knight_iron_walk_29: 6043279588798808612
+      knight_iron_walk_3: 42710634594101026
+      knight_iron_walk_30: 4891161059409318667
+      knight_iron_walk_31: -5701777700687682761
+      knight_iron_walk_32: -6721427742028091032
+      knight_iron_walk_33: 2861353508936410128
+      knight_iron_walk_34: 1466907389162168002
+      knight_iron_walk_35: -6524063569452260343
+      knight_iron_walk_4: -8912176916975880721
+      knight_iron_walk_5: 3075171394203383408
+      knight_iron_walk_6: 9011037795369271110
+      knight_iron_walk_7: 8537726142630670499
+      knight_iron_walk_8: 6077471886086027691
+      knight_iron_walk_9: -3703340106869089208
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

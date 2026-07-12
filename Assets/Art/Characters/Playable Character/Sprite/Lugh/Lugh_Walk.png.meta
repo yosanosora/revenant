@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: f08f5d109fdf74948bf548e8531564fa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9131480430104523750
+    second: Lugh_Walk_0
+  - first:
+      213: -5948553817842143822
+    second: Lugh_Walk_1
+  - first:
+      213: 336299027229788312
+    second: Lugh_Walk_2
+  - first:
+      213: 3583753357396070434
+    second: Lugh_Walk_3
+  - first:
+      213: -3282389228097918175
+    second: Lugh_Walk_4
+  - first:
+      213: 3376659841276111639
+    second: Lugh_Walk_5
+  - first:
+      213: 2819859070642862775
+    second: Lugh_Walk_6
+  - first:
+      213: 4049055953589184808
+    second: Lugh_Walk_7
+  - first:
+      213: -1947578263230051435
+    second: Lugh_Walk_8
+  - first:
+      213: -2465642807364812260
+    second: Lugh_Walk_9
+  - first:
+      213: 937320492057947837
+    second: Lugh_Walk_10
+  - first:
+      213: 482675359025688529
+    second: Lugh_Walk_11
+  - first:
+      213: -7796011162871158163
+    second: Lugh_Walk_12
+  - first:
+      213: -5135947203544702612
+    second: Lugh_Walk_13
+  - first:
+      213: -3258106445467268491
+    second: Lugh_Walk_14
+  - first:
+      213: -2093292550277749919
+    second: Lugh_Walk_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 210
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lugh_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1899
+        width: 416
+        height: 552
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c4032fde6764180800000000000000
+      internalID: -9131480430104523750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1899
+        width: 401
+        height: 553
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bda938c1dd727da0800000000000000
+      internalID: -5948553817842143822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1898
+        width: 399
+        height: 554
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8984758fe26caa400800000000000000
+      internalID: 336299027229788312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 1899
+        width: 401
+        height: 553
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220d436e0bc0cb130800000000000000
+      internalID: 3583753357396070434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1272
+        width: 395
+        height: 563
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ba7ac436c9272d0800000000000000
+      internalID: -3282389228097918175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1272
+        width: 393
+        height: 563
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71be69e3c3e4cde20800000000000000
+      internalID: 3376659841276111639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1279
+        width: 394
+        height: 561
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bab45e62e6222720800000000000000
+      internalID: 2819859070642862775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 1279
+        width: 391
+        height: 562
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8292d5ddfe2213830800000000000000
+      internalID: 4049055953589184808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 641
+        width: 434
+        height: 561
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b86e763efc8f4e0800000000000000
+      internalID: -1947578263230051435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_9
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 647
+        width: 368
+        height: 551
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1206042ee648cdd0800000000000000
+      internalID: -2465642807364812260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_10
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 642
+        width: 370
+        height: 560
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeeec97508020d00800000000000000
+      internalID: 937320492057947837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_11
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 641
+        width: 361
+        height: 561
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df6f848eaec2b600800000000000000
+      internalID: 482675359025688529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_12
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 29
+        width: 300
+        height: 568
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6aa51407210fc390800000000000000
+      internalID: -7796011162871158163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_13
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 29
+        width: 358
+        height: 568
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61ae83da3379b8b0800000000000000
+      internalID: -5135947203544702612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_14
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 29
+        width: 343
+        height: 568
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a43853371e8c2d0800000000000000
+      internalID: -3258106445467268491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lugh_Walk_15
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 29
+        width: 365
+        height: 568
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16329b9248123f2e0800000000000000
+      internalID: -2093292550277749919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e830c11f523cd51449707f1f63f8924c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lugh_Walk_0: -9131480430104523750
+      Lugh_Walk_1: -5948553817842143822
+      Lugh_Walk_10: 937320492057947837
+      Lugh_Walk_11: 482675359025688529
+      Lugh_Walk_12: -7796011162871158163
+      Lugh_Walk_13: -5135947203544702612
+      Lugh_Walk_14: -3258106445467268491
+      Lugh_Walk_15: -2093292550277749919
+      Lugh_Walk_2: 336299027229788312
+      Lugh_Walk_3: 3583753357396070434
+      Lugh_Walk_4: -3282389228097918175
+      Lugh_Walk_5: 3376659841276111639
+      Lugh_Walk_6: 2819859070642862775
+      Lugh_Walk_7: 4049055953589184808
+      Lugh_Walk_8: -1947578263230051435
+      Lugh_Walk_9: -2465642807364812260
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

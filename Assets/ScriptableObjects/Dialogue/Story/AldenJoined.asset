@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a059e02b636bb48a3c7368cff62dfe, type: 3}
+  m_Name: AldenJoined
+  m_EditorClassIdentifier: 
+  lines:
+  - speakerName: Lugh
+    sentence: Alden! What are you doing here?
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: I just wanted to get some fresh air.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: Stop joking around.
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: Since I'm already here, I'll keep an eye on you during your journey.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: Wait... are you saying you want to follow me to the Capital?
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: I'm just saying that you won't stand a chance against him on your own.
+      So I've made up my mind to join you in your quest for revenge.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: But it could be dangerous out there. Do you still want to come?
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: You can say whatever you want, but my mind won't change.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: Sigh. Okay, you can come. But if things become too dangerous, you should
+      leave before it's too late.
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: There's nothing to worry about as long as Alden is around.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
