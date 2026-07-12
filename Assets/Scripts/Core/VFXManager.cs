@@ -26,7 +26,6 @@ public class VFXManager : MonoBehaviour
         }
     }
 
-    // Memutar VFX di posisi tertentu (seperti cipratan darah / hit)
     public void PlayHitVFX(Vector3 position)
     {
         if (hitVFX != null)
@@ -36,7 +35,6 @@ public class VFXManager : MonoBehaviour
         }
     }
 
-    // Memutar VFX Level Up dan menempelkannya ke karakter agar ikut bergerak
     public void PlayLevelUpVFX(Transform target)
     {
         if (levelUpVFX != null)
@@ -46,13 +44,20 @@ public class VFXManager : MonoBehaviour
         }
     }
 
-    // Memutar VFX kematian
     public void PlayDeathVFX(Vector3 position)
     {
         if (deathVFX != null)
         {
             GameObject vfx = Instantiate(deathVFX, position, Quaternion.identity);
             Destroy(vfx, deathDuration);
+        }
+    }
+
+    public void PlayCustomVFX(GameObject prefab, Transform spawnPoint)
+    {
+        if (prefab != null && spawnPoint != null)
+        {
+            Instantiate(prefab, spawnPoint.position, prefab.transform.rotation);
         }
     }
 }

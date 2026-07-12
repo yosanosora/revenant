@@ -8,6 +8,12 @@ public class CameraFollow : MonoBehaviour
     public float smoothTimeY = 0.2f;
     public float verticalDeadZone = 1.5f;
 
+    [Header("Cutscene Settings")]
+    [Tooltip("Jika diisi, kamera akan mengikuti target ini alih-alih pemain.")]
+    public Transform overrideTarget;
+    [Tooltip("Waktu pergerakan kamera saat cutscene (semakin besar semakin lambat/sinematik)")]
+    public float cutsceneSmoothTime = 1.0f;
+
     [Header("Camera Bounds")]
     public float minX = -10f;
     public float maxX = 10f;
@@ -16,6 +22,7 @@ public class CameraFollow : MonoBehaviour
 
     private float targetY;
     private float velocityY = 0f;
+    private float velocityX = 0f;
 
     void Start()
     {
@@ -24,41 +31,74 @@ public class CameraFollow : MonoBehaviour
 
     void LateUpdate()
     {
-        if (player == null)
+        Transform activeTarget = overrideTarget != null ? overrideTarget : player;
+
+        if (activeTarget == null)
         {
-            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
-            if (playerObj != null)
+            if (overrideTarget == null)
             {
-                player = playerObj.transform;
-                targetY = player.position.y;
+                GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+                if (playerObj != null)
+                {
+                    player = playerObj.transform;
+                    activeTarget = player;
+                    targetY = activeTarget.position.y;
+                }
+                else
+                {
+                    return; 
+                }
             }
             else
             {
-                return; 
+                return;
             }
         }
 
-        float targetX = player.position.x;
-        
-        float playerY = player.position.y;
-        if (playerY > targetY + verticalDeadZone)
+        if (overrideTarget != null)
         {
-            targetY = playerY - verticalDeadZone;
+            // --- CUTSCENE MODE ---
+            float desiredX = activeTarget.position.x;
+            float desiredY = activeTarget.position.y;
+
+            desiredX = Mathf.Clamp(desiredX, minX, maxX);
+            desiredY = Mathf.Clamp(desiredY, minY, maxY);
+
+            float currentX = Mathf.Clamp(transform.position.x, minX, maxX);
+            float currentY = Mathf.Clamp(transform.position.y, minY, maxY);
+
+            float smoothedX = Mathf.SmoothDamp(currentX, desiredX, ref velocityX, cutsceneSmoothTime);
+            float smoothedY = Mathf.SmoothDamp(currentY, desiredY, ref velocityY, cutsceneSmoothTime);
+
+            transform.position = new Vector3(smoothedX, smoothedY, transform.position.z);
+            
+            targetY = smoothedY;
         }
-        else if (playerY < targetY - verticalDeadZone)
+        else
         {
-            targetY = playerY + verticalDeadZone;
+            // --- PLAYER MODE ---
+            float targetX = activeTarget.position.x;
+            float playerY = activeTarget.position.y;
+            
+            if (playerY > targetY + verticalDeadZone)
+            {
+                targetY = playerY - verticalDeadZone;
+            }
+            else if (playerY < targetY - verticalDeadZone)
+            {
+                targetY = playerY + verticalDeadZone;
+            }
+
+            targetY = Mathf.Clamp(targetY, minY, maxY);
+
+            float currentY = transform.position.y;
+            float smoothedY = Mathf.SmoothDamp(currentY, targetY, ref velocityY, smoothTimeY);
+
+            float clampedX = Mathf.Clamp(targetX, minX, maxX);
+            float clampedY = Mathf.Clamp(smoothedY, minY, maxY);
+
+            transform.position = new Vector3(clampedX, clampedY, transform.position.z);
         }
-
-        targetY = Mathf.Clamp(targetY, minY, maxY);
-
-        float currentY = transform.position.y;
-        float smoothedY = Mathf.SmoothDamp(currentY, targetY, ref velocityY, smoothTimeY);
-
-        float clampedX = Mathf.Clamp(targetX, minX, maxX);
-        float clampedY = Mathf.Clamp(smoothedY, minY, maxY);
-
-        transform.position = new Vector3(clampedX, clampedY, transform.position.z);
     }
 
     void OnDrawGizmosSelected()

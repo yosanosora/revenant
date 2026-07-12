@@ -42,19 +42,21 @@ public class AllyAI : MonoBehaviour
         }
     }
     
-    public static AllyAI instance;
+    public static System.Collections.Generic.Dictionary<string, AllyAI> activeCompanions = new System.Collections.Generic.Dictionary<string, AllyAI>();
 
     void Awake()
     {
-        if (instance != null && instance != this)
+        AllySetup setup = GetComponent<AllySetup>();
+        string charName = (setup != null && setup.data != null) ? setup.data.characterName : gameObject.name;
+
+        if (activeCompanions.ContainsKey(charName) && activeCompanions[charName] != null && activeCompanions[charName] != this)
         {
             Destroy(gameObject);
             return;
         }
         
-        instance = this;
+        activeCompanions[charName] = this;
         DontDestroyOnLoad(gameObject);
-
     }
 
     void Start()

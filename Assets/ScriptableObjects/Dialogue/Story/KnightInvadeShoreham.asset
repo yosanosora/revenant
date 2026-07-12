@@ -13,6 +13,41 @@ MonoBehaviour:
   m_Name: KnightInvadeShoreham
   m_EditorClassIdentifier: 
   lines:
+  - speakerName: Captain Knight
+    sentence: Listen up, people of Shoreham!
+    speakerSprite: {fileID: 0}
+  - speakerName: Townsperson
+    sentence: What's the Knights doing here?
+    speakerSprite: {fileID: 0}
+  - speakerName: Captain Knight
+    sentence: We're here to protect the people of Shoreham.
+    speakerSprite: {fileID: 0}
+  - speakerName: Townsperson
+    sentence: What are you going to do?
+    speakerSprite: {fileID: 0}
+  - speakerName: Captain Knight
+    sentence: "I know you're all worried about the war going on in the Kingdom of
+      Niergard. That's why we're here\u2014to protect you from those filthy mages."
+    speakerSprite: {fileID: 0}
   - speakerName: Knight
-    sentence: 
+    sentence: We will show them no mercy!
+    speakerSprite: {fileID: 0}
+  - speakerName: Captain Knight
+    sentence: 'And remember this: anyone who tries to hide those mages will be punished.'
+    speakerSprite: {fileID: 0}
+  - speakerName: Townsperson
+    sentence: Oh no... This is going to be bad.
+    speakerSprite: {fileID: 0}
+  - speakerName: Captain Knight
+    sentence: Everyone, please remain calm. We are acting under the orders of the
+      true ruler of Niergard himself, Lord Midas Reinhardt.
+    speakerSprite: {fileID: 0}
+  - speakerName: Lugh
+    sentence: ...
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Captain Knight
+    sentence: Well then, come on, men. We've got a lot of work to do.
+    speakerSprite: {fileID: 0}
+  - speakerName: Knight
+    sentence: Yes, sir.
     speakerSprite: {fileID: 0}

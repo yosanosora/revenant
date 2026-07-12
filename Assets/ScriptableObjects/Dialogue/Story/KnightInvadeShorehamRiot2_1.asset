@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a059e02b636bb48a3c7368cff62dfe, type: 3}
+  m_Name: KnightInvadeShorehamRiot2_1
+  m_EditorClassIdentifier: 
+  lines:
+  - speakerName: Knight
+    sentence: Who do you think you are, miss?
+    speakerSprite: {fileID: 0}
+  - speakerName: Lucy
+    sentence: Please stop! If you keep demanding taxes, I won't be able to run the
+      shop anymore.
+    speakerSprite: {fileID: 0}
+  - speakerName: Knight
+    sentence: That is not our concern. Our job is to protect this town and collect
+      taxes.
+    speakerSprite: {fileID: 0}
+  - speakerName: Lucy
+    sentence: And you call yourself a knight? You're doing nothing but collecting
+      taxes from the poor townspeople and always taking things without paying.
+    speakerSprite: {fileID: 0}
+  - speakerName: Knight
+    sentence: You! I will make you regret saying that!
+    speakerSprite: {fileID: 0}
+  - speakerName: Lyla
+    sentence: Stop right there!
+    speakerSprite: {fileID: 0}
+  - speakerName: Knight
+    sentence: Who's that?
+    speakerSprite: {fileID: 0}

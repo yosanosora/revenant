@@ -28,8 +28,11 @@ public class EventTrigger2D : MonoBehaviour
     public PlayerWeaponAction weaponAction = PlayerWeaponAction.None;
 
     [Header("Custom Events")]
-    [Tooltip("Event Kustom (animasi, suara, hilangkan dinding, dll)")]
+    [Tooltip("Event Kustom yang berjalan LANGSUNG saat trigger tersentuh (animasi, suara, dll)")]
     public UnityEvent onTriggerEvent;
+
+    [Tooltip("Event Kustom yang berjalan SETELAH dialog selesai (cutscene, gerak NPC, dll)")]
+    public UnityEvent onDialogueFinishedEvent;
 
     void OnTriggerEnter2D(Collider2D col)
     {
@@ -73,8 +76,20 @@ public class EventTrigger2D : MonoBehaviour
             GameObject player = GameObject.FindGameObjectWithTag("Player");
             if (player != null) pc = player.GetComponent<PlayerController>();
             
-            DialogueManager.instance.StartDialogue(dialogueToPlay, pc);
+            DialogueManager.instance.StartDialogue(dialogueToPlay, pc, () => 
+            {
+                OnPostDialogueActions();
+            });
         }
+        else
+        {
+            OnPostDialogueActions();
+        }
+    }
+
+    private void OnPostDialogueActions()
+    {
+        onDialogueFinishedEvent?.Invoke();
 
         if (weaponAction == PlayerWeaponAction.ForceEquip || weaponAction == PlayerWeaponAction.ForceUnequip)
         {

@@ -18,6 +18,8 @@ public class NpcController : MonoBehaviour
     [Header("Interaction Settings")]
     public bool isInteractable = false;
     public float interactionRadius = 2f;
+    [Tooltip("Titik khusus untuk memunculkan ikon reaksi (!, ?, Zzz). Jika kosong, akan otomatis 1.5 unit di atas NPC.")]
+    public Transform reactionPoint;
     public GameObject interactionPromptIcon;
     public DialogueData dialogueData;
     public UnityEvent onInteract;
@@ -59,9 +61,88 @@ public class NpcController : MonoBehaviour
         HandleInteraction();
     }
 
+    private bool isAnimationOverridden = false;
+
+    public void PlayOverrideAnimation(string stateName)
+    {
+        if (anim != null)
+        {
+            isAnimationOverridden = true;
+            anim.Play(stateName);
+        }
+    }
+
+    public void ClearOverrideAnimation()
+    {
+        isAnimationOverridden = false;
+        if (anim != null && movementType == NpcMovementType.Static && !string.IsNullOrEmpty(defaultAnimationState))
+        {
+            anim.Play(defaultAnimationState);
+        }
+    }
+
+    public void ShowReaction(GameObject reactionPrefab)
+    {
+        if (reactionPrefab != null)
+        {
+            Vector3 pos = reactionPoint != null ? reactionPoint.position : transform.position + Vector3.up * 1.5f;
+            GameObject react = Instantiate(reactionPrefab, pos, Quaternion.identity);
+            Destroy(react, 2f);
+        }
+    }
+
+    public void ShowStandardReaction(string reactionName)
+    {
+        if (CutsceneDirector.instance != null)
+        {
+            GameObject prefab = CutsceneDirector.instance.GetReactionPrefab(reactionName);
+            if (prefab != null)
+            {
+                ShowReaction(prefab);
+            }
+            else
+            {
+                Debug.LogWarning("Standard reaction '" + reactionName + "' tidak ditemukan di CutsceneDirector!");
+            }
+        }
+    }
+
+    public void FaceRight()
+    {
+        Vector3 scale = transform.localScale;
+        scale.x = Mathf.Abs(scale.x);
+        transform.localScale = scale;
+    }
+
+    public void FaceLeft()
+    {
+        Vector3 scale = transform.localScale;
+        scale.x = -Mathf.Abs(scale.x);
+        transform.localScale = scale;
+    }
+
+    public void FlipDirection()
+    {
+        Vector3 scale = transform.localScale;
+        scale.x *= -1f;
+        transform.localScale = scale;
+    }
+
     void HandleMovement()
     {
-        if (movementType == NpcMovementType.Static) return;
+        if (isAnimationOverridden) return;
+
+        if (movementType == NpcMovementType.Static)
+        {
+            if (anim != null && !string.IsNullOrEmpty(defaultAnimationState))
+            {
+                if (!anim.GetCurrentAnimatorStateInfo(0).IsName(defaultAnimationState))
+                {
+                    anim.Play(defaultAnimationState);
+                }
+            }
+            return;
+        }
 
         if (DialogueManager.instance != null && DialogueManager.instance.dialoguePanel.activeInHierarchy)
         {
@@ -85,9 +166,9 @@ public class NpcController : MonoBehaviour
                 
                 Vector2 direction = currentTarget.position - transform.position;
                 if (direction.x > 0)
-                    transform.localScale = new Vector3(1, 1, 1);
+                    transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
                 else
-                    transform.localScale = new Vector3(-1, 1, 1);
+                    transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
             }
             return;
         }

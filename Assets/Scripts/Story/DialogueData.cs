@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [System.Serializable]
-public struct StoryDialogueLine
+public class StoryDialogueLine
 {
     public string speakerName;
     [TextArea(3, 5)]

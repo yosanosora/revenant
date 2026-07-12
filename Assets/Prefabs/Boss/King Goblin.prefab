@@ -637,6 +637,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7549208324220159576}
   - component: {fileID: 8657998855146835836}
+  - component: {fileID: 8755537857272766624}
   - component: {fileID: 1758915278720668613}
   - component: {fileID: 8876117925723678018}
   - component: {fileID: 610360790034493051}
@@ -726,6 +727,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &8755537857272766624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7261218510117066147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41d74cb9ec8f6414d9dc3515b67ae0fa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetFlag: Boss2_Defeated
+  condition: 1
+  additionalFlags: []
 --- !u!114 &1758915278720668613
 MonoBehaviour:
   m_ObjectHideFlags: 0

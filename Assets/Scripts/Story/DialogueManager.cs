@@ -25,6 +25,7 @@ public class DialogueManager : MonoBehaviour
     private Coroutine typingCoroutine;
 
     private PlayerController playerController;
+    private System.Action onDialogueEndCallback;
 
     void Awake()
     {
@@ -35,9 +36,10 @@ public class DialogueManager : MonoBehaviour
             dialoguePanel.SetActive(false);
     }
 
-    public void StartDialogue(DialogueData dialogue, PlayerController player = null)
+    public void StartDialogue(DialogueData dialogue, PlayerController player = null, System.Action onEnd = null)
     {
         playerController = player;
+        onDialogueEndCallback = onEnd;
         
         if (playerController != null)
         {
@@ -119,6 +121,9 @@ public class DialogueManager : MonoBehaviour
         {
             playerController.enabled = true;
         }
+
+        onDialogueEndCallback?.Invoke();
+        onDialogueEndCallback = null;
     }
 
     void Update()

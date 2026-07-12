@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 698e8ae7f967e6b408f9fecae1156b39
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 63665375767396440
+    second: walk_weapon_0
+  - first:
+      213: -4301026092204379342
+    second: walk_weapon_1
+  - first:
+      213: 8121541891280564418
+    second: walk_weapon_2
+  - first:
+      213: -6936970523222133605
+    second: walk_weapon_3
+  - first:
+      213: 1509820932952593324
+    second: walk_weapon_4
+  - first:
+      213: 1112370279880116828
+    second: walk_weapon_5
+  - first:
+      213: -1333556388923797852
+    second: walk_weapon_6
+  - first:
+      213: -4546393905479036670
+    second: walk_weapon_7
+  - first:
+      213: 3553621769322783597
+    second: walk_weapon_8
+  - first:
+      213: -6714730682778886074
+    second: walk_weapon_9
+  - first:
+      213: -5586259173535261104
+    second: walk_weapon_10
+  - first:
+      213: 6735198168722724323
+    second: walk_weapon_11
+  - first:
+      213: 5233327129918014794
+    second: walk_weapon_12
+  - first:
+      213: 2995372894894560418
+    second: walk_weapon_13
+  - first:
+      213: -8093714683937690781
+    second: walk_weapon_14
+  - first:
+      213: -992371879845659460
+    second: walk_weapon_15
+  - first:
+      213: -6411956346238768172
+    second: walk_weapon_16
+  - first:
+      213: 6713807797997071019
+    second: walk_weapon_17
+  - first:
+      213: 8167920277402377440
+    second: walk_weapon_18
+  - first:
+      213: -4767385010398006263
+    second: walk_weapon_19
+  - first:
+      213: -5291374741131252107
+    second: walk_weapon_20
+  - first:
+      213: -948833843568081988
+    second: walk_weapon_21
+  - first:
+      213: -2544413388098172130
+    second: walk_weapon_22
+  - first:
+      213: 9116269701798826855
+    second: walk_weapon_23
+  - first:
+      213: -6912824135957704529
+    second: walk_weapon_24
+  - first:
+      213: -6298516421335056188
+    second: walk_weapon_25
+  - first:
+      213: 7820193036045736850
+    second: walk_weapon_26
+  - first:
+      213: 3749380400088920749
+    second: walk_weapon_27
+  - first:
+      213: -5692314699481428412
+    second: walk_weapon_28
+  - first:
+      213: 410807445209591900
+    second: walk_weapon_29
+  - first:
+      213: 1041597795315702829
+    second: walk_weapon_30
+  - first:
+      213: 6551186690763020961
+    second: walk_weapon_31
+  - first:
+      213: 3068653390855449549
+    second: walk_weapon_32
+  - first:
+      213: 4116122432722902841
+    second: walk_weapon_33
+  - first:
+      213: -8633383038423826771
+    second: walk_weapon_34
+  - first:
+      213: 6120779270033317504
+    second: walk_weapon_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: walk_weapon_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 193
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8508b1b625f22e000800000000000000
+      internalID: 63665375767396440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 194
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233b8749e8faf44c0800000000000000
+      internalID: -4301026092204379342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 193
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c07b32025385b070800000000000000
+      internalID: 8121541891280564418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 192
+        width: 34
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b943df1101eeabf90800000000000000
+      internalID: -6936970523222133605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 193
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3961f9326f3f410800000000000000
+      internalID: 1509820932952593324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 194
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ac4fe30eeef6f00800000000000000
+      internalID: 1112370279880116828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_6
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 193
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae8e3e97814e7de0800000000000000
+      internalID: -1333556388923797852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 192
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201dbeea4d6f7e0c0800000000000000
+      internalID: -4546393905479036670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 193
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63649adb20015130800000000000000
+      internalID: 3553621769322783597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_9
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 129
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6406c8a250c70d2a0800000000000000
+      internalID: -6714730682778886074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_10
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 129
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ed92201ee9972b0800000000000000
+      internalID: -5586259173535261104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_11
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 130
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e55492cc0b387d50800000000000000
+      internalID: 6735198168722724323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_12
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 130
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a458d2c1c4380a840800000000000000
+      internalID: 5233327129918014794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_13
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 129
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4160a17c3b19920800000000000000
+      internalID: 2995372894894560418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_14
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 129
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36be78690695daf80800000000000000
+      internalID: -8093714683937690781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_15
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 129
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc76b878036a32f0800000000000000
+      internalID: -992371879845659460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_16
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 129
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db6023dca72407a0800000000000000
+      internalID: -6411956346238768172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_17
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 129
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baaecd9fe9c3c2d50800000000000000
+      internalID: 6713807797997071019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_18
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 65
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec574087384a5170800000000000000
+      internalID: 8167920277402377440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 65
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90474bb7798d6ddb0800000000000000
+      internalID: -4767385010398006263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_20
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ea56535b24196b0800000000000000
+      internalID: -5291374741131252107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_21
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 63
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3814b75a015d2f0800000000000000
+      internalID: -948833843568081988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 64
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b09a0218d60bcd0800000000000000
+      internalID: -2544413388098172130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_23
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 65
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76310646efe738e70800000000000000
+      internalID: 9116269701798826855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_24
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 64
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa09e75f217b010a0800000000000000
+      internalID: -6912824135957704529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_25
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 64
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c00c5e8fac2798a0800000000000000
+      internalID: -6298516421335056188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_26
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 64
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b5d741228e68c60800000000000000
+      internalID: 7820193036045736850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_27
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2bc1bdb99780430800000000000000
+      internalID: 3749380400088920749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ecca3a0f5d001b0800000000000000
+      internalID: -5692314699481428412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_29
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 2
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50bdc2e13b73b500800000000000000
+      internalID: 410807445209591900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_30
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 2
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c5f9c1daf747e00800000000000000
+      internalID: 1041597795315702829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_31
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa5238e59d7aea50800000000000000
+      internalID: 6551186690763020961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_32
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbacb4200c069a20800000000000000
+      internalID: 3068653390855449549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_33
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f177e5b876f1930800000000000000
+      internalID: 4116122432722902841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_34
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae7dd04edf003880800000000000000
+      internalID: -8633383038423826771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walk_weapon_35
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e19ea115061f450800000000000000
+      internalID: 6120779270033317504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      walk_weapon_0: 63665375767396440
+      walk_weapon_1: -4301026092204379342
+      walk_weapon_10: -5586259173535261104
+      walk_weapon_11: 6735198168722724323
+      walk_weapon_12: 5233327129918014794
+      walk_weapon_13: 2995372894894560418
+      walk_weapon_14: -8093714683937690781
+      walk_weapon_15: -992371879845659460
+      walk_weapon_16: -6411956346238768172
+      walk_weapon_17: 6713807797997071019
+      walk_weapon_18: 8167920277402377440
+      walk_weapon_19: -4767385010398006263
+      walk_weapon_2: 8121541891280564418
+      walk_weapon_20: -5291374741131252107
+      walk_weapon_21: -948833843568081988
+      walk_weapon_22: -2544413388098172130
+      walk_weapon_23: 9116269701798826855
+      walk_weapon_24: -6912824135957704529
+      walk_weapon_25: -6298516421335056188
+      walk_weapon_26: 7820193036045736850
+      walk_weapon_27: 3749380400088920749
+      walk_weapon_28: -5692314699481428412
+      walk_weapon_29: 410807445209591900
+      walk_weapon_3: -6936970523222133605
+      walk_weapon_30: 1041597795315702829
+      walk_weapon_31: 6551186690763020961
+      walk_weapon_32: 3068653390855449549
+      walk_weapon_33: 4116122432722902841
+      walk_weapon_34: -8633383038423826771
+      walk_weapon_35: 6120779270033317504
+      walk_weapon_4: 1509820932952593324
+      walk_weapon_5: 1112370279880116828
+      walk_weapon_6: -1333556388923797852
+      walk_weapon_7: -4546393905479036670
+      walk_weapon_8: 3553621769322783597
+      walk_weapon_9: -6714730682778886074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

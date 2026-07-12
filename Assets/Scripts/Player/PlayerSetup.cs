@@ -15,7 +15,7 @@ public class PlayerSetup : MonoBehaviour
         stats.baseAttack = data.baseAttack;
         stats.baseDefense = data.baseDefense;
         stats.baseSpeed = data.baseSpeed;
-        stats.level = 1;
+        stats.level = 10;
 
         GetComponent<HealthSystem>().Init(stats);
         GetComponent<Combat>().Init(stats);

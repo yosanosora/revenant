@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a059e02b636bb48a3c7368cff62dfe, type: 3}
+  m_Name: KnightInvadeShorehamRiot2_3
+  m_EditorClassIdentifier: 
+  lines:
+  - speakerName: Lyla
+    sentence: 'If you hurt my sister, I''m going to make you pay.
+
+'
+    speakerSprite: {fileID: 0}
+  - speakerName: Knight
+    sentence: Wait, a mage!
+    speakerSprite: {fileID: 0}
+  - speakerName: Alden
+    sentence: Uh-oh, this is going to be bad! We must do something!
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: Wait!
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Lyla
+    sentence: You call yourself a knight, but you're nothing more than a thug who
+      always tramples on us. Now it's time for you to pay for what you have done.
+    speakerSprite: {fileID: 0}
+  - speakerName: Knight
+    sentence: Huh, she's the only one who dares to oppose us.
+    speakerSprite: {fileID: 0}
+  - speakerName: Aldric
+    sentence: I don't think so.
+    speakerSprite: {fileID: -1340230554088353517, guid: 80846223c3c228247859debe950ded03, type: 3}
+  - speakerName: Alden
+    sentence: "Wait, you don't think\u2014"
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Aldric
+    sentence: Before you knights arrived, this town was peaceful and prosperous,
+      but you took that peace away from us. We will rise against you, knights. Everyone,
+      are you with me? This is the time to claim back our peaceful town!
+    speakerSprite: {fileID: -1340230554088353517, guid: 80846223c3c228247859debe950ded03, type: 3}
+  - speakerName: Townspeople
+    sentence: Yeah!!!
+    speakerSprite: {fileID: 0}
+  - speakerName: Lugh
+    sentence: I guess I have no choice but to fight you all.
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Knight
+    sentence: You're a knight, right? If you fight with them, then you are a traitor.
+      Get ready to face your punishment!
+    speakerSprite: {fileID: 0}
+  - speakerName: Alden
+    sentence: Heh, we are not scared of you as long as we stand together.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}

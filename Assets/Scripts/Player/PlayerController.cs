@@ -176,6 +176,59 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public void TeleportTo(Transform targetPoint)
+    {
+        if (targetPoint == null) return;
+        
+        if (rb != null)
+        {
+            rb.position = targetPoint.position;
+        }
+        else
+        {
+            transform.position = targetPoint.position;
+        }
+    }
+
+    public void CutsceneMoveTo(Transform targetPoint)
+    {
+        if (targetPoint == null) return;
+        StopAllCoroutines();
+        StartCoroutine(CutsceneMoveRoutine(targetPoint.position));
+    }
+
+    private System.Collections.IEnumerator CutsceneMoveRoutine(Vector3 targetPos)
+    {
+        if (rb != null) rb.constraints = originalConstraints;
+        
+        while (Mathf.Abs(transform.position.x - targetPos.x) > 0.1f)
+        {
+            float dir = Mathf.Sign(targetPos.x - transform.position.x);
+            
+            transform.localScale = new Vector3(dir * Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+            
+            if (anim != null) anim.SetFloat("speed", 1f);
+            
+            if (rb != null)
+            {
+                rb.linearVelocity = new Vector2(dir * moveSpeed, rb.linearVelocity.y);
+            }
+            else
+            {
+                transform.position = Vector3.MoveTowards(transform.position, new Vector3(targetPos.x, transform.position.y, transform.position.z), moveSpeed * Time.deltaTime);
+            }
+
+            yield return null;
+        }
+
+        if (rb != null) 
+        {
+            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            rb.constraints = originalConstraints | RigidbodyConstraints2D.FreezePositionX; 
+        }
+        if (anim != null) anim.SetFloat("speed", 0f);
+    }
+
     void OnDrawGizmosSelected()
     {
         if (groundCheck != null)

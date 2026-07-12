@@ -132,19 +132,19 @@ public class TutorialManager : MonoBehaviour
         switch (currentState)
         {
             case TutorialState.WaitMove:
-                tutorialText.text = "Tekan A / D untuk Bergerak";
+                tutorialText.text = "Press A / D to Move";
                 tutorialText.gameObject.SetActive(true);
                 break;
             case TutorialState.WaitJump:
-                tutorialText.text = "Tekan SPASI untuk Melompat";
+                tutorialText.text = "Press Space to Jump";
                 tutorialText.gameObject.SetActive(true);
                 break;
             case TutorialState.WaitAttack:
-                tutorialText.text = "Klik KIRI untuk Menyerang";
+                tutorialText.text = "Click Left Mouse Button to Attack";
                 tutorialText.gameObject.SetActive(true);
                 break;
             case TutorialState.Combat:
-                tutorialText.text = "Kalahkan Lawan!";
+                tutorialText.text = "Defeat Alden!";
                 tutorialText.gameObject.SetActive(true);
                 break;
             case TutorialState.Finished:

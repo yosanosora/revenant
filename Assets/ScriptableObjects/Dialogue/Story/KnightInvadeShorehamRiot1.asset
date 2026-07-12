@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a059e02b636bb48a3c7368cff62dfe, type: 3}
+  m_Name: KnightInvadeShorehamRiot1
+  m_EditorClassIdentifier: 
+  lines:
+  - speakerName: Aldric
+    sentence: Lately, the Knights' treatment of the townspeople has been getting
+      worse. They've raised taxes and tightened the rules for anyone entering or
+      leaving the city.
+    speakerSprite: {fileID: -1340230554088353517, guid: 80846223c3c228247859debe950ded03, type: 3}
+  - speakerName: Alden
+    sentence: Yeah, they're becoming more and more annoying. They once punished someone
+      just because he couldn't pay his taxes, and they always demand goods from merchants
+      without paying.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: They have tarnished the good name of the Knights. A Knight is supposed
+      to represent someone who sincerely helps and protects others. I'm sure this
+      is all because of his orders. Someday, I will...
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: Yeah, yeah. You'll defeat him and get your revenge, right? How cliche.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Aldric
+    sentence: It looks like there's some commotion over there. Come on, let's go
+      check it out!
+    speakerSprite: {fileID: -1340230554088353517, guid: 80846223c3c228247859debe950ded03, type: 3}
