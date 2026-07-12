@@ -13,11 +13,8 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
     [SerializeField] private Sprite unlockIcon;
     [SerializeField] private Sprite equippedIcon;
 
-    public int playerLevel = 1;
-
     private SkillData skill;
 
-    private bool isHovered;
     private bool isSelected;
     private bool isLocked;
 
@@ -27,64 +24,43 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
 
         icon.sprite = skill.icon;
 
-        PlayerSetup ps = UnityEngine.Object.FindFirstObjectByType<PlayerSetup>();
+        PlayerSetup ps = FindFirstObjectByType<PlayerSetup>();
+
+        bool unlocked = skill.isUnlocked;
+        bool equipped = skill.isEquipped;
+
         if (ps != null && ps.stats != null)
-            playerLevel = ps.stats.level;
-
-        bool isUnlocked = ps != null && ps.stats != null && ps.stats.unlockedSkills != null && ps.stats.unlockedSkills.Contains(skill)
-                          || skill.isUnlocked;
-
-        if (!isUnlocked)
         {
-            if (playerLevel < skill.requiredLevel)
-            {
-                icon.color = new Color(1, 1, 1, 0.4f);
+            unlocked |= ps.stats.unlockedSkills != null &&
+                        ps.stats.unlockedSkills.Contains(skill);
+        }
 
-                if (stateIcon != null)
-                {
-                    stateIcon.enabled = true;
-                    stateIcon.sprite = lockIcon;
-                }
-            }
-            else
-            {
-                icon.color = Color.white;
+        isLocked = !unlocked;
 
-                if (stateIcon != null)
-                {
-                    stateIcon.enabled = true;
-                    stateIcon.sprite = unlockIcon;
-                }
-            }
+        // RESET UI DULU
+        border.color = Color.white;
+        SetBorderAlpha(0.3f);
+
+        stateIcon.enabled = true;
+
+        if (!unlocked)
+        {
+            icon.color = new Color(1, 1, 1, 0.35f);
+            stateIcon.sprite = lockIcon;
+        }
+        else if (equipped)
+        {
+            icon.color = Color.white;
+            border.color = Color.green;
+            SetBorderAlpha(1f);
+
+            stateIcon.sprite = equippedIcon;
         }
         else
         {
             icon.color = Color.white;
-
-            if (skill.isEquipped)
-            {
-                if (stateIcon != null)
-                {
-                    stateIcon.enabled = true;
-                    stateIcon.sprite = equippedIcon;
-                }
-
-                if (border != null)
-                    border.color = Color.green;
-            }
-            else
-            {
-                if (stateIcon != null)
-                    stateIcon.enabled = false;
-
-                if (border != null)
-                    border.color = Color.white;
-            }
+            stateIcon.sprite = unlockIcon;
         }
-
-        isLocked = !isUnlocked && (playerLevel < skill.requiredLevel);
-
-        SetBorderAlpha(0.3f);
     }
 
     public void OnPointerClick(PointerEventData eventData)
@@ -96,12 +72,9 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
             else
                 Debug.LogWarning("SkillDetailUI.Instance is null on left-click.");
 
-            if (!isLocked)
+            if (SkillUI.Instance != null)
             {
-                if (SkillUI.Instance != null)
-                    SkillUI.Instance.SelectSlot(this);
-                else
-                    Debug.LogWarning("SkillUI.Instance is null when selecting slot.");
+                SkillUI.Instance.SelectSlot(this);
             }
         }
 
@@ -112,7 +85,7 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
             if (UnlockModalUI.Instance != null)
                 UnlockModalUI.Instance.Show(skill);
             else
-                Debug.LogWarning("UnlockModalUI.Instance is null when opening unlock modal.");
+                Debug.LogError("UnlockModalUI.Instance is null. Ensure UnlockModalUI GameObject exists in the scene.");
         }
     }
 
@@ -128,13 +101,11 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
         if (isLocked)
             return;
 
-        isHovered = true;
-
         transform.localScale = Vector3.one * 1.08f;
 
         SetBorderAlpha(1f);
 
-        SkillUI.Instance.HoverSlot(this);
+        SkillUI.Instance?.HoverSlot(this);
     }
 
     public void OnPointerExit(PointerEventData eventData)
@@ -142,14 +113,12 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
         if (isLocked)
             return;
 
-        isHovered = false;
-
         transform.localScale = Vector3.one;
 
         if (!isSelected)
             SetBorderAlpha(0.3f);
 
-        SkillUI.Instance.ExitHover();
+        SkillUI.Instance?.ExitHover();
     }
 
     public void SetAlpha(float alpha)
@@ -163,18 +132,28 @@ public class SkillSlotUi : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
         border.color = b;
     }
 
+    public void SetSelected(bool value)
+    {
+        isSelected = value;
+        SetBorderAlpha(isSelected ? 1f : 0.3f);
+    }
+
     public bool IsLocked()
     {
         return isLocked;
     }
 
-    public void SetSelected(bool value)
+    public void Refresh()
     {
-        isSelected = value;
+        if (skill != null)
+            SetSkill(skill);
+    }
 
-        if (isSelected)
-            SetBorderAlpha(1f);
-        else
-            SetBorderAlpha(0.3f);
+    public static void RefreshAll()
+    {
+        foreach (var slot in UnityEngine.Object.FindObjectsByType<SkillSlotUi>(FindObjectsSortMode.None))
+        {
+            slot.Refresh();
+        }
     }
 }

@@ -6,19 +6,7 @@ using UnityEngine.EventSystems;
 
 public class UnlockModalUI : MonoBehaviour
 {
-    private static UnlockModalUI instance;
-    public static UnlockModalUI Instance
-    {
-        get
-        {
-            if (instance == null)
-            {
-                instance = FindInstance();
-            }
-            return instance;
-        }
-        private set => instance = value;
-    }
+    public static UnlockModalUI Instance;
 
     [Header("UI")]
     [SerializeField] private GameObject panel;
@@ -32,9 +20,16 @@ public class UnlockModalUI : MonoBehaviour
     private bool isOpen;
 
     private int playerLevel;
+    private bool isProcessingAction = false;
 
     private void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Debug.LogWarning($"[UnlockModalUI] Duplicate instance detected on GameObject: {gameObject.name}. Destroying duplicate component.");
+            Destroy(this);
+            return;
+        }
         Instance = this;
 
         if (panel != null)
@@ -46,7 +41,11 @@ public class UnlockModalUI : MonoBehaviour
         parentCanvas = GetComponentInParent<Canvas>();
 
         if (unlockButton != null)
+        {
+            // Remove listener first to avoid double registration in case it's registered elsewhere
+            unlockButton.onClick.RemoveListener(UnlockSkill);
             unlockButton.onClick.AddListener(UnlockSkill);
+        }
     }
 
     private void OnDestroy()
@@ -55,22 +54,27 @@ public class UnlockModalUI : MonoBehaviour
             Instance = null;
     }
 
-    private static UnlockModalUI FindInstance()
-    {
-        var found = Object.FindObjectsOfType<UnlockModalUI>(true);
-        return found != null && found.Length > 0 ? found[0] : null;
-    }
-
     public void Show(SkillData skill)
     {
         currentSkill = skill;
+        isProcessingAction = false;
 
         PlayerSetup ps = FindFirstObjectByType<PlayerSetup>();
 
-        if (ps != null && ps.stats != null)
+        // Use test level from SkillManager if provided (>=0), otherwise fallback to real stats.
+        if (SkillManager.Instance != null && SkillManager.Instance.testPlayerLevel >= 0)
+        {
+            playerLevel = SkillManager.Instance.testPlayerLevel;
+            Debug.Log($"[UnlockModalUI] Using test player level {playerLevel} from SkillManager.");
+        }
+        else if (ps != null && ps.stats != null)
+        {
             playerLevel = ps.stats.level;
+        }
         else
-            playerLevel = 1;
+        {
+            playerLevel = 20; // fallback default
+        }
 
         isOpen = true;
 
@@ -79,20 +83,24 @@ public class UnlockModalUI : MonoBehaviour
 
         PositionPanel();
 
-        bool unlocked = ps != null && ps.stats != null && ps.stats.unlockedSkills != null && ps.stats.unlockedSkills.Contains(skill)
-                        || skill.isUnlocked;
-
+        bool unlocked = skill.isUnlocked;
+        if (!unlocked && ps != null && ps.stats != null && ps.stats.unlockedSkills != null)
+            unlocked = ps.stats.unlockedSkills.Contains(skill);
+        Debug.Log($"[UnlockModalUI] Show: {skill.skillName} | isUnlocked={skill.isUnlocked}, isEquipped={skill.isEquipped}, state={skill.state}, unlocked(eval)={unlocked} | ID={skill.GetInstanceID()}");
+        // Existing button setup logic follows
         if (!unlocked)
         {
             if (playerLevel >= skill.requiredLevel)
             {
                 unlockButtonText.text = "Unlock";
                 unlockButton.interactable = true;
+                Debug.Log("Unlock button enabled for skill " + skill.skillName);
             }
             else
             {
                 unlockButtonText.text = $"Required Lv {skill.requiredLevel}";
                 unlockButton.interactable = false;
+                Debug.Log("Unlock button disabled (level too low) for skill " + skill.skillName);
             }
         }
         else
@@ -100,13 +108,31 @@ public class UnlockModalUI : MonoBehaviour
             if (skill.isEquipped)
             {
                 unlockButtonText.text = "Unequip";
+                unlockButton.interactable = true;
             }
             else
             {
-                unlockButtonText.text = "Equip";
-            }
+                // Count currently equipped skills
+                int equippedCount = 0;
+                if (SkillManager.Instance != null)
+                {
+                    foreach (var s in SkillManager.Instance.skills)
+                    {
+                        if (s.isEquipped) equippedCount++;
+                    }
+                }
 
-            unlockButton.interactable = true;
+                if (equippedCount >= SkillManager.MAX_EQUIPPED_SKILLS)
+                {
+                    unlockButtonText.text = $"Max Equipped ({SkillManager.MAX_EQUIPPED_SKILLS}/{SkillManager.MAX_EQUIPPED_SKILLS})";
+                    unlockButton.interactable = false;
+                }
+                else
+                {
+                    unlockButtonText.text = $"Equip ({equippedCount}/{SkillManager.MAX_EQUIPPED_SKILLS})";
+                    unlockButton.interactable = true;
+                }
+            }
         }
     }
 
@@ -144,53 +170,106 @@ public class UnlockModalUI : MonoBehaviour
 
     public void UnlockSkill()
     {
-        PlayerSetup ps = FindFirstObjectByType<PlayerSetup>();
-
-        if (ps == null || ps.stats == null || currentSkill == null)
-            return;
-
-        if (ps.stats.unlockedSkills == null)
-            ps.stats.unlockedSkills = new List<SkillData>();
-
-        bool unlocked = ps.stats.unlockedSkills.Contains(currentSkill) || currentSkill.isUnlocked;
-
-        // Unlock
-        if (!unlocked)
+        if (isProcessingAction)
         {
-            if (playerLevel < currentSkill.requiredLevel)
-                return;
-
-            ps.stats.unlockedSkills.Add(currentSkill);
-            currentSkill.isUnlocked = true;
-            currentSkill.state = SkillData.SkillState.Unlocked;
-
-            Debug.Log($"✓ {currentSkill.skillName} Unlocked!");
+            Debug.LogWarning("[UnlockModalUI] UnlockSkill ignored: Already processing an action!");
+            return;
         }
 
-        // Equip
+        if (currentSkill == null)
+        {
+            Debug.LogWarning("[UnlockModalUI] UnlockSkill failed: currentSkill is null!");
+            return;
+        }
+
+        isProcessingAction = true;
+
+        Debug.Log($"[UnlockModalUI] Attempting action on {currentSkill.skillName}");
+
+        // Find the main reference in SkillManager to update
+        SkillData targetSkill = currentSkill;
+        if (SkillManager.Instance != null)
+        {
+            var found = SkillManager.Instance.skills.Find(s => s.skillName == currentSkill.skillName);
+            if (found != null)
+            {
+                targetSkill = found;
+            }
+        }
+
+        PlayerSetup ps = FindFirstObjectByType<PlayerSetup>();
+        bool isAlreadyUnlocked = targetSkill.isUnlocked;
+
+        // Check if unlocked via PlayerSetup stats
+        if (!isAlreadyUnlocked && ps != null && ps.stats != null && ps.stats.unlockedSkills != null)
+        {
+            isAlreadyUnlocked = ps.stats.unlockedSkills.Contains(targetSkill);
+        }
+
+        // --- LOGIC 1: UNLOCK ---
+        if (!isAlreadyUnlocked)
+        {
+            if (playerLevel < targetSkill.requiredLevel)
+            {
+                Debug.LogWarning($"[UnlockModalUI] Level too low! Required: {targetSkill.requiredLevel}, Player: {playerLevel}");
+                return;
+            }
+
+            targetSkill.isUnlocked = true;
+            targetSkill.state = SkillData.SkillState.Unlocked;
+
+            // Sync to PlayerSetup list
+            if (ps != null && ps.stats != null)
+            {
+                if (ps.stats.unlockedSkills == null)
+                    ps.stats.unlockedSkills = new List<SkillData>();
+
+                if (!ps.stats.unlockedSkills.Contains(targetSkill))
+                    ps.stats.unlockedSkills.Add(targetSkill);
+            }
+
+            Debug.Log($"[UnlockModalUI] Successfully UNLOCKED: {targetSkill.skillName}");
+        }
+        // --- LOGIC 2: EQUIP / UNEQUIP ---
         else
         {
-            if (currentSkill.isEquipped)
+            if (targetSkill.isEquipped)
             {
-                currentSkill.isEquipped = false;
-                currentSkill.state = SkillData.SkillState.Unlocked;
-
-                Debug.Log($"✓ {currentSkill.skillName} Unequipped!");
+                // UNEQUIP
+                targetSkill.isEquipped = false;
+                targetSkill.state = SkillData.SkillState.Unlocked;
+                Debug.Log($"[UnlockModalUI] Successfully UNEQUIPPED: {targetSkill.skillName}");
             }
             else
             {
-                foreach (var s in ps.stats.unlockedSkills)
-                    s.isEquipped = false;
+                // EQUIP (Max 3 skills check)
+                int equippedCount = 0;
+                if (SkillManager.Instance != null)
+                {
+                    foreach (var s in SkillManager.Instance.skills)
+                    {
+                        if (s.isEquipped) equippedCount++;
+                    }
+                }
 
-                currentSkill.isEquipped = true;
-                currentSkill.state = SkillData.SkillState.Equipped;
+                if (equippedCount >= SkillManager.MAX_EQUIPPED_SKILLS)
+                {
+                    Debug.LogWarning($"[UnlockModalUI] Cannot equip: Already at max equipped skills limit ({SkillManager.MAX_EQUIPPED_SKILLS})!");
+                    return;
+                }
 
-                Debug.Log($"✓ {currentSkill.skillName} Equipped!");
+                targetSkill.isEquipped = true;
+                targetSkill.state = SkillData.SkillState.Equipped;
+                Debug.Log($"[UnlockModalUI] Successfully EQUIPPED: {targetSkill.skillName}");
             }
         }
 
-        SkillUI.Instance?.Refresh();
-        if (SkillUI.Instance == null)
+        // --- REFRESH UI ---
+        if (SkillUI.Instance != null)
+        {
+            SkillUI.Instance.Refresh();
+        }
+        else
         {
             var skillUI = FindFirstObjectByType<SkillUI>();
             if (skillUI != null)
@@ -215,15 +294,26 @@ public class UnlockModalUI : MonoBehaviour
 
         if (Input.GetMouseButtonDown(0))
         {
-            Camera cam = parentCanvas.renderMode == RenderMode.ScreenSpaceOverlay
-                ? null
-                : parentCanvas.worldCamera;
+            // Use EventSystem raycast to accurately check if click hit the panel or any of its children
+            var eventData = new PointerEventData(EventSystem.current);
+            eventData.position = Input.mousePosition;
+            var results = new System.Collections.Generic.List<RaycastResult>();
+            EventSystem.current.RaycastAll(eventData, results);
 
-            if (!RectTransformUtility.RectangleContainsScreenPoint(
-                panelRect,
-                Input.mousePosition,
-                cam))
+            bool clickedOnPanel = false;
+            foreach (var result in results)
             {
+                // Check if the hit object is the panel itself or any child of the panel
+                if (panel != null && (result.gameObject == panel || result.gameObject.transform.IsChildOf(panel.transform)))
+                {
+                    clickedOnPanel = true;
+                    break;
+                }
+            }
+
+            if (!clickedOnPanel)
+            {
+                Debug.Log("[UnlockModalUI] Click outside panel detected, closing modal.");
                 Close();
             }
         }

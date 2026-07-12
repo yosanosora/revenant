@@ -222,7 +222,6 @@ MonoBehaviour:
   lockIcon: {fileID: 21300000, guid: 91503c3a0130ff747831470df77e876b, type: 3}
   unlockIcon: {fileID: 21300000, guid: 2a74b1a0db0e5a441b6eb793a7bc0b9c, type: 3}
   equippedIcon: {fileID: 21300000, guid: f70c33fa7db5be34aa01566800277619, type: 3}
-  playerLevel: 1
 --- !u!1 &7514384570496119947
 GameObject:
   m_ObjectHideFlags: 0
