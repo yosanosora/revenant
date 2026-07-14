@@ -102,22 +102,40 @@ public class InventoryManager : MonoBehaviour
             inventoryItem.quantity > 0;
     }
 
-    public void UseItem(InventoryItem inventoryItem)
+    public void UseItem(InventoryItem inventoryItem, HealthSystem targetCharacter)
     {
         if (!HasItem(inventoryItem))
             return;
 
-        // TODO
-        // Nanti connect ke Character System
-        // if (inventoryItem.item.healHP > 0)
-        //     player.Heal(inventoryItem.item.healHP);
+        if (targetCharacter == null)
+        {
+            Debug.LogWarning("No target selected to use item on!");
+            return;
+        }
 
-        // if (inventoryItem.item.healMP > 0)
-        //     player.RestoreMP(inventoryItem.item.healMP);
+        bool itemUsed = false;
 
-        RemoveItem(inventoryItem);
+        // Apply HP healing
+        if (inventoryItem.item.healHP > 0)
+        {
+            // Calculate heal amount based on potion logic if needed, or flat amount
+            targetCharacter.Heal(inventoryItem.item.healHP);
+            itemUsed = true;
+        }
 
-        Debug.Log($"Use {inventoryItem.item.itemName}");
+        // Apply MP healing (If you have a mana system, put it here)
+        // if (inventoryItem.item.healMP > 0 && targetCharacter.TryGetComponent(out ManaSystem mpSystem))
+        // {
+        //     mpSystem.RestoreMP(inventoryItem.item.healMP);
+        //     itemUsed = true;
+        // }
+        // For now, assume item is used if it heals HP or we just consume it.
+        
+        if (itemUsed || inventoryItem.item.itemType == ItemType.Consumable)
+        {
+            RemoveItem(inventoryItem);
+            Debug.Log($"Used {inventoryItem.item.itemName} on {targetCharacter.gameObject.name}");
+        }
     }
 
     public void AddGold(int amount)

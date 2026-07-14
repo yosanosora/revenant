@@ -19,6 +19,9 @@ public class InventoryUI : MonoBehaviour
     [Header("Context Menu")]
     public GameObject contextMenu;
 
+    [Header("Target Selection")]
+    public GameObject targetSelectionPanel;
+
     private InventoryItem selectedItem;
     private ItemSlotUI selectedSlot;
 
@@ -104,10 +107,40 @@ public class InventoryUI : MonoBehaviour
         if (selectedItem == null)
             return;
 
-        InventoryManager.Instance.UseItem(selectedItem);
+        // Buka panel pemilihan target (Lugh/Ally)
+        if (targetSelectionPanel != null)
+        {
+            HideContextMenu();
+            targetSelectionPanel.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("Target Selection Panel belum di-assign di Inspector!");
+        }
+    }
 
-        RefreshInventory();
+    public void OnTargetSelected(bool isPlayer)
+    {
+        if (selectedItem == null) return;
 
-        HideContextMenu();
+        string tagToSearch = isPlayer ? "Player" : "Ally";
+        GameObject targetObj = GameObject.FindGameObjectWithTag(tagToSearch);
+
+        if (targetObj != null)
+        {
+            HealthSystem targetHealth = targetObj.GetComponent<HealthSystem>();
+            if (targetHealth != null)
+            {
+                InventoryManager.Instance.UseItem(selectedItem, targetHealth);
+                RefreshInventory();
+            }
+        }
+        else
+        {
+            Debug.LogWarning("Karakter tidak ditemukan di scene ini!");
+        }
+
+        if (targetSelectionPanel != null) targetSelectionPanel.SetActive(false);
+        selectedItem = null;
     }
 }

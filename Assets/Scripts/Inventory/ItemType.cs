@@ -1,8 +1,11 @@
 public enum ItemType
 {
     Consumable,
+    Buff,
     Weapon,
     Armor,
     Material,
-    Quest
+    Key,
+    Quest,
+    Etc
 }

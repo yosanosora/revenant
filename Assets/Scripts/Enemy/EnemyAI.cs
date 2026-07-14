@@ -128,6 +128,19 @@ public class EnemyAI : MonoBehaviour
             anim.SetBool("isMoving", false);
             anim.ResetTrigger("Attack");
             rb.linearVelocity = Vector2.zero;
+            
+            // Drop Gold
+            EnemySetup setup = GetComponent<EnemySetup>();
+            if (setup != null)
+            {
+                int goldReward = setup.GetLevel() * 50;
+                if (InventoryManager.Instance != null)
+                {
+                    InventoryManager.Instance.AddGold(goldReward);
+                    Debug.Log($"Enemy died! Dropped {goldReward} gold.");
+                }
+            }
+
             this.enabled = false;
         }
         else if (currentState == EnemyState.Idle)

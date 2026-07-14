@@ -44,6 +44,12 @@ public class HealthSystem : MonoBehaviour
         return stats != null ? stats.Defense : 0f;
     }
 
+    public void Heal(float amount)
+    {
+        if (isDead) return;
+        currentHP = Mathf.Min(currentHP + amount, GetMaxHP());
+    }
+
     public bool TakeDamage(float dmg, Vector2 knockbackForce = default)
     {
         if (isDead) return false;
