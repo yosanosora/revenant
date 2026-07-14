@@ -20,6 +20,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Dawnfield.unity
     guid: c6573f4cbfcd76c4a9fe5457601ab0a7
+  - enabled: 1
+    path: Assets/Scenes/Valeria.unity
+    guid: 4ba86bc7f1fb0f1419a9ea10a6dab101
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
