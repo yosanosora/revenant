@@ -4337,6 +4337,11 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 5137887763466984812, guid: 6bb0fbf4993b65246a919f452f36f817, type: 3}
   m_PrefabInstance: {fileID: 466676896}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &479792735 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3435131261947711307, guid: cc41f7ac9e1f2264da06f1f64c9c1720, type: 3}
+  m_PrefabInstance: {fileID: 1754807517}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &484113126
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11730,6 +11735,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1341800243 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3435131261947711307, guid: cc41f7ac9e1f2264da06f1f64c9c1720, type: 3}
+  m_PrefabInstance: {fileID: 19348093705733681}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1347601604
 GameObject:
   m_ObjectHideFlags: 0
@@ -15081,6 +15091,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: edcdede3c17959247b3c1de6a07110ac, type: 2}
     - target: {fileID: 1708513993094905168, guid: cc41f7ac9e1f2264da06f1f64c9c1720, type: 3}
+      propertyPath: interactPrompt
+      value: 
+      objectReference: {fileID: 479792735}
+    - target: {fileID: 1708513993094905168, guid: cc41f7ac9e1f2264da06f1f64c9c1720, type: 3}
       propertyPath: onChestOpened.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 226451840}
@@ -18189,6 +18203,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1708513993094905168, guid: cc41f7ac9e1f2264da06f1f64c9c1720, type: 3}
+      propertyPath: interactPrompt
+      value: 
+      objectReference: {fileID: 1341800243}
     - target: {fileID: 1708513993094905168, guid: cc41f7ac9e1f2264da06f1f64c9c1720, type: 3}
       propertyPath: onChestOpened.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 

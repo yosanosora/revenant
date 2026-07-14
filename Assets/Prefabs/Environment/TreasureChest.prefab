@@ -155,7 +155,7 @@ MonoBehaviour:
   goldReward: 200
   itemReward: {fileID: 0}
   itemAmount: 1
-  interactPrompt: {fileID: 0}
+  interactPrompt: {fileID: 3435131261947711307}
   onChestOpened:
     m_PersistentCalls:
       m_Calls:
@@ -231,5 +231,10 @@ PrefabInstance:
 --- !u!4 &2468521395302967086 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5544453421560478220, guid: 1e1229e9c2f0a444e9eb3fa048512a24, type: 3}
+  m_PrefabInstance: {fileID: 7975919073256250658}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3435131261947711307 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4691661802621637225, guid: 1e1229e9c2f0a444e9eb3fa048512a24, type: 3}
   m_PrefabInstance: {fileID: 7975919073256250658}
   m_PrefabAsset: {fileID: 0}

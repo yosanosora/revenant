@@ -21,9 +21,12 @@ public class Stats
 
     public List<SkillData> unlockedSkills = new();
 
+    [HideInInspector] public float buffAttack = 0f;
+    [HideInInspector] public float buffDefense = 0f;
+
     public float MaxHP => baseHP + (level * hpGrowth);
     public float MaxMana => baseMana + (level * manaGrowth);
-    public float Attack => baseAttack + (level * atkGrowth);
-    public float Defense => baseDefense + (level * defGrowth);
+    public float Attack => baseAttack + (level * atkGrowth) + buffAttack;
+    public float Defense => baseDefense + (level * defGrowth) + buffDefense;
     public float Speed => baseSpeed + (level * spdGrowth);
 }

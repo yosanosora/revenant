@@ -45,5 +45,8 @@ public class PlayerSetup : MonoBehaviour
         GetComponent<Combat>().Init(stats);
         GetComponent<PlayerLevel>().Init(stats);
         GetComponent<ManaSystem>().Init(stats);
+        
+        SkillCaster sc = GetComponent<SkillCaster>();
+        if (sc != null) sc.Init(stats);
     }
 }

@@ -47,5 +47,8 @@ public class EnemySetup : MonoBehaviour
 
         GetComponent<HealthSystem>().Init(stats);
         GetComponent<Combat>().Init(stats);
+        
+        SkillCaster sc = GetComponent<SkillCaster>();
+        if (sc != null) sc.Init(stats);
     }
 }

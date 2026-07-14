@@ -71,6 +71,7 @@ public class AllyAI : MonoBehaviour
         GameObject p = GameObject.FindGameObjectWithTag("Player");
         if (p != null) playerTarget = p.transform;
 
+        skillCaster = GetComponent<SkillCaster>();
     }
 
     void Update()
@@ -208,19 +209,53 @@ public class AllyAI : MonoBehaviour
         }
     }
 
+    private SkillCaster skillCaster;
+
     void TryAttack()
     {
+        if (currentEnemyTarget != null) FaceTarget(currentEnemyTarget.position);
+
+        // ---------------- AI SKILL LOGIC ----------------
+        if (skillCaster != null && currentEnemyTarget != null)
+        {
+            float hpPercent = health.currentHP / health.GetMaxHP();
+            ManaSystem mana = GetComponent<ManaSystem>();
+            float mpPercent = mana != null ? mana.currentMana / mana.GetMaxMana() : 0f;
+
+            // 1. Cek Ultimate (Kritis HP < 30%)
+            if (hpPercent <= 0.3f && skillCaster.skills.Count > 0)
+            {
+                if (skillCaster.TryCastSkill(0)) // Index 0 = Ultimate
+                {
+                    lastAttackTime = Time.time;
+                    return; // Stop here if Ult was cast
+                }
+            }
+
+            // 2. Cek Normal Skills (Syarat Hemat MP > 30%)
+            if (mpPercent >= 0.3f)
+            {
+                // Coba gunakan skill 1, 2, atau 3 secara berurutan jika ada yang siap
+                for (int i = 1; i < skillCaster.skills.Count; i++)
+                {
+                    if (skillCaster.TryCastSkill(i))
+                    {
+                        lastAttackTime = Time.time;
+                        return;
+                    }
+                }
+            }
+        }
+        // ------------------------------------------------
+
         if (Time.time >= lastAttackTime + attackCooldown)
         {
-            lastAttackTime = Time.time;
             isAttacking = true;
-            
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y); 
+            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
             anim.SetBool("isMoving", false);
-            
-            if (currentEnemyTarget != null) FaceTarget(currentEnemyTarget.position);
-            
             anim.SetTrigger("Attack");
+
+            lastAttackTime = Time.time;
         }
         else
         {

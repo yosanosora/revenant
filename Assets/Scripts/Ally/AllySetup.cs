@@ -29,5 +29,8 @@ public class AllySetup : MonoBehaviour
 
         ManaSystem mana = GetComponent<ManaSystem>();
         if (mana != null) mana.Init(stats);
+
+        SkillCaster sc = GetComponent<SkillCaster>();
+        if (sc != null) sc.Init(stats);
     }
 }

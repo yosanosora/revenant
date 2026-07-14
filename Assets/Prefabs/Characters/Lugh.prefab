@@ -74,6 +74,7 @@ GameObject:
   - component: {fileID: 6667208176852545265}
   - component: {fileID: -1921343693145697391}
   - component: {fileID: 7587498333773323148}
+  - component: {fileID: 3378259383639344947}
   - component: {fileID: 3419929162349032397}
   - component: {fileID: 1637240889974013322}
   - component: {fileID: 2699855256869065013}
@@ -203,6 +204,28 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3378259383639344947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7590742593060047347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb8ebe1c1e2be4245befd9047506915c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skills:
+  - skillData: {fileID: 11400000, guid: 093245af473b2284f864df4ec5901f5b, type: 2}
+    currentCooldown: 0
+  - skillData: {fileID: 11400000, guid: 48d267eed2d970b4f8a94b8decfba7f1, type: 2}
+    currentCooldown: 0
+  - skillData: {fileID: 11400000, guid: e344b1fdca233e745a70587cf8b63be9, type: 2}
+    currentCooldown: 0
+  - skillData: {fileID: 11400000, guid: 62cdc5dac03ae1748adc94c535b0feb6, type: 2}
+    currentCooldown: 0
+  isPlayer: 1
 --- !u!114 &3419929162349032397
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -338,6 +361,9 @@ MonoBehaviour:
     baseDefense: 0
     baseSpeed: 0
     level: 1
+    unlockedSkills: []
+    buffAttack: 0
+    buffDefense: 0
   enableCheatMode: 1
 --- !u!114 &1245825519923096860
 MonoBehaviour:
