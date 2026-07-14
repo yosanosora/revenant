@@ -9,9 +9,7 @@ public class MusicManager : MonoBehaviour
     public AudioSource sourceA;
     public AudioSource sourceB;
 
-    [Header("Music")]
-    public AudioClip bgmArea1;
-    public AudioClip bgmArea23;
+
 
     [Header("Settings")]
     public float fadeDuration = 1.5f;
@@ -21,6 +19,7 @@ public class MusicManager : MonoBehaviour
     private AudioClip currentClip;
 
     private Coroutine fadeCoroutine;
+    private float globalMusicVolume = 1f;
 
     private void Start()
     {
@@ -42,23 +41,9 @@ public class MusicManager : MonoBehaviour
         inactiveSource = sourceB;
     }
 
-    public void EnterArea(int areaID)
+    public void PlayMusic(AudioClip targetClip)
     {
-        AudioClip targetClip = null;
-
-        switch (areaID)
-        {
-            case 1:
-                targetClip = bgmArea1;
-                break;
-
-            case 2:
-            case 3:
-                targetClip = bgmArea23;
-                break;
-        }
-
-        if (targetClip == currentClip)
+        if (targetClip == null || targetClip == currentClip)
             return;
 
         currentClip = targetClip;
@@ -85,8 +70,8 @@ public class MusicManager : MonoBehaviour
 
             float t = timer / fadeDuration;
 
-            activeSource.volume = Mathf.Lerp(1f, 0f, t);
-            inactiveSource.volume = Mathf.Lerp(0f, 1f, t);
+            activeSource.volume = Mathf.Lerp(globalMusicVolume, 0f, t);
+            inactiveSource.volume = Mathf.Lerp(0f, globalMusicVolume, t);
 
             yield return null;
         }
@@ -97,7 +82,13 @@ public class MusicManager : MonoBehaviour
         activeSource = inactiveSource;
         inactiveSource = temp;
 
-        activeSource.volume = 1f;
+        activeSource.volume = globalMusicVolume;
         inactiveSource.volume = 0f;
+    }
+
+    public void SetVolume(float volume)
+    {
+        globalMusicVolume = volume;
+        if (activeSource != null) activeSource.volume = volume;
     }
 }

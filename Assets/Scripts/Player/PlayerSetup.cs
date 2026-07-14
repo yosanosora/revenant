@@ -8,8 +8,21 @@ public class PlayerSetup : MonoBehaviour
     [Header("Debug / Cheat Mode")]
     public bool enableCheatMode = false;
 
+    public static PlayerSetup instance;
+
     void Awake()
     {
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(transform.root.gameObject);
+        }
+        else if (instance != this)
+        {
+            Destroy(transform.root.gameObject);
+            return;
+        }
+
         stats = new Stats();
 
         stats.name = data.characterName;

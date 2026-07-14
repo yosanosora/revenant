@@ -196,10 +196,10 @@ public class TutorialManager : MonoBehaviour
         }
 
         CanvasGroup cg = null;
-        if (fadePanel != null)
+        if (UIReferences.instance != null && UIReferences.instance.fadePanel != null)
         {
-            cg = fadePanel.GetComponent<CanvasGroup>();
-            if (cg == null) cg = fadePanel.AddComponent<CanvasGroup>();
+            cg = UIReferences.instance.fadePanel.GetComponent<CanvasGroup>();
+            if (cg == null) cg = UIReferences.instance.fadePanel.AddComponent<CanvasGroup>();
 
             float t = 0;
             while (t < 1f)

@@ -110,9 +110,16 @@ public class SystemSettingsManager : MonoBehaviour
             float db = Mathf.Log10(Mathf.Clamp(value, 0.0001f, 1f)) * 20f;
             audioMixer.SetFloat("MusicVolume", db);
         }
-        else if (musicSource != null)
+        else
         {
-            musicSource.volume = value;
+            if (MusicManager.Instance != null)
+            {
+                MusicManager.Instance.SetVolume(value);
+            }
+            else if (musicSource != null)
+            {
+                musicSource.volume = value;
+            }
         }
     }
 

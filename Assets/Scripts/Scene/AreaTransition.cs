@@ -12,6 +12,9 @@ public class AreaTransition : MonoBehaviour
 
     public GameObject fadePanel;
     public float fadeDuration = 1f;
+    
+    [Header("Optional: Change BGM")]
+    public AudioClip nextAreaBGM;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -49,6 +52,11 @@ public class AreaTransition : MonoBehaviour
         cam.minY = newMinY;
         cam.maxY = newMaxY;
 
+        if (nextAreaBGM != null && MusicManager.Instance != null)
+        {
+            MusicManager.Instance.PlayMusic(nextAreaBGM);
+        }
+
         yield return StartCoroutine(Fade(0));
 
         if (playerMoveScript != null) playerMoveScript.enabled = true;
@@ -56,7 +64,8 @@ public class AreaTransition : MonoBehaviour
 
     IEnumerator Fade(float target)
     {
-        CanvasGroup cg = fadePanel.GetComponent<CanvasGroup>();
+        if (UIReferences.instance == null || UIReferences.instance.fadePanel == null) yield break;
+        CanvasGroup cg = UIReferences.instance.fadePanel.GetComponent<CanvasGroup>();
 
         float start = cg.alpha;
         float time = 0;

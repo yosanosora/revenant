@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: e23ace398d83cc54eae7505442be4c04
+guid: edd6461f940c8a84cb07f43a531224fb
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -105,13 +105,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-<<<<<<<< HEAD:Assets/Art/Characters/Playable Character/Potraits/Klaudia Alveron.png.meta
-        width: 940
-        height: 1673
-========
-        width: 76
-        height: 76
->>>>>>>> origin/feature/pause-menu:Assets/Art/UI/Health & Mana Bar/Heart Point.png.meta
+        width: 0
+        height: 0
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

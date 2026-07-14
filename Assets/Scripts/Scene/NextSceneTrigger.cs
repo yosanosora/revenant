@@ -10,7 +10,8 @@ public class NextSceneTrigger : MonoBehaviour
 
     void Start()
     {
-        loadingPanel.SetActive(false);
+        if (UIReferences.instance != null && UIReferences.instance.loadingPanel != null)
+            UIReferences.instance.loadingPanel.SetActive(false);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -31,7 +32,8 @@ public class NextSceneTrigger : MonoBehaviour
 
         GameData.targetSpawnPoint = targetSpawnName;
 
-        loadingPanel.SetActive(true);
+        if (UIReferences.instance != null && UIReferences.instance.loadingPanel != null)
+            UIReferences.instance.loadingPanel.SetActive(true);
 
         AsyncOperation operation = SceneManager.LoadSceneAsync(sceneName);
         operation.allowSceneActivation = false;
