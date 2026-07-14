@@ -224,6 +224,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 1
   defaultAnimationState: Idle
   pointA: {fileID: 700280685}
@@ -364,6 +366,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -504,6 +508,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -774,6 +780,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -919,6 +927,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -1424,6 +1434,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -1836,6 +1848,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -1955,6 +1969,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_down
   pointA: {fileID: 0}
@@ -2349,6 +2365,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -2704,6 +2722,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -3092,6 +3112,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: pull_left
   pointA: {fileID: 0}
@@ -3980,6 +4002,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -4452,6 +4476,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_down
   pointA: {fileID: 0}
@@ -4557,6 +4583,67 @@ MonoBehaviour:
   additionalFlags:
   - flag: Knight_Invade_Shoreham_Arrival
     condition: 1
+--- !u!1001 &729114639
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7049502615599023921, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: stats.level
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7590742593060047347, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_Name
+      value: Lugh
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -18.66572
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.040916
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8175440754544803152, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
 --- !u!1 &735784240
 GameObject:
   m_ObjectHideFlags: 0
@@ -4792,6 +4879,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -5194,6 +5283,67 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1001 &839449568
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1582331535221965439, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_Name
+      value: Captain Knight
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.4957194
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.749084
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4675686952841367327, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4861431751715815463, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
+      propertyPath: fixedLevel
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 70292b53ae1c66e49b22a8a4a8c62d00, type: 3}
 --- !u!1 &858251846
 GameObject:
   m_ObjectHideFlags: 0
@@ -5872,6 +6022,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -6154,6 +6306,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -6691,6 +6845,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -6845,6 +7001,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -7147,6 +7305,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -7266,6 +7426,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -7295,7 +7457,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1130251823
 Transform:
   m_ObjectHideFlags: 0
@@ -7655,6 +7817,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -7795,6 +7959,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -7935,6 +8101,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 1
   defaultAnimationState: Idle_down
   pointA: {fileID: 274686612}
@@ -8484,6 +8652,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -8624,6 +8794,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -8844,7 +9016,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3165010689400254009, guid: cf50d595c632b7842924a3369a5a1468, type: 3}
       propertyPath: weaponAction
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4514301372624890947, guid: cf50d595c632b7842924a3369a5a1468, type: 3}
       propertyPath: m_Name
@@ -9217,6 +9389,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -9498,6 +9672,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -10620,6 +10796,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -10938,6 +11116,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -11696,6 +11876,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: Idle
   pointA: {fileID: 0}
@@ -11836,6 +12018,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -12484,6 +12668,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_right
   pointA: {fileID: 0}
@@ -12886,6 +13072,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle_up
   pointA: {fileID: 0}
@@ -14116,6 +14304,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TransitionTrigger1
       objectReference: {fileID: 0}
+    - target: {fileID: 3734455724914453268, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5713111412601730553, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
       propertyPath: m_Size.x
       value: 7.184104
@@ -14757,3 +14949,5 @@ SceneRoots:
   - {fileID: 3114196198654323456}
   - {fileID: 1389413478}
   - {fileID: 422218445}
+  - {fileID: 729114639}
+  - {fileID: 839449568}

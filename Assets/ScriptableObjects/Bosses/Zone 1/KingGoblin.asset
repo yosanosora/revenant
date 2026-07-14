@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enemyName: King Goblin
   baseHP: 400
-  baseAttack: 30
+  baseAttack: 25
   baseDefense: 9
   baseSpeed: 5

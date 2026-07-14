@@ -152,8 +152,20 @@ public class AllyAI : MonoBehaviour
         FaceTarget(targetPos);
         anim.SetBool("isMoving", true);
 
+        if (!IsGrounded()) return;
+
         Vector2 direction = (targetPos - (Vector2)transform.position).normalized;
         rb.linearVelocity = new Vector2(direction.x * moveSpeed, rb.linearVelocity.y);
+    }
+
+    bool IsGrounded()
+    {
+        Collider2D coll = GetComponent<Collider2D>();
+        if (coll != null)
+        {
+            return Physics2D.Raycast(coll.bounds.center, Vector2.down, coll.bounds.extents.y + 0.1f, LayerMask.GetMask("Default", "Ground"));
+        }
+        return true;
     }
 
     void FaceTarget(Vector2 targetPos)

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a059e02b636bb48a3c7368cff62dfe, type: 3}
+  m_Name: KnightInvadeShorehamWin4
+  m_EditorClassIdentifier: 
+  lines:
+  - speakerName: Alden
+    sentence: You can't be serious.
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  - speakerName: Lugh
+    sentence: And thank you again, Aldric, for rescuing me back then. I'm so grateful,
+      and I bid you all farewell. I want to repay all the kindness you've shown me.
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Aldric
+    sentence: You don't owe us anything, Lugh. Seeing you grow into the man you are
+      today is more than enough to repay our kindness. But if this journey is how
+      you wish to honor us, then go, we will always pray for your safety.
+    speakerSprite: {fileID: -1340230554088353517, guid: 80846223c3c228247859debe950ded03, type: 3}
+  - speakerName: Lugh
+    sentence: Thank you again. And this isn't a farewell. I promise I'll come back
+      when all of this is over, and I'll change the Knights' ways.
+    speakerSprite: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  - speakerName: Alden
+    sentence: ...
+    speakerSprite: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}

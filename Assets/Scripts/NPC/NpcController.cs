@@ -1,10 +1,33 @@
 using UnityEngine;
 using UnityEngine.Events;
+using System.Collections;
+
+[System.Serializable]
+public class NpcAnimationSequence
+{
+    public string sequenceName;
+    public bool isLooping = false;
+    public NpcAnimationStep[] steps;
+}
+
+[System.Serializable]
+public class NpcAnimationStep
+{
+    [UnityEngine.Serialization.FormerlySerializedAs("triggerName")]
+    [Tooltip("Nama State (kotak) di Animator (misal: attack, Idle)")]
+    public string stateName;
+    public float delayBefore;
+}
 
 public enum NpcMovementType { Static, Patrol }
 
 public class NpcController : MonoBehaviour
 {
+    [Header("Animation Sequences")]
+    [Tooltip("Isi dengan nama sequence untuk diputar otomatis berulang")]
+    public string autoPlaySequenceName;
+    public NpcAnimationSequence[] animSequences;
+
     [Header("Movement Settings")]
     public NpcMovementType movementType;
     public string defaultAnimationState = "Idle";
@@ -53,6 +76,11 @@ public class NpcController : MonoBehaviour
 
         GameObject pObj = GameObject.FindGameObjectWithTag("Player");
         if (pObj != null) player = pObj.transform;
+
+        if (!string.IsNullOrEmpty(autoPlaySequenceName))
+        {
+            PlayAnimSequence(autoPlaySequenceName);
+        }
     }
 
     void Update()
@@ -79,6 +107,49 @@ public class NpcController : MonoBehaviour
         {
             anim.Play(defaultAnimationState);
         }
+    }
+
+    public void PlayAnimSequence(string seqName)
+    {
+        if (animSequences == null || string.IsNullOrEmpty(seqName)) return;
+        string cleanName = seqName.Trim();
+        foreach (var seq in animSequences)
+        {
+            if (seq.sequenceName != null && seq.sequenceName.Trim() == cleanName)
+            {
+                StartCoroutine(RunAnimSequence(seq));
+                return;
+            }
+        }
+        Debug.LogWarning($"Anim Sequence '{cleanName}' tidak ditemukan di NPC {gameObject.name}");
+    }
+
+    private IEnumerator RunAnimSequence(NpcAnimationSequence seq)
+    {
+        isAnimationOverridden = (movementType != NpcMovementType.Static);
+        
+        do
+        {
+            foreach (var step in seq.steps)
+            {
+                if (step.delayBefore > 0)
+                    yield return new WaitForSeconds(step.delayBefore);
+                
+                if (anim != null && !string.IsNullOrEmpty(step.stateName))
+                {
+                    if (movementType == NpcMovementType.Static)
+                    {
+                        defaultAnimationState = step.stateName;
+                    }
+                    else
+                    {
+                        anim.Play(step.stateName);
+                    }
+                }
+            }
+        } while (seq.isLooping);
+
+        isAnimationOverridden = false;
     }
 
     public void ShowReaction(GameObject reactionPrefab)

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class EnemyAI : MonoBehaviour
 {
@@ -11,6 +12,22 @@ public class EnemyAI : MonoBehaviour
     public float attackCooldown = 1.5f;
     public float attackKnockback = 3f;
 
+    [Header("Behavior")]
+    [Tooltip("Jika dicentang, musuh akan selalu mengejar pemain di manapun ia berada (misal untuk Boss/Ambush)")]
+    public bool omnipresent = false;
+
+    [Header("Boss Settings")]
+    public bool isBoss = false;
+    [Tooltip("Persentase HP untuk masuk Phase 2 (0.5 = 50%)")]
+    public float phase2HpThreshold = 0.5f;
+    [HideInInspector] public bool isInPhase2 = false;
+
+    [Header("Phase 2 Special Attack")]
+    public float specialAttackCooldown = 5f;
+    public string specialAttackTrigger = "Attack2";
+    [Tooltip("Event yang terpanggil bersamaan saat trigger Attack2 aktif. Gunakan untuk mengaktifkan script Boss Skill khusus (Thrust, Slam, dll).")]
+    public UnityEvent onSpecialAttack;
+
     [Header("Hitbox Setup")]
     public Transform attackPoint;
     public Vector2 attackBoxSize = new Vector2(2f, 1.5f);
@@ -18,6 +35,7 @@ public class EnemyAI : MonoBehaviour
 
     private bool isAttacking = false;
     private float lastAttackTime;
+    private float lastSpecialAttackTime;
     private Rigidbody2D rb;
     private Animator anim;
     private Combat combat;
@@ -36,10 +54,18 @@ public class EnemyAI : MonoBehaviour
 
     void Update()
     {
-        if (health != null && health.currentHP <= 0)
+        if (health != null)
         {
-            ChangeState(EnemyState.Dead);
-            return;
+            if (health.currentHP <= 0)
+            {
+                ChangeState(EnemyState.Dead);
+                return;
+            }
+
+            if (isBoss && !isInPhase2 && health.currentHP <= health.GetMaxHP() * phase2HpThreshold)
+            {
+                isInPhase2 = true;
+            }
         }
 
         FindNearestTarget();
@@ -57,7 +83,7 @@ public class EnemyAI : MonoBehaviour
             case EnemyState.Stunned:
                 break;
             case EnemyState.Idle:
-                if (dist <= attackRange * 3f)
+                if (omnipresent || dist <= attackRange * 3f)
                     ChangeState(EnemyState.Chase);
                 break;
 
@@ -124,25 +150,47 @@ public class EnemyAI : MonoBehaviour
     {
         anim.SetBool("isMoving", true);
 
+        if (!IsGrounded()) return;
+
         Vector2 direction = (target.position - transform.position).normalized;
         rb.linearVelocity = new Vector2(direction.x * moveSpeed, rb.linearVelocity.y);
 
         FaceTarget();
     }
 
+    bool IsGrounded()
+    {
+        Collider2D coll = GetComponent<Collider2D>();
+        if (coll != null)
+        {
+            return Physics2D.Raycast(coll.bounds.center, Vector2.down, coll.bounds.extents.y + 0.1f, LayerMask.GetMask("Default", "Ground"));
+        }
+        return true;
+    }
+
     void TryAttack()
     {
         FaceTarget();
 
-        if (Time.time >= lastAttackTime + attackCooldown)
+        bool canSpecial = isBoss && isInPhase2 && (Time.time >= lastSpecialAttackTime + specialAttackCooldown);
+
+        if (Time.time >= lastAttackTime + attackCooldown || canSpecial)
         {
-            lastAttackTime = Time.time;
             isAttacking = true;
-            
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y); 
             anim.SetBool("isMoving", false);
-            
-            anim.SetTrigger("Attack");
+
+            if (canSpecial)
+            {
+                lastSpecialAttackTime = Time.time;
+                anim.SetTrigger(specialAttackTrigger);
+                onSpecialAttack?.Invoke();
+            }
+            else
+            {
+                lastAttackTime = Time.time;
+                anim.SetTrigger("Attack");
+            }
         }
     }
 

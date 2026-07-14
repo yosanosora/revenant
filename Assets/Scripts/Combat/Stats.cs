@@ -16,7 +16,7 @@ public class Stats
     private float manaGrowth = 5f;
     private float atkGrowth = 2f;
     private float defGrowth = 1.5f;
-    private float spdGrowth = 0.5f;
+    private float spdGrowth = 0.2f;
 
     public float MaxHP => baseHP + (level * hpGrowth);
     public float MaxMana => baseMana + (level * manaGrowth);

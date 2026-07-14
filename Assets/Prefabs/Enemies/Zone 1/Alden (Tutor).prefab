@@ -119,7 +119,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1736587849
   m_SortingLayer: 4
-  m_SortingOrder: 5
+  m_SortingOrder: 4
   m_Sprite: {fileID: 4729606205655721961, guid: b4ca01e07f26ca741b66e3ef03f80a7e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -157,6 +157,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   targetFlag: Tutorial_Done
   condition: 1
+  additionalFlags: []
 --- !u!114 &5314739819640502485
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -319,6 +320,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   vfxSpawnPoint: {fileID: 0}
+  stunIndicator: {fileID: 0}
 --- !u!114 &297342949162147004
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -360,6 +362,16 @@ MonoBehaviour:
   moveSpeed: 5
   attackRange: 3.5
   attackCooldown: 1.4
+  attackKnockback: 3
+  omnipresent: 1
+  isBoss: 0
+  phase2HpThreshold: 0.5
+  isInPhase2: 0
+  specialAttackCooldown: 5
+  specialAttackTrigger: Attack2
+  onSpecialAttack:
+    m_PersistentCalls:
+      m_Calls: []
   attackPoint: {fileID: 680176153016637490}
   attackBoxSize: {x: 3.5, y: 2}
   playerLayer:

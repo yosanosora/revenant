@@ -93,7 +93,7 @@ public class AllyInfo : MonoBehaviour
                     
                     if (currentHP != lastHP || maxHP != lastMaxHP)
                     {
-                        if (hpText != null) hpText.text = currentHP + "/" + maxHP;
+                        // if (hpText != null) hpText.text = currentHP.ToString();
                         if (hpFill != null) hpFill.fillAmount = Mathf.Clamp01((float)currentHP / maxHP);
                         lastHP = currentHP;
                         lastMaxHP = maxHP;
@@ -107,7 +107,7 @@ public class AllyInfo : MonoBehaviour
 
                     if (currentMana != lastMana || maxMana != lastMaxMana)
                     {
-                        if (manaText != null) manaText.text = currentMana + "/" + maxMana;
+                        // if (manaText != null) manaText.text = currentMana.ToString();
                         if (manaFill != null) manaFill.fillAmount = Mathf.Clamp01((float)currentMana / maxMana);
                         lastMana = currentMana;
                         lastMaxMana = maxMana;

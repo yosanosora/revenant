@@ -78,7 +78,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1736587849
   m_SortingLayer: 4
-  m_SortingOrder: 5
+  m_SortingOrder: 4
   m_Sprite: {fileID: 5704420531145803721, guid: b4ca01e07f26ca741b66e3ef03f80a7e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -124,6 +124,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 213c08b64f905484f96549dfc9867d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  autoPlaySequenceName: 
+  animSequences: []
   movementType: 0
   defaultAnimationState: idle
   pointA: {fileID: 0}
@@ -132,6 +134,7 @@ MonoBehaviour:
   waitTimeAtPoint: 2
   isInteractable: 1
   interactionRadius: 1
+  reactionPoint: {fileID: 0}
   interactionPromptIcon: {fileID: 6847661245212666109}
   dialogueData: {fileID: 11400000, guid: 207b8a0efe3d9024492945f7f6737f40, type: 2}
   onInteract:

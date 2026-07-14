@@ -3,7 +3,7 @@ using UnityEngine;
 public class PlayerController : MonoBehaviour
 {
     [Header("Movement")]
-    public float moveSpeed = 4f;
+    public float moveSpeed = 6f;
     private Rigidbody2D rb;
     private float moveInput;
 

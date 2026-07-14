@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enemyName: Captain Knight
   baseHP: 300
-  baseAttack: 35
-  baseDefense: 10
+  baseAttack: 30
+  baseDefense: 8
   baseSpeed: 6

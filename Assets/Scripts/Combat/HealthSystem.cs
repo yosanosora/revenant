@@ -14,8 +14,18 @@ public class HealthSystem : MonoBehaviour
     [HideInInspector] public bool isTutorialTarget = false;
     public UnityEvent onDeathEvent;
 
+    [Header("Death Options")]
+    [Tooltip("Jika di-uncheck, objek tidak akan hilang/Destroy setelah mati (cocok untuk membiarkan mayat Bos).")]
+    public bool destroyOnDeath = true;
+
     [Header("VFX")]
     public Transform vfxSpawnPoint;
+    
+    [Header("Stun Effect")]
+    [Tooltip("Objek (misal icon bintang/pusing) yang aktif saat kena stun lama")]
+    public GameObject stunIndicator;
+    private float stunTimer = 0f;
+    private Coroutine stunRoutine;
 
     public void Init(Stats s)
     {
@@ -26,12 +36,12 @@ public class HealthSystem : MonoBehaviour
 
     public float GetMaxHP()
     {
-        return stats.baseHP + (stats.level * 10f);
+        return stats != null ? stats.MaxHP : 100f;
     }
 
     public float GetDefense()
     {
-        return stats.baseDefense + (stats.level * 1.5f);
+        return stats != null ? stats.Defense : 0f;
     }
 
     public bool TakeDamage(float dmg, Vector2 knockbackForce = default)
@@ -89,40 +99,48 @@ public class HealthSystem : MonoBehaviour
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
         if (rb != null)
         {
-            PlayerController pc = GetComponent<PlayerController>();
-            if (pc != null)
-            {
-                pc.isStunned = true;
-                rb.linearVelocity = force;
-                yield return new WaitForSeconds(0.2f);
-                pc.isStunned = false;
-            }
-            else
-            {
-                EnemyAI ai = GetComponent<EnemyAI>();
-                if (ai != null)
-                {
-                    ai.ChangeState(EnemyAI.EnemyState.Stunned);
-                    rb.linearVelocity = force;
-                    yield return new WaitForSeconds(0.2f);
-                    if (ai.currentState == EnemyAI.EnemyState.Stunned)
-                        ai.ChangeState(EnemyAI.EnemyState.Idle);
-                }
-                else
-                {
-                    AllyAI ally = GetComponent<AllyAI>();
-                    if (ally != null)
-                    {
-                        ally.ChangeState(AllyAI.AllyState.Stunned);
-                        rb.linearVelocity = force;
-                        yield return new WaitForSeconds(0.2f);
-                        if (ally.currentState == AllyAI.AllyState.Stunned)
-                            ally.ChangeState(AllyAI.AllyState.Idle);
-                    }
-                }
-            }
+            ApplyStun(0.5f); // 0.5s stun for knockback to prevent ping-pong
+            rb.linearVelocity = force;
         }
+        yield return null;
     }
+
+    public void ApplyStun(float duration)
+    {
+        if (isDead) return;
+        stunTimer = Mathf.Max(stunTimer, duration);
+        if (stunRoutine == null)
+            stunRoutine = StartCoroutine(StunProcess());
+    }
+
+    private System.Collections.IEnumerator StunProcess()
+    {
+        SetStunState(true);
+        if (stunIndicator != null) stunIndicator.SetActive(true);
+
+        while (stunTimer > 0)
+        {
+            stunTimer -= Time.deltaTime;
+            yield return null;
+        }
+
+        SetStunState(false);
+        if (stunIndicator != null) stunIndicator.SetActive(false);
+        stunRoutine = null;
+    }
+
+    private void SetStunState(bool isStunned)
+    {
+        PlayerController pc = GetComponent<PlayerController>();
+        if (pc != null) pc.isStunned = isStunned;
+
+        EnemyAI ai = GetComponent<EnemyAI>();
+        if (ai != null) ai.ChangeState(isStunned ? EnemyAI.EnemyState.Stunned : EnemyAI.EnemyState.Idle);
+
+        AllyAI ally = GetComponent<AllyAI>();
+        if (ally != null) ally.ChangeState(isStunned ? AllyAI.AllyState.Stunned : AllyAI.AllyState.Idle);
+    }
+
 
     void Die()
     {
@@ -155,7 +173,10 @@ public class HealthSystem : MonoBehaviour
         }
         else
         {
-            Destroy(gameObject, 1.5f);
+            if (destroyOnDeath)
+            {
+                Destroy(gameObject, 1.5f);
+            }
         }
     }
 }

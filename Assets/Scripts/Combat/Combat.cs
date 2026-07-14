@@ -10,7 +10,7 @@ public class Combat : MonoBehaviour
 
     public void AttackTarget(HealthSystem target, float knockbackPower = 0f)
     {
-        float damage = (stats.baseAttack * 0.8f) - (target.GetDefense() * 0.5f);
+        float damage = (stats.Attack * 0.8f) - (target.GetDefense() * 0.5f);
         damage = Mathf.Max(damage, 1f);
 
         Vector2 knockbackForce = Vector2.zero;

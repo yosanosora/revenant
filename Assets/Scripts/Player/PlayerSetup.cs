@@ -5,6 +5,9 @@ public class PlayerSetup : MonoBehaviour
     public CharacterData data;
     public Stats stats;
 
+    [Header("Debug / Cheat Mode")]
+    public bool enableCheatMode = false;
+
     void Awake()
     {
         stats = new Stats();
@@ -15,7 +18,15 @@ public class PlayerSetup : MonoBehaviour
         stats.baseAttack = data.baseAttack;
         stats.baseDefense = data.baseDefense;
         stats.baseSpeed = data.baseSpeed;
-        stats.level = 10;
+        
+        if (enableCheatMode)
+        {
+            stats.level = 99;
+        }
+        else
+        {
+            stats.level = 1;
+        }
 
         GetComponent<HealthSystem>().Init(stats);
         GetComponent<Combat>().Init(stats);

@@ -6,7 +6,7 @@ public class EnemyInfo : MonoBehaviour
 {
     public TextMeshProUGUI infoText;
     public TextMeshProUGUI hpText;
-    public Slider hpSlider;
+    public Image hpFill;
 
     public EnemySetup enemy;
     private HealthSystem healthSystem;
@@ -36,13 +36,12 @@ public class EnemyInfo : MonoBehaviour
             
             if (healthSystem != null)
             {
-                if (hpText != null)
-                    hpText.text = Mathf.Max(0, Mathf.RoundToInt(healthSystem.currentHP)) + "/" + Mathf.RoundToInt(healthSystem.GetMaxHP());
+                // if (hpText != null)
+                //     hpText.text = Mathf.Max(0, Mathf.RoundToInt(healthSystem.currentHP)).ToString();
 
-                if (hpSlider != null)
+                if (hpFill != null)
                 {
-                    hpSlider.maxValue = healthSystem.GetMaxHP();
-                    hpSlider.value = healthSystem.currentHP;
+                    hpFill.fillAmount = Mathf.Clamp01(healthSystem.currentHP / healthSystem.GetMaxHP());
                 }
             }
         }
