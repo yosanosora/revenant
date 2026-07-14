@@ -19,5 +19,8 @@ MonoBehaviour:
   baseDamage: 30
   manaCost: 50
   cooldown: 30
-  skillType: 0
+  skillType: 1
   requiredLevel: 12
+  state: 0
+  isUnlocked: 0
+  isEquipped: 0
