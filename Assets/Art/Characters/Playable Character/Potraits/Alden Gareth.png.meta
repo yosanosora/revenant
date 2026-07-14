@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 917033527df4fa34cbcb0ffb7c80ab9d
+guid: 6de0c40f96d2e334b8f825b149a1376e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4926719212605211665
-    second: Alden Gareth_0
+      213: 7005185516951792105
+    second: Heart Point 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Alden Gareth_0
+      name: Heart Point 1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 462
-        height: 452
+        width: 84
+        height: 84
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: febf290aaf6c0abb0800000000000000
-      internalID: -4926719212605211665
+      spriteID: 9e96f93dc1b673160800000000000000
+      internalID: 7005185516951792105
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Alden Gareth_0: -4926719212605211665
+      Heart Point 1_0: 7005185516951792105
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

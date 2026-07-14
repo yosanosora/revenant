@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 54ac426185945e74b93239c28204f06a
+guid: e23ace398d83cc54eae7505442be4c04
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7014684113321492950
-    second: Klaudia Alveron_0
+      213: 2943795730648547752
+    second: Heart Point (2)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,18 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Klaudia Alveron_0
+      name: Heart Point (2)_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
+<<<<<<<< HEAD:Assets/Art/Characters/Playable Character/Potraits/Klaudia Alveron.png.meta
         width: 940
         height: 1673
+========
+        width: 76
+        height: 76
+>>>>>>>> origin/feature/pause-menu:Assets/Art/UI/Health & Mana Bar/Heart Point.png.meta
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +120,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6d18a12290a295160800000000000000
-      internalID: 7014684113321492950
+      spriteID: 8a14e90ce967ad820800000000000000
+      internalID: 2943795730648547752
       vertices: []
       indices: 
       edges: []
@@ -135,7 +140,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Klaudia Alveron_0: 7014684113321492950
+      Heart Point (2)_0: 2943795730648547752
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

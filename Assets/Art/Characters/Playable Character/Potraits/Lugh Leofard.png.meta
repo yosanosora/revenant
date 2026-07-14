@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: ba9a81016ea57614dba7b395e04ca195
+guid: 2de83fd5c25938c4b8390de634aa2eae
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5247720909984523264
-    second: Lugh Leofard_0
+      213: -2631936350564803182
+    second: Mana Point_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Lugh Leofard_0
+      name: Mana Point_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 459
-        height: 438
+        width: 76
+        height: 76
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 00464003d56a3d840800000000000000
-      internalID: 5247720909984523264
+      spriteID: 29d952175db797bd0800000000000000
+      internalID: -2631936350564803182
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Lugh Leofard_0: 5247720909984523264
+      Mana Point_0: -2631936350564803182
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

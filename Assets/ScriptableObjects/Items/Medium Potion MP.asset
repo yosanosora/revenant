@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf26a1a5d61e81443b42e46d2b758139, type: 3}
+  m_Name: Medium Potion MP
+  m_EditorClassIdentifier: 
+  itemName: Medium Potion MP
+  icon: {fileID: 21300000, guid: 6bdc241f04036c9408a4d203dc154239, type: 3}
+  description: A refined mana potion infused with concentrated magical essence. Restores
+    100 MP instantly. Favored by mages during long battles.
+  itemType: 0
+  stackable: 1
+  maxStack: 10
+  healHP: 0
+  healMP: 100
+  buyPrice: 600
+  sellPrice: 300
