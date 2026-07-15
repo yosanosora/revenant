@@ -33,4 +33,12 @@ public class AllySetup : MonoBehaviour
         SkillCaster sc = GetComponent<SkillCaster>();
         if (sc != null) sc.Init(stats);
     }
+
+    public void LoadStats(Stats savedStats)
+    {
+        if (savedStats != null)
+        {
+            this.stats = savedStats;
+        }
+    }
 }

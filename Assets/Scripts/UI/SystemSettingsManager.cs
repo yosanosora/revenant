@@ -387,4 +387,24 @@ public class SystemSettingsManager : MonoBehaviour
     }
 
     #endregion
+
+    #region Save/Load Game
+
+    public void SaveGameManual()
+    {
+        if (SaveManager.Instance != null)
+        {
+            SaveManager.Instance.SaveGameManual();
+        }
+    }
+
+    public void LoadGameManual()
+    {
+        if (SaveManager.Instance != null)
+        {
+            SaveManager.Instance.LoadGame();
+        }
+    }
+
+    #endregion
 }

@@ -142,7 +142,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -208,9 +208,9 @@ TextureImporter:
       name: walk_0
       rect:
         serializedVersion: 2
-        x: 16
+        x: 4
         y: 194
-        width: 32
+        width: 56
         height: 53
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -230,9 +230,9 @@ TextureImporter:
       name: walk_1
       rect:
         serializedVersion: 2
-        x: 80
+        x: 68
         y: 193
-        width: 32
+        width: 56
         height: 54
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -252,9 +252,9 @@ TextureImporter:
       name: walk_2
       rect:
         serializedVersion: 2
-        x: 144
+        x: 132
         y: 192
-        width: 32
+        width: 56
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -274,9 +274,9 @@ TextureImporter:
       name: walk_3
       rect:
         serializedVersion: 2
-        x: 208
+        x: 195
         y: 191
-        width: 32
+        width: 56
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -296,9 +296,9 @@ TextureImporter:
       name: walk_4
       rect:
         serializedVersion: 2
-        x: 272
+        x: 260
         y: 192
-        width: 32
+        width: 56
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -318,9 +318,9 @@ TextureImporter:
       name: walk_5
       rect:
         serializedVersion: 2
-        x: 336
+        x: 324
         y: 193
-        width: 32
+        width: 56
         height: 54
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -340,9 +340,9 @@ TextureImporter:
       name: walk_6
       rect:
         serializedVersion: 2
-        x: 400
+        x: 388
         y: 192
-        width: 32
+        width: 56
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -362,9 +362,9 @@ TextureImporter:
       name: walk_7
       rect:
         serializedVersion: 2
-        x: 464
+        x: 452
         y: 191
-        width: 32
+        width: 56
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -384,9 +384,9 @@ TextureImporter:
       name: walk_8
       rect:
         serializedVersion: 2
-        x: 528
+        x: 516
         y: 192
-        width: 32
+        width: 56
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -406,9 +406,9 @@ TextureImporter:
       name: walk_9
       rect:
         serializedVersion: 2
-        x: 17
+        x: 0
         y: 128
-        width: 29
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -428,9 +428,9 @@ TextureImporter:
       name: walk_10
       rect:
         serializedVersion: 2
-        x: 81
+        x: 66
         y: 127
-        width: 30
+        width: 59
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -450,9 +450,9 @@ TextureImporter:
       name: walk_11
       rect:
         serializedVersion: 2
-        x: 145
+        x: 131
         y: 128
-        width: 31
+        width: 59
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -472,9 +472,9 @@ TextureImporter:
       name: walk_12
       rect:
         serializedVersion: 2
-        x: 209
+        x: 192
         y: 128
-        width: 30
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -494,9 +494,9 @@ TextureImporter:
       name: walk_13
       rect:
         serializedVersion: 2
-        x: 273
+        x: 255
         y: 128
-        width: 30
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -516,9 +516,9 @@ TextureImporter:
       name: walk_14
       rect:
         serializedVersion: 2
-        x: 337
+        x: 319
         y: 127
-        width: 31
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -538,9 +538,9 @@ TextureImporter:
       name: walk_15
       rect:
         serializedVersion: 2
-        x: 401
+        x: 385
         y: 128
-        width: 30
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -560,9 +560,9 @@ TextureImporter:
       name: walk_16
       rect:
         serializedVersion: 2
-        x: 465
+        x: 453
         y: 128
-        width: 29
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -582,9 +582,9 @@ TextureImporter:
       name: walk_17
       rect:
         serializedVersion: 2
-        x: 529
+        x: 516
         y: 128
-        width: 29
+        width: 59
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -604,9 +604,9 @@ TextureImporter:
       name: walk_18
       rect:
         serializedVersion: 2
-        x: 16
+        x: 8
         y: 64
-        width: 32
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -626,9 +626,9 @@ TextureImporter:
       name: walk_19
       rect:
         serializedVersion: 2
-        x: 80
+        x: 72
         y: 64
-        width: 32
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -648,9 +648,9 @@ TextureImporter:
       name: walk_20
       rect:
         serializedVersion: 2
-        x: 144
+        x: 134
         y: 64
-        width: 32
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -670,9 +670,9 @@ TextureImporter:
       name: walk_21
       rect:
         serializedVersion: 2
-        x: 208
+        x: 199
         y: 63
-        width: 32
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -692,9 +692,9 @@ TextureImporter:
       name: walk_22
       rect:
         serializedVersion: 2
-        x: 272
+        x: 262
         y: 64
-        width: 32
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -714,9 +714,9 @@ TextureImporter:
       name: walk_23
       rect:
         serializedVersion: 2
-        x: 336
+        x: 328
         y: 64
-        width: 32
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -736,9 +736,9 @@ TextureImporter:
       name: walk_24
       rect:
         serializedVersion: 2
-        x: 400
+        x: 392
         y: 64
-        width: 32
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -758,9 +758,9 @@ TextureImporter:
       name: walk_25
       rect:
         serializedVersion: 2
-        x: 464
+        x: 455
         y: 63
-        width: 32
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -780,9 +780,9 @@ TextureImporter:
       name: walk_26
       rect:
         serializedVersion: 2
-        x: 528
+        x: 520
         y: 64
-        width: 32
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -802,9 +802,9 @@ TextureImporter:
       name: walk_27
       rect:
         serializedVersion: 2
-        x: 18
+        x: 8
         y: 0
-        width: 29
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -824,9 +824,9 @@ TextureImporter:
       name: walk_28
       rect:
         serializedVersion: 2
-        x: 81
+        x: 67
         y: 0
-        width: 30
+        width: 59
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -846,9 +846,9 @@ TextureImporter:
       name: walk_29
       rect:
         serializedVersion: 2
-        x: 144
+        x: 130
         y: 0
-        width: 31
+        width: 59
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -868,9 +868,9 @@ TextureImporter:
       name: walk_30
       rect:
         serializedVersion: 2
-        x: 209
+        x: 199
         y: 0
-        width: 30
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -890,9 +890,9 @@ TextureImporter:
       name: walk_31
       rect:
         serializedVersion: 2
-        x: 273
+        x: 264
         y: 0
-        width: 30
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -912,9 +912,9 @@ TextureImporter:
       name: walk_32
       rect:
         serializedVersion: 2
-        x: 336
+        x: 329
         y: 0
-        width: 31
+        width: 56
         height: 55
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -934,9 +934,9 @@ TextureImporter:
       name: walk_33
       rect:
         serializedVersion: 2
-        x: 401
+        x: 391
         y: 0
-        width: 30
+        width: 56
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -956,9 +956,9 @@ TextureImporter:
       name: walk_34
       rect:
         serializedVersion: 2
-        x: 466
+        x: 450
         y: 0
-        width: 29
+        width: 57
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -978,9 +978,9 @@ TextureImporter:
       name: walk_35
       rect:
         serializedVersion: 2
-        x: 530
+        x: 513
         y: 0
-        width: 29
+        width: 59
         height: 56
       alignment: 0
       pivot: {x: 0, y: 0}

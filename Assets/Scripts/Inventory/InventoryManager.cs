@@ -156,4 +156,33 @@ public class InventoryManager : MonoBehaviour
 
         return true;
     }
+
+    public List<InventoryItem> GetInventoryItems()
+    {
+        return new List<InventoryItem>(items);
+    }
+
+    public void LoadInventory(List<SavedItem> savedItems, int savedGold)
+    {
+        items.Clear();
+        gold = savedGold;
+
+        if (savedItems != null)
+        {
+            foreach (var savedItem in savedItems)
+            {
+                ItemData loadedItem = Resources.Load<ItemData>("Items/" + savedItem.itemName);
+                if (loadedItem != null)
+                {
+                    items.Add(new InventoryItem(loadedItem, savedItem.quantity));
+                }
+                else
+                {
+                    Debug.LogWarning($"[InventoryManager] Could not load item data for: {savedItem.itemName}");
+                }
+            }
+        }
+
+        OnGoldChanged?.Invoke();
+    }
 }

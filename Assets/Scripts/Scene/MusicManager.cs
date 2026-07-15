@@ -16,7 +16,7 @@ public class MusicManager : MonoBehaviour
 
     private AudioSource activeSource;
     private AudioSource inactiveSource;
-    private AudioClip currentClip;
+    public AudioClip currentClip { get; private set; }
 
     private Coroutine fadeCoroutine;
     private float globalMusicVolume = 1f;

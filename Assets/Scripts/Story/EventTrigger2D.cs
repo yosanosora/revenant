@@ -4,10 +4,16 @@ using UnityEngine.Events;
 [RequireComponent(typeof(Collider2D))]
 public class EventTrigger2D : MonoBehaviour
 {
-    public enum TriggerType { OnTriggerEnter, OnInteract }
+    public enum TriggerType { OnTriggerEnter, OnInteract, OnSaveArea }
     
     [Header("Trigger Setup")]
     public TriggerType triggerType = TriggerType.OnTriggerEnter;
+    
+    [Tooltip("Unique ID for AutoSave Area to prevent repeated saving in the same spot")]
+    public string saveAreaID = "";
+    
+    [Tooltip("Titik khusus tempat pemain muncul setelah load (Opsional, gunakan Transform kosong). Jika kosong, titik trigger yang akan digunakan.")]
+    public Transform loadSpawnPoint;
     
     [Header("Flag Requirements")]
     [Tooltip("Event HANYA berjalan jika pemain SUDAH punya Flag ini. (Kosongkan jika bebas)")]
@@ -36,9 +42,41 @@ public class EventTrigger2D : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D col)
     {
-        if (triggerType == TriggerType.OnTriggerEnter && col.CompareTag("Player"))
+        if (col.CompareTag("Player"))
         {
-            ExecuteEvent();
+            if (triggerType == TriggerType.OnTriggerEnter)
+            {
+                ExecuteEvent();
+            }
+            else if (triggerType == TriggerType.OnSaveArea)
+            {
+                if (!string.IsNullOrEmpty(requireFlagToTrigger) && FlagManager.instance != null && !FlagManager.instance.HasFlag(requireFlagToTrigger))
+                {
+                    return; // Syarat flag belum terpenuhi, save area tidak aktif
+                }
+
+                if (SaveManager.Instance != null)
+                {
+                    Vector3 savePos = loadSpawnPoint != null ? loadSpawnPoint.position : transform.position;
+                    SaveManager.Instance.EnterSaveArea(saveAreaID, savePos);
+                }
+            }
+        }
+    }
+
+    void OnTriggerExit2D(Collider2D col)
+    {
+        if (triggerType == TriggerType.OnSaveArea && col.CompareTag("Player"))
+        {
+            if (!string.IsNullOrEmpty(requireFlagToTrigger) && FlagManager.instance != null && !FlagManager.instance.HasFlag(requireFlagToTrigger))
+            {
+                return; // Syarat flag belum terpenuhi, skip exit logic
+            }
+
+            if (SaveManager.Instance != null)
+            {
+                SaveManager.Instance.ExitSaveArea(saveAreaID);
+            }
         }
     }
 

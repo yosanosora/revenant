@@ -74,6 +74,8 @@ public class CutsceneDirector : MonoBehaviour
 
     private IEnumerator FadeRoutine(float targetAlpha, float duration)
     {
+        if (fadeImage != null) fadeImage.raycastTarget = true;
+
         Color color = fadeImage.color;
         float startAlpha = color.a;
         float time = 0;
@@ -88,6 +90,11 @@ public class CutsceneDirector : MonoBehaviour
 
         color.a = targetAlpha;
         fadeImage.color = color;
+
+        if (targetAlpha <= 0f && fadeImage != null)
+        {
+            fadeImage.raycastTarget = false;
+        }
     }
 
     public void SetCameraTarget(Transform target)
@@ -169,6 +176,22 @@ public class CutsceneDirector : MonoBehaviour
         if (FlagManager.instance != null && !string.IsNullOrEmpty(flagId))
         {
             FlagManager.instance.SetFlag(flagId);
+        }
+    }
+
+    public void LockSave()
+    {
+        if (SaveManager.Instance != null)
+        {
+            SaveManager.Instance.isSaveLocked = true;
+        }
+    }
+
+    public void UnlockSave()
+    {
+        if (SaveManager.Instance != null)
+        {
+            SaveManager.Instance.isSaveLocked = false;
         }
     }
 }

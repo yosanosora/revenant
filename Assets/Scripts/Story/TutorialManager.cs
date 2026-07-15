@@ -30,7 +30,7 @@ public class TutorialManager : MonoBehaviour
     public GameObject[] tutorialBorders;
 
     void Start()
-    {
+    {        
         if (FlagManager.instance != null && FlagManager.instance.HasFlag(flagToSet))
         {
             if (tutorialBorders != null)
