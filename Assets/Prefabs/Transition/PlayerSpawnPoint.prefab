@@ -51,10 +51,10 @@ MonoBehaviour:
     allyPrefab: {fileID: 7717714240797116967, guid: 5619116d17c5df74b87478da47979121, type: 3}
     requiredFlag: 
   - characterName: Eleanor
-    allyPrefab: {fileID: 0}
+    allyPrefab: {fileID: 2030842769899703459, guid: 2e4f772f2e1d41d4587e57ef4ffaf346, type: 3}
     requiredFlag: 
   - characterName: Klaudia
-    allyPrefab: {fileID: 0}
+    allyPrefab: {fileID: 8304475019249432131, guid: 53bef134493fa064a9ca4b53f4c68651, type: 3}
     requiredFlag: 
   defaultSpawnName: PlayerSpawnPoint1
   isEditorDefaultSpawn: 0

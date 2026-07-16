@@ -3,6 +3,7 @@ using UnityEngine;
 public class AllySetup : MonoBehaviour
 {
     public CharacterData data;
+    public int initialLevel = 1;
     [HideInInspector] public Stats stats;
 
     void Awake()
@@ -16,7 +17,7 @@ public class AllySetup : MonoBehaviour
         stats.baseAttack = data.baseAttack;
         stats.baseDefense = data.baseDefense;
         stats.baseSpeed = data.baseSpeed;
-        stats.level = 1;
+        stats.level = initialLevel;
 
         HealthSystem health = GetComponent<HealthSystem>();
         if (health != null) health.Init(stats);

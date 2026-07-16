@@ -326,6 +326,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   data: {fileID: 11400000, guid: d3de3411aa98f6a4c898ef8edb233547, type: 2}
+  initialLevel: 3
   stats:
     name: 
     baseHP: 0
@@ -334,6 +335,9 @@ MonoBehaviour:
     baseDefense: 0
     baseSpeed: 0
     level: 1
+    unlockedSkills: []
+    buffAttack: 0
+    buffDefense: 0
 --- !u!82 &8861760311484812460
 AudioSource:
   m_ObjectHideFlags: 0

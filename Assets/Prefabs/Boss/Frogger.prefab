@@ -1013,7 +1013,7 @@ MonoBehaviour:
   onDeathEvent:
     m_PersistentCalls:
       m_Calls: []
-  destroyOnDeath: 0
+  destroyOnDeath: 1
   vfxSpawnPoint: {fileID: 0}
   stunIndicator: {fileID: 0}
 --- !u!114 &3492025532490735575

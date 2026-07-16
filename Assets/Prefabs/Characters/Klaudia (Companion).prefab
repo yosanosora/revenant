@@ -357,6 +357,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   data: {fileID: 11400000, guid: 84a3eaec0aede524589ebf22e76bd9cc, type: 2}
+  initialLevel: 16
   stats:
     name: 
     baseHP: 0

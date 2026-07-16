@@ -15,6 +15,9 @@ public class SaveManager : MonoBehaviour
     
     public bool isSaveLocked = false;
 
+    public void LockSave() { isSaveLocked = true; }
+    public void UnlockSave() { isSaveLocked = false; }
+
     public bool CanManualSave => !string.IsNullOrEmpty(currentSaveAreaID) && !isSaveLocked;
 
     private void Awake()

@@ -13930,6 +13930,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 434216562}
+  - component: {fileID: 434216564}
   - component: {fileID: 434216563}
   m_Layer: 0
   m_Name: UnlockSave
@@ -13997,6 +13998,18 @@ MonoBehaviour:
   onSequenceEnd:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &434216564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 434216561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecb83495cea15cd499b723abd021b2dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &443598327
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18147,6 +18160,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1567943116}
+  - component: {fileID: 1567943118}
   - component: {fileID: 1567943117}
   m_Layer: 0
   m_Name: LockSave
@@ -18202,6 +18216,18 @@ MonoBehaviour:
   onSequenceEnd:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1567943118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567943115}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecb83495cea15cd499b723abd021b2dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1573979144
 GameObject:
   m_ObjectHideFlags: 0

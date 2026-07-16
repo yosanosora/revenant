@@ -47,10 +47,22 @@ public class AreaTransition : MonoBehaviour
             }
         }
 
-        cam.minX = newMinX;
-        cam.maxX = newMaxX;
-        cam.minY = newMinY;
-        cam.maxY = newMaxY;
+        if (cam == null)
+        {
+            cam = FindObjectOfType<CameraFollow>();
+        }
+
+        if (cam != null)
+        {
+            cam.minX = newMinX;
+            cam.maxX = newMaxX;
+            cam.minY = newMinY;
+            cam.maxY = newMaxY;
+        }
+        else
+        {
+            Debug.LogWarning("CameraFollow belum di-assign di AreaTransition!");
+        }
 
         if (nextAreaBGM != null && MusicManager.Instance != null)
         {
