@@ -50,12 +50,18 @@ public class SystemSettingsManager : MonoBehaviour
 
     private void Start()
     {
-        SetupFullscreenDropdown();
-        SetupFpsDropdown();
+        // Hubungkan semua komponen UI secara otomatis berdasarkan nama hirarki jika belum di-assign di Inspector
+        AutoAssignUIElements();
+
+        if (fullscreenDropdown != null) SetupFullscreenDropdown();
+        if (fpsDropdown != null) SetupFpsDropdown();
         LoadSettings();
 
         // Mengeset index awal dari dropdown setelah loading selesai
-        currentFullscreenIndex = fullscreenDropdown.value;
+        if (fullscreenDropdown != null)
+        {
+            currentFullscreenIndex = fullscreenDropdown.value;
+        }
 
         // Pastikan modal konfirmasi tersembunyi saat start
         if (confirmationModal != null)
@@ -63,15 +69,104 @@ public class SystemSettingsManager : MonoBehaviour
             confirmationModal.SetActive(false);
         }
 
-        // Daftarkan listener UI agar secara otomatis menyimpan pengaturan ketika diubah
-        masterVolumeSlider.onValueChanged.AddListener(SetMasterVolume);
-        musicVolumeSlider.onValueChanged.AddListener(SetMusicVolume);
-        sfxVolumeSlider.onValueChanged.AddListener(SetSFXVolume);
-        uiVolumeSlider.onValueChanged.AddListener(SetUIVolume);
+        // Daftarkan listener UI secara aman (cek null)
+        if (masterVolumeSlider != null) masterVolumeSlider.onValueChanged.AddListener(SetMasterVolume);
+        if (musicVolumeSlider != null) musicVolumeSlider.onValueChanged.AddListener(SetMusicVolume);
+        if (sfxVolumeSlider != null) sfxVolumeSlider.onValueChanged.AddListener(SetSFXVolume);
+        if (uiVolumeSlider != null) uiVolumeSlider.onValueChanged.AddListener(SetUIVolume);
         
-        fullscreenDropdown.onValueChanged.AddListener(SetFullscreen);
-        fpsDropdown.onValueChanged.AddListener(SetFPS);
-        vsyncToggle.onValueChanged.AddListener(SetVSync);
+        if (fullscreenDropdown != null) fullscreenDropdown.onValueChanged.AddListener(SetFullscreen);
+        if (fpsDropdown != null) fpsDropdown.onValueChanged.AddListener(SetFPS);
+        if (vsyncToggle != null) vsyncToggle.onValueChanged.AddListener(SetVSync);
+
+        // Cari tombol Back / Close secara dinamis dan hubungkan klik event-nya
+        Transform backBtnTransform = FindDeepChild(transform, "BackButton");
+        if (backBtnTransform == null) backBtnTransform = FindDeepChild(transform, "CloseButton");
+
+        if (backBtnTransform != null)
+        {
+            Button btn = backBtnTransform.GetComponent<Button>();
+            if (btn != null)
+            {
+                btn.onClick.RemoveListener(ClosePanel);
+                btn.onClick.AddListener(ClosePanel);
+                Debug.Log("[SystemSettingsManager] Sukses menghubungkan tombol Back/Close ke ClosePanel secara otomatis.");
+            }
+        }
+    }
+
+    private void Update()
+    {
+        // Tutup settings panel jika menekan tombol ESC (Escape)
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            ClosePanel();
+        }
+    }
+
+    private void OnEnable()
+    {
+        // Pindai audio source lokal di scene yang aktif saat panel settings dibuka
+        AutoAssignSceneAudioSources();
+        LoadSettings();
+    }
+
+    private void AutoAssignSceneAudioSources()
+    {
+        // 1. Temukan local AudioSource BGM di scene aktif jika belum ter-assign
+        if (musicSource == null)
+        {
+            GameObject bgmObj = GameObject.Find("BGM");
+            if (bgmObj == null) bgmObj = GameObject.Find("Music");
+            if (bgmObj == null) bgmObj = GameObject.Find("BGM Manager");
+            
+            if (bgmObj != null)
+            {
+                musicSource = bgmObj.GetComponent<AudioSource>();
+                Debug.Log($"[SystemSettingsManager] Terdeteksi AudioSource BGM lokal di scene: {musicSource.gameObject.name}");
+            }
+        }
+
+        // 2. Temukan local AudioSource ButtonSound di scene aktif jika belum ter-assign
+        GameObject btnSoundObj = GameObject.Find("ButtonSound");
+        if (btnSoundObj == null) btnSoundObj = GameObject.Find("Button Sound");
+        if (btnSoundObj == null) btnSoundObj = GameObject.Find("ClickSound");
+        
+        if (btnSoundObj != null)
+        {
+            AudioSource btnSrc = btnSoundObj.GetComponent<AudioSource>();
+            if (btnSrc != null && !uiSources.Contains(btnSrc))
+            {
+                uiSources.Add(btnSrc);
+                Debug.Log($"[SystemSettingsManager] Terdeteksi AudioSource UI Klik lokal di scene: {btnSrc.gameObject.name}");
+            }
+        }
+    }
+
+    public void ClosePanel()
+    {
+        // Jika sedang dalam modal konfirmasi revert, batalkan dulu konfirmasinya
+        if (confirmationModal != null && confirmationModal.activeSelf)
+        {
+            RevertChanges();
+        }
+
+        gameObject.SetActive(false);
+        Debug.Log("[SystemSettingsManager] Panel settings ditutup.");
+    }
+
+    // Helper pencarian objek anak secara rekursif (mendukung objek inactive)
+    private Transform FindDeepChild(Transform parent, string targetName)
+    {
+        foreach (Transform child in parent)
+        {
+            if (child.name == targetName)
+                return child;
+            Transform result = FindDeepChild(child, targetName);
+            if (result != null)
+                return result;
+        }
+        return null;
     }
 
     #region Audio Settings & Auto-Save
@@ -139,6 +234,12 @@ public class SystemSettingsManager : MonoBehaviour
         }
         else
         {
+            // Atur volume di SFXManager global jika ada
+            if (SFXManager.instance != null && SFXManager.instance.sfxSource != null)
+            {
+                SFXManager.instance.sfxSource.volume = value;
+            }
+
             foreach (var src in sfxSources)
             {
                 if (src != null) src.volume = value;
@@ -332,7 +433,10 @@ public class SystemSettingsManager : MonoBehaviour
         ApplyFullscreen(currentFullscreenIndex);
 
         // Kembalikan visual dropdown tanpa memicu event listener
-        fullscreenDropdown.SetValueWithoutNotify(currentFullscreenIndex);
+        if (fullscreenDropdown != null)
+        {
+            fullscreenDropdown.SetValueWithoutNotify(currentFullscreenIndex);
+        }
 
         if (confirmationModal != null)
         {
@@ -363,15 +467,15 @@ public class SystemSettingsManager : MonoBehaviour
         int targetFpsIndex = PlayerPrefs.GetInt(FPS_KEY, 2); // Default index 2 = 60 FPS
         bool vsync = PlayerPrefs.GetInt(VSYNC_KEY, 1) == 1;
 
-        // 2. Set nilai visual pada komponen UI (Slider, Toggle, Dropdown)
-        masterVolumeSlider.value = masterVolume;
-        musicVolumeSlider.value = musicVolume;
-        sfxVolumeSlider.value = sfxVolume;
-        uiVolumeSlider.value = uiVolume;
+        // 2. Set nilai visual pada komponen UI secara aman (Slider, Toggle, Dropdown)
+        if (masterVolumeSlider != null) masterVolumeSlider.value = masterVolume;
+        if (musicVolumeSlider != null) musicVolumeSlider.value = musicVolume;
+        if (sfxVolumeSlider != null) sfxVolumeSlider.value = sfxVolume;
+        if (uiVolumeSlider != null) uiVolumeSlider.value = uiVolume;
 
-        fullscreenDropdown.value = fullscreen;
-        fpsDropdown.value = targetFpsIndex;
-        vsyncToggle.isOn = vsync;
+        if (fullscreenDropdown != null) fullscreenDropdown.value = fullscreen;
+        if (fpsDropdown != null) fpsDropdown.value = targetFpsIndex;
+        if (vsyncToggle != null) vsyncToggle.isOn = vsync;
 
         // 3. Terapkan (Apply) ke Game Engine / Audio Mixer
         ApplyMasterVolume(masterVolume);
@@ -422,4 +526,77 @@ public class SystemSettingsManager : MonoBehaviour
     }
 
     #endregion
+
+    private void AutoAssignUIElements()
+    {
+        // Cari slider volume di anak-anak panel secara rekursif
+        if (masterVolumeSlider == null) masterVolumeSlider = FindComponentDeep<Slider>(transform, "Master");
+        if (musicVolumeSlider == null) musicVolumeSlider = FindComponentDeep<Slider>(transform, "Music");
+        if (sfxVolumeSlider == null) sfxVolumeSlider = FindComponentDeep<Slider>(transform, "SFX");
+        if (uiVolumeSlider == null) uiVolumeSlider = FindComponentDeep<Slider>(transform, "UI");
+
+        // Cari dropdown display secara rekursif
+        if (fullscreenDropdown == null) fullscreenDropdown = FindComponentDeep<TMP_Dropdown>(transform, "Display");
+        if (fullscreenDropdown == null) fullscreenDropdown = FindComponentDeep<TMP_Dropdown>(transform, "Fullscreen");
+        if (fpsDropdown == null) fpsDropdown = FindComponentDeep<TMP_Dropdown>(transform, "FPS");
+
+        // Cari toggle vsync secara rekursif
+        if (vsyncToggle == null) vsyncToggle = FindComponentDeep<Toggle>(transform, "VSync");
+
+        // Cari confirmation modal & countdown text
+        if (confirmationModal == null)
+        {
+            Transform confirmTransform = FindDeepChild(transform, "ConfirmationModal");
+            if (confirmTransform == null) confirmTransform = FindDeepChild(transform, "ConfirmationPanel");
+            if (confirmTransform == null) confirmTransform = FindDeepChild(transform, "Confirmation");
+            if (confirmTransform != null) confirmationModal = confirmTransform.gameObject;
+        }
+        if (countdownText == null) countdownText = FindComponentDeep<TMP_Text>(transform, "Countdown");
+
+        // Cetak debug log untuk memverifikasi pencarian otomatis
+        Debug.Log($"[SystemSettingsManager] Auto-assignment report:\n" +
+                  $"- Master Volume: {(masterVolumeSlider != null ? masterVolumeSlider.gameObject.name + " (Parent: " + masterVolumeSlider.transform.parent.name + ")" : "NOT FOUND")}\n" +
+                  $"- Music Volume: {(musicVolumeSlider != null ? musicVolumeSlider.gameObject.name + " (Parent: " + musicVolumeSlider.transform.parent.name + ")" : "NOT FOUND")}\n" +
+                  $"- SFX Volume: {(sfxVolumeSlider != null ? sfxVolumeSlider.gameObject.name + " (Parent: " + sfxVolumeSlider.transform.parent.name + ")" : "NOT FOUND")}\n" +
+                  $"- UI Volume: {(uiVolumeSlider != null ? uiVolumeSlider.gameObject.name + " (Parent: " + uiVolumeSlider.transform.parent.name + ")" : "NOT FOUND")}\n" +
+                  $"- Fullscreen Dropdown: {(fullscreenDropdown != null ? fullscreenDropdown.gameObject.name + " (Parent: " + fullscreenDropdown.transform.parent.name + ")" : "NOT FOUND")}\n" +
+                  $"- FPS Dropdown: {(fpsDropdown != null ? fpsDropdown.gameObject.name + " (Parent: " + fpsDropdown.transform.parent.name + ")" : "NOT FOUND")}\n" +
+                  $"- VSync Toggle: {(vsyncToggle != null ? vsyncToggle.gameObject.name + " (Parent: " + vsyncToggle.transform.parent.name + ")" : "NOT FOUND")}");
+    }
+
+    private T FindComponentDeep<T>(Transform parent, string keyword) where T : Component
+    {
+        foreach (T comp in parent.GetComponentsInChildren<T>(true))
+        {
+            // 1. Cek nama GameObject komponen itu sendiri
+            if (comp.gameObject.name.ToLower().Contains(keyword.ToLower()))
+            {
+                return comp;
+            }
+
+            // 2. Cek nama parent-nya
+            if (comp.transform.parent != null && comp.transform.parent.name.ToLower().Contains(keyword.ToLower()))
+            {
+                return comp;
+            }
+
+            // 3. Cek jika ada komponen Text/TMP di parent atau sibling yang mengandung keyword
+            Transform searchRoot = comp.transform.parent != null ? comp.transform.parent : comp.transform;
+            foreach (var txt in searchRoot.GetComponentsInChildren<TMPro.TMP_Text>(true))
+            {
+                if (txt.text.ToLower().Contains(keyword.ToLower()))
+                {
+                    return comp;
+                }
+            }
+            foreach (var txt in searchRoot.GetComponentsInChildren<UnityEngine.UI.Text>(true))
+            {
+                if (txt.text.ToLower().Contains(keyword.ToLower()))
+                {
+                    return comp;
+                }
+            }
+        }
+        return null;
+    }
 }

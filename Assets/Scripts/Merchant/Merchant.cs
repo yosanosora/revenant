@@ -35,6 +35,23 @@ public class Merchant : MonoBehaviour
 
     private void Update()
     {
+        // Re-resolve player reference if it was destroyed (due to DontDestroyOnLoad duplication)
+        if (player == null)
+        {
+            if (PlayerSetup.instance != null)
+            {
+                player = PlayerSetup.instance.transform;
+            }
+            else
+            {
+                GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+                if (playerObj != null)
+                {
+                    player = playerObj.transform;
+                }
+            }
+        }
+
         if (player == null) return;
 
         // Batasi interaksi jika game sedang dipause, player mati (Game Over), atau dalam cutscene
@@ -64,6 +81,7 @@ public class Merchant : MonoBehaviour
         // Buka toko saat menekan E di dekat merchant
         if (isPlayerNear && Input.GetKeyDown(KeyCode.E))
         {
+            Debug.Log($"[Merchant] Menekan E! isPlayerNear: {isPlayerNear}, MerchantShopUI.Instance: {(MerchantShopUI.Instance != null ? "Ada" : "NULL")}");
             OpenShop();
         }
     }
@@ -71,13 +89,14 @@ public class Merchant : MonoBehaviour
     // Fungsi Publik untuk dipanggil oleh UnityEvent (seperti On Interact di NpcController)
     public void OpenShop()
     {
+        Debug.Log($"[Merchant] Memanggil OpenShop(). MerchantShopUI.Instance: {(MerchantShopUI.Instance != null ? "Ada" : "NULL")}");
         if (MerchantShopUI.Instance != null)
         {
             MerchantShopUI.Instance.OpenShop(this);
         }
         else
         {
-            Debug.LogWarning("[Merchant] MerchantShopUI.Instance tidak ditemukan di scene!");
+            Debug.LogError("[Merchant] Gagal membuka toko: MerchantShopUI.Instance tidak ditemukan di scene!");
         }
     }
 

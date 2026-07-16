@@ -66,6 +66,12 @@ public class TreasureChest : MonoBehaviour
         if (interactPrompt != null)
             interactPrompt.SetActive(false);
 
+        // Mainkan suara peti dibuka secara langsung lewat kode
+        if (SFXManager.instance != null)
+        {
+            SFXManager.instance.PlaySFX("chest_open");
+        }
+
         // Give Rewards
         if (goldReward > 0 && InventoryManager.Instance != null)
         {

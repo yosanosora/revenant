@@ -255,6 +255,20 @@ public class NpcController : MonoBehaviour
 
     void HandleInteraction()
     {
+        // Re-resolve player reference if it was destroyed (due to DontDestroyOnLoad duplication)
+        if (player == null)
+        {
+            if (PlayerSetup.instance != null)
+            {
+                player = PlayerSetup.instance.transform;
+            }
+            else
+            {
+                GameObject pObj = GameObject.FindGameObjectWithTag("Player");
+                if (pObj != null) player = pObj.transform;
+            }
+        }
+
         if (!isInteractable || player == null)
         {
             if (interactionPromptIcon != null && interactionPromptIcon.activeSelf) 
@@ -272,6 +286,7 @@ public class NpcController : MonoBehaviour
 
         if (playerInRange && Input.GetKeyDown(KeyCode.E))
         {
+            Debug.Log($"[NpcController] Menekan E! GameObject: {gameObject.name}, dialogueData: {(dialogueData != null ? dialogueData.name : "NULL")}, onInteract listeners: {onInteract?.GetPersistentEventCount()}");
             if (DialogueManager.instance != null && DialogueManager.instance.dialoguePanel.activeInHierarchy) return;
 
             if (dialogueData != null && DialogueManager.instance != null)

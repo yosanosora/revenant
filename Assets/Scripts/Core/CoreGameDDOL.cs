@@ -27,6 +27,14 @@ public class CoreGameDDOL : MonoBehaviour
                 }
             }
 
+            // Proaktif mendaftarkan instance UI Manager yang berada di child tidak aktif (seperti MerchantShopPanel)
+            MerchantShopUI shopUI = GetComponentInChildren<MerchantShopUI>(true);
+            if (shopUI != null && MerchantShopUI.Instance == null)
+            {
+                MerchantShopUI.Instance = shopUI;
+                Debug.Log("[CoreGameDDOL] Berhasil mendaftarkan MerchantShopUI.Instance secara proaktif dari child inactive.");
+            }
+
             // Jalankan pengecekan visibilitas canvas saat startup
             UpdateCanvasVisibility(SceneManager.GetActiveScene().name);
         }

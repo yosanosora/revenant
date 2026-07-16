@@ -78,6 +78,10 @@ public class AreaTransition : MonoBehaviour
     {
         if (UIReferences.instance == null || UIReferences.instance.fadePanel == null) yield break;
         CanvasGroup cg = UIReferences.instance.fadePanel.GetComponent<CanvasGroup>();
+        if (cg == null)
+        {
+            cg = UIReferences.instance.fadePanel.AddComponent<CanvasGroup>();
+        }
 
         float start = cg.alpha;
         float time = 0;
