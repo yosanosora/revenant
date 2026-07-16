@@ -260,9 +260,16 @@ public class SystemSettingsManager : MonoBehaviour
 
     private void ShowConfirmation()
     {
+        Debug.Log($"[SystemSettingsManager] ShowConfirmation dipanggil. countdownText null? {countdownText == null}");
         if (confirmationModal != null)
         {
             confirmationModal.SetActive(true);
+        }
+
+        if (countdownText != null)
+        {
+            countdownText.enabled = true; // Paksa aktifkan komponen teks agar dirender
+            countdownText.color = Color.black; // Paksa warna teks menjadi hitam
         }
 
         if (countdownCoroutine != null)
@@ -276,12 +283,20 @@ public class SystemSettingsManager : MonoBehaviour
     private IEnumerator Countdown()
     {
         float timer = COUNTDOWN_TIME;
+        Debug.Log($"[SystemSettingsManager] Coroutine Countdown dimulai dengan timer: {timer}");
 
         while (timer > 0)
         {
             if (countdownText != null)
             {
+                countdownText.enabled = true; // Pastikan komponen teks tetap aktif
                 countdownText.text = $"Accept ({Mathf.CeilToInt(timer)})";
+                countdownText.color = Color.black; // Paksa warna teks menjadi hitam di setiap detik
+                Debug.Log($"[SystemSettingsManager] Set text: '{countdownText.text}' pada GameObject: {countdownText.gameObject.name}");
+            }
+            else
+            {
+                Debug.LogWarning("[SystemSettingsManager] countdownText bernilai NULL di dalam coroutine!");
             }
 
             yield return new WaitForSecondsRealtime(1f);

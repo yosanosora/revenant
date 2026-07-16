@@ -18,9 +18,14 @@ public class InventoryManager : MonoBehaviour
     private void Awake()
     {
         if (Instance == null)
+        {
             Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
         else
+        {
             Destroy(gameObject);
+        }
     }
 
     public bool AddItem(ItemData item, int amount = 1)

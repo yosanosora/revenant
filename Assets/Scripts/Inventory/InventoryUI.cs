@@ -50,6 +50,7 @@ public class InventoryUI : MonoBehaviour
     private void OnEnable()
     {
         InventoryManager.OnInventoryChanged += RefreshInventory;
+        ClearDetails();
         RefreshInventory();
     }
 
@@ -87,7 +88,10 @@ public class InventoryUI : MonoBehaviour
 
         // Update panel detail dengan null-checks untuk mencegah MissingReferenceException jika objek dihancurkan
         if (itemIcon != null)
+        {
             itemIcon.sprite = item.item.icon;
+            itemIcon.enabled = item.item.icon != null;
+        }
 
         if (itemName != null)
             itemName.text = item.item.itemName;
@@ -108,10 +112,58 @@ public class InventoryUI : MonoBehaviour
         }
     }
 
+    public void ClearDetails()
+    {
+        if (itemIcon != null)
+        {
+            itemIcon.sprite = null;
+            itemIcon.enabled = false;
+        }
+        if (itemName != null)
+        {
+            itemName.text = "";
+        }
+        if (itemDescription != null)
+        {
+            itemDescription.text = "";
+        }
+        if (itemEffect != null)
+        {
+            itemEffect.text = "";
+        }
+        if (currentSelectedSlot != null)
+        {
+            currentSelectedSlot.SetSelected(false);
+            currentSelectedSlot = null;
+        }
+        selectedItem = null;
+        selectedSlot = null;
+    }
+
     public void RefreshInventory()
     {
         if (InventoryManager.Instance == null)
             return;
+
+        // Cek apakah item yang sedang dipilih masih ada di dalam tas pemain
+        bool selectedItemExists = false;
+        if (selectedItem != null && selectedItem.item != null)
+        {
+            foreach (var invItem in InventoryManager.Instance.items)
+            {
+                if (invItem != null && invItem.item == selectedItem.item && invItem.quantity > 0)
+                {
+                    selectedItemExists = true;
+                    break;
+                }
+            }
+        }
+
+        // Jika item yang dipilih sudah habis/tidak ada, bersihkan panel detail
+        if (!selectedItemExists)
+        {
+            ClearDetails();
+        }
 
         foreach (Transform child in itemGrid)
         {
