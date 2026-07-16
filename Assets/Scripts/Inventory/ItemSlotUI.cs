@@ -64,6 +64,12 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler,
         if (inventoryItem == null)
             return;
 
+        if (InventoryUI.Instance == null)
+        {
+            Debug.LogWarning("[ItemSlotUI] InventoryUI.Instance tidak ditemukan atau sudah dihancurkan!");
+            return;
+        }
+
         if (eventData.button == PointerEventData.InputButton.Left)
         {
             InventoryUI.Instance.SelectItem(inventoryItem, this);

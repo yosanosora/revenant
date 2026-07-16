@@ -5,25 +5,6 @@ public class SkillManager : MonoBehaviour
 {
     public static SkillManager Instance;
 
-    // --------- TESTING HELPERS ---------
-    // Set to a positive value to override the real player level for UI testing.
-    // -1 means use the actual player stats.
-    public int testPlayerLevel = -1;
-
-    [ContextMenu("Set Test Player Level to 15")]
-    public void SetTestLevelTo15()
-    {
-        testPlayerLevel = 15;
-        Debug.Log($"[SkillManager] Test player level set to {testPlayerLevel}");
-    }
-
-    [ContextMenu("Clear Test Player Level")]
-    public void ClearTestLevel()
-    {
-        testPlayerLevel = -1;
-        Debug.Log("[SkillManager] Test player level cleared, using real stats again.");
-    }
-
     // --------- EQUIP SETTINGS ---------
     // Maximum number of skills that can be equipped at once (hero has 3 skill slots)
     public const int MAX_EQUIPPED_SKILLS = 3;

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf26a1a5d61e81443b42e46d2b758139, type: 3}
+  m_Name: SlicePancake
+  m_EditorClassIdentifier: 
+  itemName: Slice Pancake
+  icon: {fileID: 21300000, guid: aa2d50591d1d6cc4b9ac41f2f71aa373, type: 3}
+  description: A fluffy pancake slice with a light, buttery flavor
+  itemType: 0
+  stackable: 1
+  maxStack: 15
+  healHP: 20
+  healMP: 15
+  buyPrice: 175
+  sellPrice: 85

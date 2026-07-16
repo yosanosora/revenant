@@ -197,6 +197,21 @@ MonoBehaviour:
   - name: lightning
     clip: {fileID: 8300000, guid: 5c5e39be66cc2f84497b97261d7a678b, type: 3}
     volume: 1
+  - name: chest_open
+    clip: {fileID: 8300000, guid: 17d3689e7ee038b438782c837e6982f2, type: 3}
+    volume: 1
+  - name: restore_hp
+    clip: {fileID: 8300000, guid: 64d4e42e81acf5d489a6c2af485ab00a, type: 3}
+    volume: 1
+  - name: restore_mana
+    clip: {fileID: 8300000, guid: 2847ca7e6c06c784dacd6a9b040af0ca, type: 3}
+    volume: 1
+  - name: sell_item
+    clip: {fileID: 8300000, guid: 26d33be981e94014ba812ea97a4c2fdb, type: 3}
+    volume: 1
+  - name: buy_item
+    clip: {fileID: 8300000, guid: 1be4d143630519043b357567c5753e40, type: 3}
+    volume: 1
 --- !u!1 &7823933695389429376
 GameObject:
   m_ObjectHideFlags: 0

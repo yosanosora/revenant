@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: Alden
   m_EditorClassIdentifier: 
   characterName: Alden
+  portrait: {fileID: -8779055611803761986, guid: baa13ec33edce5749b5f9cb938542139, type: 3}
+  joinFlag: Alden_Joined
   baseHP: 120
   baseMana: 40
   baseAttack: 30

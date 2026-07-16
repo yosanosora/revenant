@@ -32,4 +32,10 @@ public class ManaSystem : MonoBehaviour
         currentMana += amount;
         currentMana = Mathf.Min(currentMana, GetMaxMana());
     }
+
+    public void RestoreMana(float amount)
+    {
+        currentMana += amount;
+        currentMana = Mathf.Min(currentMana, GetMaxMana());
+    }
 }

@@ -1,0 +1,87 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Merchant : MonoBehaviour
+{
+    [Header("Merchant Settings")]
+    public string merchantName = "Pedagang";
+    public List<ItemData> itemsForSale = new List<ItemData>();
+    
+    [Header("Interaction Settings")]
+    [Tooltip("Jarak maksimal pemain untuk bisa berinteraksi.")]
+    public float interactionRadius = 2.5f;
+
+    [Tooltip("Ikon petunjuk interaksi (misal ikon tombol E) yang otomatis muncul saat dekat.")]
+    public GameObject interactionPromptIcon;
+
+    private bool isPlayerNear = false;
+    private bool wasPlayerNear = false;
+    private Transform player;
+
+    private void Start()
+    {
+        // Cari player di scene saat game dimulai
+        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+        if (playerObj != null)
+        {
+            player = playerObj.transform;
+        }
+
+        if (interactionPromptIcon != null)
+        {
+            interactionPromptIcon.SetActive(false);
+        }
+    }
+
+    private void Update()
+    {
+        if (player == null) return;
+
+        // Cek jarak antara player dan NPC merchant
+        float distance = Vector2.Distance(transform.position, player.position);
+        isPlayerNear = (distance <= interactionRadius);
+
+        // Tampilkan/sembunyikan ikon petunjuk interaksi
+        if (interactionPromptIcon != null)
+        {
+            interactionPromptIcon.SetActive(isPlayerNear);
+        }
+
+        // Jika pemain menjauh, otomatis tutup menu toko
+        if (wasPlayerNear && !isPlayerNear)
+        {
+            Debug.Log($"[Merchant] Pemain menjauh dari {merchantName}. Menutup toko.");
+            if (MerchantShopUI.Instance != null)
+            {
+                MerchantShopUI.Instance.CloseShop();
+            }
+        }
+        wasPlayerNear = isPlayerNear;
+
+        // Buka toko saat menekan E di dekat merchant
+        if (isPlayerNear && Input.GetKeyDown(KeyCode.E))
+        {
+            OpenShop();
+        }
+    }
+
+    // Fungsi Publik untuk dipanggil oleh UnityEvent (seperti On Interact di NpcController)
+    public void OpenShop()
+    {
+        if (MerchantShopUI.Instance != null)
+        {
+            MerchantShopUI.Instance.OpenShop(this);
+        }
+        else
+        {
+            Debug.LogWarning("[Merchant] MerchantShopUI.Instance tidak ditemukan di scene!");
+        }
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        // Gambar lingkaran jangkauan interaksi di scene editor untuk mempermudah visualisasi
+        Gizmos.color = Color.green;
+        Gizmos.DrawWireSphere(transform.position, interactionRadius);
+    }
+}

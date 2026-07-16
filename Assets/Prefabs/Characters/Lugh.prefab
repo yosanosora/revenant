@@ -338,7 +338,8 @@ MonoBehaviour:
     baseDefense: 0
     baseSpeed: 0
     level: 1
-  enableCheatMode: 1
+    unlockedSkills: []
+  enableCheatMode: 0
 --- !u!114 &1245825519923096860
 MonoBehaviour:
   m_ObjectHideFlags: 0

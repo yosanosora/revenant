@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: Klaudia
   m_EditorClassIdentifier: 
   characterName: Klaudia
+  portrait: {fileID: 3201989852637196101, guid: 0fcf7d4d036bdc14388cfd08e59ca80b, type: 3}
+  joinFlag: Klaudia_Joined
   baseHP: 90
   baseMana: 60
   baseAttack: 35

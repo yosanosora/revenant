@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: Eleanor
   m_EditorClassIdentifier: 
   characterName: Eleanor
+  portrait: {fileID: -2219815104059798284, guid: 0bb3ca0132aee744e9f95fec835f6155, type: 3}
+  joinFlag: Eleanor_Joined
   baseHP: 130
   baseMana: 45
   baseAttack: 25

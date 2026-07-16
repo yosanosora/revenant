@@ -43,20 +43,14 @@ public class PlayerInfo : MonoBehaviour
             if (nameText != null) nameText.text = player.data.characterName;
             if (levelText != null) levelText.text = "Lv " + player.stats.level;
             
-            // if (hpText != null && healthSystem != null)
-            //     hpText.text = Mathf.Max(0, Mathf.RoundToInt(healthSystem.currentHP)).ToString();
-
-            // if (hpText != null && healthSystem != null)
-            //     hpText.text = Mathf.Max(0, Mathf.RoundToInt(healthSystem.currentHP)) + "/" + Mathf.RoundToInt(healthSystem.GetMaxHP());           
+            if (hpText != null && healthSystem != null)
+                hpText.text = Mathf.Max(0, Mathf.RoundToInt(healthSystem.currentHP)) + " / " + Mathf.RoundToInt(healthSystem.GetMaxHP());           
             
             if (hpFill != null && healthSystem != null)
                 hpFill.fillAmount = Mathf.Clamp01(healthSystem.currentHP / healthSystem.GetMaxHP());
             
-            // if (manaText != null && manaSystem != null)
-            //     manaText.text = Mathf.RoundToInt(manaSystem.currentMana).ToString();
-
-            // if (manaText != null && manaSystem != null)
-            //     manaText.text = Mathf.RoundToInt(manaSystem.currentMana) + "/" + Mathf.RoundToInt(manaSystem.GetMaxMana());
+            if (manaText != null && manaSystem != null)
+                manaText.text = Mathf.RoundToInt(manaSystem.currentMana) + " / " + Mathf.RoundToInt(manaSystem.GetMaxMana());
 
             if (manaFill != null && manaSystem != null)
                 manaFill.fillAmount = Mathf.Clamp01(manaSystem.currentMana / manaSystem.GetMaxMana());

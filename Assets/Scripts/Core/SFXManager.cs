@@ -34,15 +34,25 @@ public class SFXManager : MonoBehaviour
 
     public void PlaySFX(string sfxName)
     {
+        Debug.Log($"[SFXManager] PlaySFX dipanggil untuk '{sfxName}'");
         foreach (var sfx in soundEffects)
         {
             if (sfx.name == sfxName)
             {
-                if (sfxSource != null && sfx.clip != null)
+                if (sfx.clip == null)
                 {
-                    float vol = sfx.volume > 0 ? sfx.volume : 1f;
-                    sfxSource.PlayOneShot(sfx.clip, vol);
+                    Debug.LogWarning($"[SFXManager] Clip suara untuk '{sfxName}' belum dimasukkan (null)!");
+                    return;
                 }
+                if (sfxSource == null)
+                {
+                    Debug.LogWarning("[SFXManager] sfxSource (AudioSource) belum di-assign di Inspector!");
+                    return;
+                }
+
+                float vol = sfx.volume > 0 ? sfx.volume : 1f;
+                sfxSource.PlayOneShot(sfx.clip, vol);
+                Debug.Log($"[SFXManager] Sukses memainkan suara '{sfx.clip.name}' (Volume: {vol})");
                 return;
             }
         }
