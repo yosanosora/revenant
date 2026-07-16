@@ -61,13 +61,7 @@ public class UnlockModalUI : MonoBehaviour
 
         PlayerSetup ps = FindFirstObjectByType<PlayerSetup>();
 
-        // Use test level from SkillManager if provided (>=0), otherwise fallback to real stats.
-        if (SkillManager.Instance != null && SkillManager.Instance.testPlayerLevel >= 0)
-        {
-            playerLevel = SkillManager.Instance.testPlayerLevel;
-            Debug.Log($"[UnlockModalUI] Using test player level {playerLevel} from SkillManager.");
-        }
-        else if (ps != null && ps.stats != null)
+        if (ps != null && ps.stats != null)
         {
             playerLevel = ps.stats.level;
         }
@@ -112,26 +106,8 @@ public class UnlockModalUI : MonoBehaviour
             }
             else
             {
-                // Count currently equipped skills
-                int equippedCount = 0;
-                if (SkillManager.Instance != null)
-                {
-                    foreach (var s in SkillManager.Instance.skills)
-                    {
-                        if (s.isEquipped) equippedCount++;
-                    }
-                }
-
-                if (equippedCount >= SkillManager.MAX_EQUIPPED_SKILLS)
-                {
-                    unlockButtonText.text = $"Max Equipped ({SkillManager.MAX_EQUIPPED_SKILLS}/{SkillManager.MAX_EQUIPPED_SKILLS})";
-                    unlockButton.interactable = false;
-                }
-                else
-                {
-                    unlockButtonText.text = $"Equip ({equippedCount}/{SkillManager.MAX_EQUIPPED_SKILLS})";
-                    unlockButton.interactable = true;
-                }
+                unlockButtonText.text = "Equip";
+                unlockButton.interactable = true;
             }
         }
     }
@@ -229,6 +205,10 @@ public class UnlockModalUI : MonoBehaviour
             }
 
             Debug.Log($"[UnlockModalUI] Successfully UNLOCKED: {targetSkill.skillName}");
+            if (SFXManager.instance != null)
+            {
+                SFXManager.instance.PlaySFX("unlock_skill");
+            }
         }
         // --- LOGIC 2: EQUIP / UNEQUIP ---
         else
@@ -242,25 +222,13 @@ public class UnlockModalUI : MonoBehaviour
             }
             else
             {
-                // EQUIP (Max 3 skills check)
-                int equippedCount = 0;
-                if (SkillManager.Instance != null)
-                {
-                    foreach (var s in SkillManager.Instance.skills)
-                    {
-                        if (s.isEquipped) equippedCount++;
-                    }
-                }
-
-                if (equippedCount >= SkillManager.MAX_EQUIPPED_SKILLS)
-                {
-                    Debug.LogWarning($"[UnlockModalUI] Cannot equip: Already at max equipped skills limit ({SkillManager.MAX_EQUIPPED_SKILLS})!");
-                    return;
-                }
-
                 targetSkill.isEquipped = true;
                 targetSkill.state = SkillData.SkillState.Equipped;
                 Debug.Log($"[UnlockModalUI] Successfully EQUIPPED: {targetSkill.skillName}");
+                if (SFXManager.instance != null)
+                {
+                    SFXManager.instance.PlaySFX("use_skill");
+                }
             }
         }
 
@@ -268,6 +236,10 @@ public class UnlockModalUI : MonoBehaviour
         if (SkillUI.Instance != null)
         {
             SkillUI.Instance.Refresh();
+        }
+        if (SkillUseHUD.Instance != null)
+        {
+            SkillUseHUD.Instance.UpdateHUD();
         }
         else
         {

@@ -73,3 +73,61 @@ Setiap slot merefleksikan 3 status visual yang berbeda:
     *   **Base Damage**, **Mana Cost**, dan **Cooldown**.
 4. Tarik asset tersebut masukkan ke dalam list **`skills`** pada komponen **`SkillManager`** yang ada di scene Unity.
 5. Jalankan game, skill baru akan otomatis ter-render pada grid UI.
+
+---
+
+## 7. Active Gameplay HUD (`SkillUseHUD` & `SkillUseSlotUI`)
+
+Selama permainan berlangsung, HUD aktif akan merender slot skill yang siap digunakan:
+*   **SkillUseHUD**: Secara otomatis mendeteksi level pemain saat naik level, melakukan auto-unlock & auto-equip (hanya di awal), serta meng-instantiate prefab slot skill di dalam grid UI `SkillUsingGrid`. Hanya skill yang bertatus **Equipped** (`isEquipped = true`) yang akan ditampilkan di HUD.
+*   **SkillUseSlotUI**: Komponen pada prefab slot skill individual. Mengatur sisa cooldown secara visual (Radial Fill Amount pada gambar `Cooldown`), memeriksa ketersediaan mana, mengurangi mana saat digunakan, serta memutar efek suara `"use_skill"`.
+
+---
+
+## 8. Panduan Integrasi Logic Karakter & Hotkey Numpad (Untuk Programmer Karakter)
+
+Jika Anda bertanggung jawab membuat karakter bergerak, melakukan animasi casting, atau menyerang saat skill diaktifkan via hotkey:
+
+### A. Mekanisme Input Hotkey
+Pemain dapat memicu penggunaan skill melalui 2 cara:
+1. **Klik Kiri** pada ikon skill di layar HUD.
+2. Menekan tombol hotkey angka biasa (**1, 2, 3, 4, 5, 6**) ATAU tombol Numpad/Keypad (**Keypad 1, Keypad 2, Keypad 3, Keypad 4, Keypad 5, Keypad 6**) sesuai dengan posisi urutan slot skill di layar HUD.
+
+### B. Menggunakan Event `OnSkillUsed` di Script Karakter
+Script `SkillUseSlotUI` menyediakan event statik `OnSkillUsed` bertipe `System.Action<SkillData>`. Anda dapat berlangganan (subscribe) ke event ini dari script karakter Anda untuk menjalankan animasi, gerakan, atau aksi khusus ketika skill berhasil dipicu:
+
+```csharp
+using UnityEngine;
+
+public class PlayerCombatController : MonoBehaviour
+{
+    private void OnEnable()
+    {
+        // Berlangganan ke event ketika skill digunakan
+        SkillUseSlotUI.OnSkillUsed += HandleSkillCasted;
+    }
+
+    private void OnDisable()
+    {
+        // Batalkan langganan saat mati/nonaktif
+        SkillUseSlotUI.OnSkillUsed -= HandleSkillCasted;
+    }
+
+    private void HandleSkillCasted(SkillData skill)
+    {
+        Debug.Log($"Animasi & Gerakan dipicu untuk Skill: {skill.skillName}");
+        
+        // Contoh implementasi logika gerakan/animasi berdasarkan nama atau tipe skill:
+        if (skill.skillName == "Slash")
+        {
+            // Mainkan animasi tebasan pedang
+            // Buat karakter meluncur ke depan
+        }
+        else if (skill.skillName == "Heal")
+        {
+            // Mainkan animasi pemulihan dan efek sihir
+        }
+    }
+}
+```
+

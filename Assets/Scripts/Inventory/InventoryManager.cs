@@ -6,6 +6,7 @@ public class InventoryManager : MonoBehaviour
 {
     public static InventoryManager Instance;
     public static event Action OnGoldChanged;
+    public static event Action OnInventoryChanged;
 
     [Header("Inventory")]
     public int maxSlots = 32;
@@ -17,15 +18,22 @@ public class InventoryManager : MonoBehaviour
     private void Awake()
     {
         if (Instance == null)
+        {
             Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
         else
+        {
             Destroy(gameObject);
+        }
     }
 
     public bool AddItem(ItemData item, int amount = 1)
     {
         if (item == null)
             return false;
+
+        bool changed = false;
 
         // Item tidak bisa di-stack
         if (!item.stackable)
@@ -35,12 +43,17 @@ public class InventoryManager : MonoBehaviour
                 if (items.Count >= maxSlots)
                 {
                     Debug.Log("Inventory penuh!");
+                    if (changed)
+                        OnInventoryChanged?.Invoke();
                     return false;
                 }
 
                 items.Add(new InventoryItem(item, 1));
+                changed = true;
             }
 
+            if (changed)
+                OnInventoryChanged?.Invoke();
             return true;
         }
 
@@ -60,9 +73,14 @@ public class InventoryManager : MonoBehaviour
 
             inv.quantity += addAmount;
             remaining -= addAmount;
+            changed = true;
 
             if (remaining <= 0)
+            {
+                if (changed)
+                    OnInventoryChanged?.Invoke();
                 return true;
+            }
         }
 
         // Buat stack baru
@@ -71,16 +89,21 @@ public class InventoryManager : MonoBehaviour
             if (items.Count >= maxSlots)
             {
                 Debug.Log("Inventory penuh!");
+                if (changed)
+                    OnInventoryChanged?.Invoke();
                 return false;
             }
 
             int addAmount = Mathf.Min(item.maxStack, remaining);
 
             items.Add(new InventoryItem(item, addAmount));
+            changed = true;
 
             remaining -= addAmount;
         }
 
+        if (changed)
+            OnInventoryChanged?.Invoke();
         return true;
     }
 
@@ -93,6 +116,8 @@ public class InventoryManager : MonoBehaviour
 
         if (inventoryItem.quantity <= 0)
             items.Remove(inventoryItem);
+
+        OnInventoryChanged?.Invoke();
     }
 
     public bool HasItem(InventoryItem inventoryItem)
@@ -104,12 +129,16 @@ public class InventoryManager : MonoBehaviour
 
     public void UseItem(InventoryItem inventoryItem, HealthSystem targetCharacter)
     {
+        Debug.Log($"[InventoryManager] UseItem dipanggil untuk {inventoryItem.item.itemName} ke target {targetCharacter.gameObject.name}");
         if (!HasItem(inventoryItem))
+        {
+            Debug.LogWarning($"[InventoryManager] Item tidak ditemukan di inventory list!");
             return;
+        }
 
         if (targetCharacter == null)
         {
-            Debug.LogWarning("No target selected to use item on!");
+            Debug.LogWarning("[InventoryManager] Karakter target bernilai null!");
             return;
         }
 
@@ -118,18 +147,18 @@ public class InventoryManager : MonoBehaviour
         // Apply HP healing
         if (inventoryItem.item.healHP > 0)
         {
-            // Calculate heal amount based on potion logic if needed, or flat amount
             targetCharacter.Heal(inventoryItem.item.healHP);
             itemUsed = true;
+            if (SFXManager.instance != null) SFXManager.instance.PlaySFX("restore_hp");
         }
 
-        // Apply MP healing (If you have a mana system, put it here)
-        // if (inventoryItem.item.healMP > 0 && targetCharacter.TryGetComponent(out ManaSystem mpSystem))
-        // {
-        //     mpSystem.RestoreMP(inventoryItem.item.healMP);
-        //     itemUsed = true;
-        // }
-        // For now, assume item is used if it heals HP or we just consume it.
+        // Apply MP healing
+        if (inventoryItem.item.healMP > 0 && targetCharacter.TryGetComponent(out ManaSystem mpSystem))
+        {
+            mpSystem.RestoreMana(inventoryItem.item.healMP);
+            itemUsed = true;
+            if (SFXManager.instance != null) SFXManager.instance.PlaySFX("restore_mana");
+        }
         
         if (itemUsed || inventoryItem.item.itemType == ItemType.Consumable)
         {

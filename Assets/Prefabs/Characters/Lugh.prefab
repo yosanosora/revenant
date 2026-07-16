@@ -364,7 +364,7 @@ MonoBehaviour:
     unlockedSkills: []
     buffAttack: 0
     buffDefense: 0
-  enableCheatMode: 1
+  enableCheatMode: 0
 --- !u!114 &1245825519923096860
 MonoBehaviour:
   m_ObjectHideFlags: 0

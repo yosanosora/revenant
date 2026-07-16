@@ -20,6 +20,6 @@ MonoBehaviour:
   stackable: 1
   maxStack: 10
   healHP: 0
-  healMP: 100
+  healMP: 80
   buyPrice: 600
   sellPrice: 300

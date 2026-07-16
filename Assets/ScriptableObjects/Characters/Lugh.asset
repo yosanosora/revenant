@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: Lugh
   m_EditorClassIdentifier: 
   characterName: Lugh
+  portrait: {fileID: 2601380295043859989, guid: 2b7764b9ea2359e4f8a1d35fa5a5293c, type: 3}
+  joinFlag: 
   baseHP: 100
   baseMana: 40
   baseAttack: 25

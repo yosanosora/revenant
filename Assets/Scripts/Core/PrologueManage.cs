@@ -9,6 +9,9 @@ public class PrologueManager : MonoBehaviour
     public Image sceneImage;
     [Tooltip("Isi dengan nama scene selanjutnya (misal: Shoreham)")]
     public string nextSceneToLoad = "";
+    [Header("Audio")]
+    [Tooltip("Musik latar yang dimainkan selama prologue")]
+    public AudioClip sceneBGM;
 
     int index = 0;
 
@@ -50,6 +53,10 @@ public class PrologueManager : MonoBehaviour
 
     void Start()
     {
+        if (sceneBGM != null && MusicManager.Instance != null)
+        {
+            MusicManager.Instance.PlayMusic(sceneBGM);
+        }
         ShowCurrentLine();
     }
 

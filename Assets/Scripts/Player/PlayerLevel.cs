@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerLevel : MonoBehaviour
 {
-    private Stats stats;
+    public Stats stats { get; private set; }
     public float currentXP { get; private set; } = 0;
 
     [Header("VFX")]

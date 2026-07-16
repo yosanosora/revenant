@@ -221,6 +221,12 @@ public class TutorialManager : MonoBehaviour
             pHealth.isTutorialTarget = false;
             PlayerController pc = pHealth.GetComponent<PlayerController>();
             if (pc != null) pc.SetWeapon(false);
+
+            // Jika darah player <= 0 (kalah), hidupkan kembali dan pulihkan ke 85% HP
+            if (pHealth.currentHP <= 0)
+            {
+                pHealth.Revive(0.85f);
+            }
         }
 
         if (tutorialBorders != null)

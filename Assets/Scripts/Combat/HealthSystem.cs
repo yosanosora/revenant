@@ -176,6 +176,11 @@ public class HealthSystem : MonoBehaviour
 
             Combat combat = GetComponent<Combat>();
             if (combat != null) combat.enabled = false;
+
+            if (GameOverManager.Instance != null)
+            {
+                GameOverManager.Instance.TriggerGameOver();
+            }
         }
         else
         {
@@ -183,6 +188,26 @@ public class HealthSystem : MonoBehaviour
             {
                 Destroy(gameObject, 1.5f);
             }
+        }
+    }
+
+    public void Revive(float percentage)
+    {
+        isDead = false;
+        currentHP = GetMaxHP() * percentage;
+        
+        PlayerController controller = GetComponent<PlayerController>();
+        if (controller != null) controller.enabled = true;
+
+        Combat combat = GetComponent<Combat>();
+        if (combat != null) combat.enabled = true;
+
+        Animator anim = GetComponent<Animator>();
+        if (anim != null)
+        {
+            anim.Rebind(); // Reset state machine secara menyeluruh agar animasi mati tidak mengunci
+            anim.SetBool("isDead", false);
+            anim.Play("Idle");
         }
     }
 }

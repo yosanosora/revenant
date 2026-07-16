@@ -1911,6 +1911,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de00264bb43926543b80fb2d121ef957, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  globalCanvas: {fileID: 0}
 --- !u!1 &4301931204133768109
 GameObject:
   m_ObjectHideFlags: 0
