@@ -194,4 +194,12 @@ public class CutsceneDirector : MonoBehaviour
             SaveManager.Instance.isSaveLocked = false;
         }
     }
+
+    public void LoadScene(string sceneName)
+    {
+        if (!string.IsNullOrEmpty(sceneName))
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName);
+        }
+    }
 }

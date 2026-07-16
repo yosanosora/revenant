@@ -401,20 +401,24 @@ PrefabInstance:
       value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 3165050300660000526, guid: 650f4a77f07f4cf40832fedcbd0b4354, type: 3}
+      propertyPath: spawnBGM
+      value: 
+      objectReference: {fileID: 8300000, guid: 37683d8b9f6f33c4a9b2753760b10455, type: 3}
+    - target: {fileID: 3165050300660000526, guid: 650f4a77f07f4cf40832fedcbd0b4354, type: 3}
       propertyPath: spawnName
-      value: PlayerSpawnPoint7
+      value: PlayerSpawnPoint9
       objectReference: {fileID: 0}
     - target: {fileID: 6608666355341189694, guid: 650f4a77f07f4cf40832fedcbd0b4354, type: 3}
       propertyPath: defaultSpawnName
-      value: PlayerSpawnPoint7
+      value: PlayerSpawnPoint9
       objectReference: {fileID: 0}
     - target: {fileID: 6608666355341189694, guid: 650f4a77f07f4cf40832fedcbd0b4354, type: 3}
       propertyPath: isEditorDefaultSpawn
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7560074427532893564, guid: 650f4a77f07f4cf40832fedcbd0b4354, type: 3}
       propertyPath: m_Name
-      value: PlayerSpawnPoint
+      value: PlayerSpawnPoint9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1024,6 +1028,10 @@ PrefabInstance:
       propertyPath: newMinY
       value: -6
       objectReference: {fileID: 0}
+    - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
+      propertyPath: nextAreaBGM
+      value: 
+      objectReference: {fileID: 8300000, guid: 37683d8b9f6f33c4a9b2753760b10455, type: 3}
     - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
       propertyPath: playerSpawnPoint
       value: 
@@ -1918,6 +1926,10 @@ PrefabInstance:
       value: -5.91
       objectReference: {fileID: 0}
     - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
+      propertyPath: nextAreaBGM
+      value: 
+      objectReference: {fileID: 8300000, guid: 37683d8b9f6f33c4a9b2753760b10455, type: 3}
+    - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
       propertyPath: playerSpawnPoint
       value: 
       objectReference: {fileID: 1293050239}
@@ -2278,7 +2290,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   sceneName: Capital
-  targetSpawnName: 
+  targetSpawnName: PlayerSpawnPoint10
   loadingPanel: {fileID: 0}
 --- !u!61 &1061375959
 BoxCollider2D:
@@ -2369,6 +2381,10 @@ PrefabInstance:
       propertyPath: newMinY
       value: -2.1
       objectReference: {fileID: 0}
+    - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
+      propertyPath: nextAreaBGM
+      value: 
+      objectReference: {fileID: 8300000, guid: 37683d8b9f6f33c4a9b2753760b10455, type: 3}
     - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
       propertyPath: playerSpawnPoint
       value: 
@@ -2526,6 +2542,10 @@ PrefabInstance:
       propertyPath: newMinX
       value: 130.1
       objectReference: {fileID: 0}
+    - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
+      propertyPath: nextAreaBGM
+      value: 
+      objectReference: {fileID: 8300000, guid: 37683d8b9f6f33c4a9b2753760b10455, type: 3}
     - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
       propertyPath: playerSpawnPoint
       value: 
@@ -3115,6 +3135,10 @@ PrefabInstance:
       propertyPath: newMinX
       value: 33.32
       objectReference: {fileID: 0}
+    - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
+      propertyPath: nextAreaBGM
+      value: 
+      objectReference: {fileID: 8300000, guid: 37683d8b9f6f33c4a9b2753760b10455, type: 3}
     - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
       propertyPath: playerSpawnPoint
       value: 
@@ -4681,6 +4705,10 @@ PrefabInstance:
       propertyPath: newMinY
       value: -5.91
       objectReference: {fileID: 0}
+    - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
+      propertyPath: nextAreaBGM
+      value: 
+      objectReference: {fileID: 8300000, guid: 37683d8b9f6f33c4a9b2753760b10455, type: 3}
     - target: {fileID: 3634963765401569625, guid: dd687073fef64bc44af8b3bd74ba7bde, type: 3}
       propertyPath: playerSpawnPoint
       value: 

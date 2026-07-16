@@ -45,6 +45,13 @@ public class BattleEncounter : MonoBehaviour
 
     [Header("End Encounter")]
     public UnityEvent onEncounterEnd;
+    [Tooltip("Isi dengan nama scene (misal: 'Ending') untuk pindah scene setelah battle selesai")]
+    public string nextSceneToLoad = "";
+    [Tooltip("Waktu tunggu setelah musuh terakhir mati sebelum pindah scene")]
+    public float delayBeforeNextScene = 2f;
+    [Tooltip("Apakah menggunakan efek fade out sebelum pindah scene?")]
+    public bool useFadeOut = true;
+    public float fadeDuration = 1f;
 
     private List<GameObject> activeEnemies = new List<GameObject>();
     private GameObject spawnedBossInstance;
@@ -171,6 +178,43 @@ public class BattleEncounter : MonoBehaviour
         }
 
         onEncounterEnd?.Invoke();
+
+        if (!string.IsNullOrEmpty(nextSceneToLoad))
+        {
+            if (delayBeforeNextScene > 0)
+            {
+                yield return new WaitForSeconds(delayBeforeNextScene);
+            }
+
+            if (useFadeOut)
+            {
+                yield return StartCoroutine(Fade(1));
+            }
+
+            UnityEngine.SceneManagement.SceneManager.LoadScene(nextSceneToLoad);
+        }
+    }
+
+    private IEnumerator Fade(float target)
+    {
+        if (UIReferences.instance == null || UIReferences.instance.fadePanel == null) yield break;
+        CanvasGroup cg = UIReferences.instance.fadePanel.GetComponent<CanvasGroup>();
+
+        if (target > 0) cg.blocksRaycasts = true;
+
+        float start = cg.alpha;
+        float time = 0;
+
+        while (time < fadeDuration)
+        {
+            time += Time.deltaTime;
+            cg.alpha = Mathf.Lerp(start, target, time / fadeDuration);
+            yield return null;
+        }
+
+        cg.alpha = target;
+
+        if (target == 0) cg.blocksRaycasts = false;
     }
 
     private IEnumerator SpawnWave(EnemyWave wave)

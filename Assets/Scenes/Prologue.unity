@@ -677,6 +677,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueSystem: {fileID: 1058313253}
   sceneImage: {fileID: 1086891259}
+  nextSceneToLoad: Shoreham
 --- !u!4 &1058313255
 Transform:
   m_ObjectHideFlags: 0
@@ -898,8 +899,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -637.1555, y: -201.76959}
-  m_SizeDelta: {x: 344.2874, y: 53.0285}
+  m_AnchoredPosition: {x: -637.1555, y: -217.4862}
+  m_SizeDelta: {x: 344.2874, y: 39.9314}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1238840276
 MonoBehaviour:

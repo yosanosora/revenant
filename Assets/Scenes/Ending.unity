@@ -252,7 +252,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 44f9b4baaa0319a40a23e98d586f2376, type: 3}
+  m_Resource: {fileID: 8300000, guid: a3dd96a46e00c954495e521b97c4b154, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.5
   m_Pitch: 1
@@ -636,11 +636,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1058313255}
-  - component: {fileID: 1058313254}
+  - component: {fileID: 1058313257}
   - component: {fileID: 1058313253}
   - component: {fileID: 1058313256}
   m_Layer: 0
-  m_Name: PrologueSystem
+  m_Name: EndingSystem
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -663,20 +663,6 @@ MonoBehaviour:
   typingSpeed: 0.03
   audioSource: {fileID: 1058313256}
   typingSound: {fileID: 8300000, guid: 581dea3903e6ce84a8b021f7286a930e, type: 3}
---- !u!114 &1058313254
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1058313252}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 03f61f53868ed734ca4ba3466939c21c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  dialogueSystem: {fileID: 1058313253}
-  sceneImage: {fileID: 1086891259}
 --- !u!4 &1058313255
 Transform:
   m_ObjectHideFlags: 0
@@ -789,6 +775,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1058313257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1058313252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3296646339955114292dbfcbeaad5c36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogueSystem: {fileID: 1058313253}
+  sceneImage: {fileID: 1086891259}
+  nextSceneToLoad: HomeScreen
 --- !u!1 &1086891257
 GameObject:
   m_ObjectHideFlags: 0
@@ -898,8 +899,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -637.1555, y: -201.76959}
-  m_SizeDelta: {x: 344.2874, y: 53.0285}
+  m_AnchoredPosition: {x: -637.1555, y: -218.91623}
+  m_SizeDelta: {x: 344.2874, y: 46.1698}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1238840276
 MonoBehaviour:
