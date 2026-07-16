@@ -85,7 +85,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -99,7 +99,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 18
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -151,12 +151,12 @@ TextureImporter:
       name: frogger_spit_0
       rect:
         serializedVersion: 2
-        x: 155
+        x: 128
         y: 0
-        width: 74
-        height: 59
+        width: 128
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -173,12 +173,12 @@ TextureImporter:
       name: frogger_spit_1
       rect:
         serializedVersion: 2
-        x: 537
+        x: 512
         y: 0
-        width: 79
-        height: 60
+        width: 128
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -195,12 +195,12 @@ TextureImporter:
       name: frogger_spit_2
       rect:
         serializedVersion: 2
-        x: 921
+        x: 896
         y: 0
-        width: 80
-        height: 63
+        width: 128
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -217,12 +217,12 @@ TextureImporter:
       name: frogger_spit_3
       rect:
         serializedVersion: 2
-        x: 1305
+        x: 1280
         y: 0
-        width: 84
-        height: 64
+        width: 128
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -239,12 +239,12 @@ TextureImporter:
       name: frogger_spit_4
       rect:
         serializedVersion: 2
-        x: 1689
+        x: 1664
         y: 0
-        width: 85
-        height: 64
+        width: 128
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -261,12 +261,12 @@ TextureImporter:
       name: frogger_spit_5
       rect:
         serializedVersion: 2
-        x: 2073
+        x: 2048
         y: 0
-        width: 87
-        height: 64
+        width: 128
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -283,12 +283,12 @@ TextureImporter:
       name: frogger_spit_6
       rect:
         serializedVersion: 2
-        x: 2459
+        x: 2432
         y: 0
-        width: 89
-        height: 55
+        width: 128
+        height: 128
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -305,12 +305,12 @@ TextureImporter:
       name: frogger_spit_7
       rect:
         serializedVersion: 2
-        x: 2844
+        x: 2816
         y: 0
-        width: 195
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.25, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -324,37 +324,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: frogger_spit_8
-      rect:
-        serializedVersion: 2
-        x: 3228
-        y: 0
-        width: 82
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7bc459f9342766880800000000000000
-      internalID: -8618075202161128265
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: frogger_spit_9
       rect:
         serializedVersion: 2
-        x: 3353
-        y: 2
-        width: 79
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 3200
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.25, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -368,37 +346,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: frogger_spit_10
-      rect:
-        serializedVersion: 2
-        x: 3365
-        y: 0
-        width: 37
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bbc3a50e06ed816b0800000000000000
-      internalID: -5325262051703374661
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: frogger_spit_11
       rect:
         serializedVersion: 2
-        x: 3612
+        x: 3583
         y: 0
-        width: 81
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 257
+        height: 128
+      alignment: 9
+      pivot: {x: 0.25, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -412,111 +368,23 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: frogger_spit_12
-      rect:
-        serializedVersion: 2
-        x: 3760
-        y: 0
-        width: 20
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6ab2b9fa7f4dfe410800000000000000
-      internalID: 1508658560460598182
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: frogger_spit_13
       rect:
         serializedVersion: 2
-        x: 3783
+        x: 3968
         y: 0
-        width: 23
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.25, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c30f3d4202f6c9ac0800000000000000
+      spriteID: ee2ecf8b9ccaca949a028cff9c9b4303
       internalID: -3847077797833740228
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: frogger_spit_14
-      rect:
-        serializedVersion: 2
-        x: 3787
-        y: 1
-        width: 46
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ec067a22124b41d30800000000000000
-      internalID: 4401340790256132302
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: frogger_spit_15
-      rect:
-        serializedVersion: 2
-        x: 3995
-        y: 0
-        width: 81
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6bf87f561dfadc070800000000000000
-      internalID: 8128346216367361974
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: frogger_spit_16
-      rect:
-        serializedVersion: 2
-        x: 4156
-        y: 0
-        width: 67
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6618a9ed4ec3de890800000000000000
-      internalID: -7427213256779202202
       vertices: []
       indices: 
       edges: []
@@ -525,7 +393,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8f053784f35d83546b71ee42d91cb4b3
     internalID: 0
     vertices: []
     indices: 
@@ -539,11 +407,9 @@ TextureImporter:
       frogger_spit_1: -9126700972499798647
       frogger_spit_10: -5325262051703374661
       frogger_spit_11: 5833403616202891269
-      frogger_spit_12: 1508658560460598182
+      frogger_spit_12: 1978704496
       frogger_spit_13: -3847077797833740228
-      frogger_spit_14: 4401340790256132302
-      frogger_spit_15: 8128346216367361974
-      frogger_spit_16: -7427213256779202202
+      frogger_spit_14: -1078155945
       frogger_spit_2: -8903225931996906712
       frogger_spit_3: -3044677338854198816
       frogger_spit_4: 8044338208951387184

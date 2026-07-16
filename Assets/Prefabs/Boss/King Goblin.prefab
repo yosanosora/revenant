@@ -900,7 +900,7 @@ MonoBehaviour:
   attackRange: 4.5
   attackCooldown: 2
   attackKnockback: 10
-  omnipresent: 0
+  omnipresent: 1
   isBoss: 0
   phase2HpThreshold: 0.5
   isInPhase2: 0

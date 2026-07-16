@@ -31,6 +31,7 @@ public class AllyAI : MonoBehaviour
     private float lastAttackTime;
     private bool isAttacking = false;
     private Vector3 originalScale;
+    private PhysicsMaterial2D dynamicMat;
 
     public bool isCompanionActive
     {
@@ -67,6 +68,11 @@ public class AllyAI : MonoBehaviour
         combat = GetComponent<Combat>();
         health = GetComponent<HealthSystem>();
         originalScale = transform.localScale;
+
+        dynamicMat = new PhysicsMaterial2D("DynamicAllyMat");
+        dynamicMat.friction = 0f;
+        dynamicMat.bounciness = 0f;
+        rb.sharedMaterial = dynamicMat;
 
         GameObject p = GameObject.FindGameObjectWithTag("Player");
         if (p != null) playerTarget = p.transform;

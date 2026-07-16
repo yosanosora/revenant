@@ -42,6 +42,7 @@ public class EnemyAI : MonoBehaviour
     private HealthSystem health;
     private HealthSystem targetHealth;
     private Vector3 originalScale;
+    private PhysicsMaterial2D dynamicMat;
 
     void Start()
     {
@@ -50,6 +51,11 @@ public class EnemyAI : MonoBehaviour
         combat = GetComponent<Combat>();
         health = GetComponent<HealthSystem>();
         originalScale = transform.localScale;
+
+        dynamicMat = new PhysicsMaterial2D("DynamicEnemyMat");
+        dynamicMat.friction = 0f;
+        dynamicMat.bounciness = 0f;
+        rb.sharedMaterial = dynamicMat;
     }
 
     void Update()

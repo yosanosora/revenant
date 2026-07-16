@@ -15,7 +15,7 @@ public class EnemyXP : MonoBehaviour
         bool isBoss = setup.IsBoss();
         bool isTutorial = setup.IsTutorial();
 
-        float xp = level * 10;
+        float xp = level * 20;
         if (isBoss) xp *= 5;
         if (isTutorial) xp = 0;
 
