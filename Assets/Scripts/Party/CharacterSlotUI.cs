@@ -51,6 +51,9 @@ public class CharacterSlotUI : MonoBehaviour, IPointerClickHandler, IPointerEnte
         levelSystem = null;
         
         FindCharacterObject();
+        
+        // Update nilai UI secara instan demi mencegah kedipan/flicker visual data bawaan editor
+        UpdateUIValues();
     }
 
     private void Start()
@@ -76,6 +79,13 @@ public class CharacterSlotUI : MonoBehaviour, IPointerClickHandler, IPointerEnte
         }
 
         // Update nilai UI secara real-time dari komponen di scene
+        UpdateUIValues();
+    }
+
+    private void UpdateUIValues()
+    {
+        if (characterData == null) return;
+
         if (targetObject != null && targetObject.activeInHierarchy)
         {
             // Level

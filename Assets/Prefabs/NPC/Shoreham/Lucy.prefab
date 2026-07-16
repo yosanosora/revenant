@@ -222,7 +222,8 @@ MonoBehaviour:
   itemsForSale:
   - {fileID: 11400000, guid: 025a973c5d1c76b45ba75582b4d4f4ff, type: 2}
   - {fileID: 11400000, guid: 25ff6b117bc9373439ae26a137a0ed8e, type: 2}
-  - {fileID: 11400000, guid: 25ff6b117bc9373439ae26a137a0ed8e, type: 2}
+  - {fileID: 11400000, guid: 3e79040a0c8791749bb596fe93a05953, type: 2}
+  - {fileID: 11400000, guid: d689d7c7ad30628458d92259fbce92fb, type: 2}
   interactionRadius: 2.5
   interactionPromptIcon: {fileID: 0}
 --- !u!4 &7570895793377167534 stripped

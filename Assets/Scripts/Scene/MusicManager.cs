@@ -91,4 +91,15 @@ public class MusicManager : MonoBehaviour
         globalMusicVolume = volume;
         if (activeSource != null) activeSource.volume = volume;
     }
+
+    public void StopMusic()
+    {
+        if (fadeCoroutine != null)
+        {
+            StopCoroutine(fadeCoroutine);
+        }
+        if (sourceA != null) sourceA.Stop();
+        if (sourceB != null) sourceB.Stop();
+        currentClip = null;
+    }
 }

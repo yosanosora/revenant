@@ -212,6 +212,15 @@ MonoBehaviour:
   - name: buy_item
     clip: {fileID: 8300000, guid: 1be4d143630519043b357567c5753e40, type: 3}
     volume: 1
+  - name: use_skill
+    clip: {fileID: 8300000, guid: 1af3a090fe89ebe468ca4a5673ed449b, type: 3}
+    volume: 1
+  - name: unlock_skill
+    clip: {fileID: 8300000, guid: 424df913b5b72714c90cb55495ceb3d8, type: 3}
+    volume: 1
+  - name: game_over
+    clip: {fileID: 8300000, guid: 5c619cc819636ac4f90a80a6d948abda, type: 3}
+    volume: 1
 --- !u!1 &7823933695389429376
 GameObject:
   m_ObjectHideFlags: 0
