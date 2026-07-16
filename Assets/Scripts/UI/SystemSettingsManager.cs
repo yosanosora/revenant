@@ -31,6 +31,7 @@ public class SystemSettingsManager : MonoBehaviour
     [Header("Confirmation")]
     [SerializeField] private GameObject confirmationModal;
     [SerializeField] private TMP_Text countdownText;
+    private UnityEngine.UI.Text countdownLegacyText;
 
     // PlayerPrefs Keys
     private const string MASTER_KEY = "MasterVolume";
@@ -361,7 +362,7 @@ public class SystemSettingsManager : MonoBehaviour
 
     private void ShowConfirmation()
     {
-        Debug.Log($"[SystemSettingsManager] ShowConfirmation dipanggil. countdownText null? {countdownText == null}");
+        Debug.Log($"[SystemSettingsManager] ShowConfirmation dipanggil. countdownText null? {countdownText == null}, legacy null? {countdownLegacyText == null}");
         if (confirmationModal != null)
         {
             confirmationModal.SetActive(true);
@@ -371,6 +372,11 @@ public class SystemSettingsManager : MonoBehaviour
         {
             countdownText.enabled = true; // Paksa aktifkan komponen teks agar dirender
             countdownText.color = Color.black; // Paksa warna teks menjadi hitam
+        }
+        if (countdownLegacyText != null)
+        {
+            countdownLegacyText.enabled = true;
+            countdownLegacyText.color = Color.black;
         }
 
         if (countdownCoroutine != null)
@@ -388,16 +394,19 @@ public class SystemSettingsManager : MonoBehaviour
 
         while (timer > 0)
         {
+            string timerStr = $"Accept ({Mathf.CeilToInt(timer)})";
+            
             if (countdownText != null)
             {
                 countdownText.enabled = true; // Pastikan komponen teks tetap aktif
-                countdownText.text = $"Accept ({Mathf.CeilToInt(timer)})";
+                countdownText.text = timerStr;
                 countdownText.color = Color.black; // Paksa warna teks menjadi hitam di setiap detik
-                Debug.Log($"[SystemSettingsManager] Set text: '{countdownText.text}' pada GameObject: {countdownText.gameObject.name}");
             }
-            else
+            if (countdownLegacyText != null)
             {
-                Debug.LogWarning("[SystemSettingsManager] countdownText bernilai NULL di dalam coroutine!");
+                countdownLegacyText.enabled = true;
+                countdownLegacyText.text = timerStr;
+                countdownLegacyText.color = Color.black;
             }
 
             yield return new WaitForSecondsRealtime(1f);
@@ -551,7 +560,61 @@ public class SystemSettingsManager : MonoBehaviour
             if (confirmTransform == null) confirmTransform = FindDeepChild(transform, "Confirmation");
             if (confirmTransform != null) confirmationModal = confirmTransform.gameObject;
         }
-        if (countdownText == null) countdownText = FindComponentDeep<TMP_Text>(transform, "Countdown");
+
+        if (confirmationModal != null)
+        {
+            Button[] buttons = confirmationModal.GetComponentsInChildren<Button>(true);
+            Button acceptBtn = null;
+            Button revertBtn = null;
+
+            foreach (var btn in buttons)
+            {
+                string btnName = btn.gameObject.name.ToLower();
+                if (btnName.Contains("accept") || btnName.Contains("yes") || btnName.Contains("confirm") || btnName.Contains("ok") || btnName.Contains("buttona") || btnName.Contains("btnaccept"))
+                {
+                    acceptBtn = btn;
+                }
+                else if (btnName.Contains("revert") || btnName.Contains("revent") || btnName.Contains("cancel") || btnName.Contains("no") || btnName.Contains("back") || btnName.Contains("buttonb") || btnName.Contains("btnrevert"))
+                {
+                    revertBtn = btn;
+                }
+            }
+
+            // Fallback jika pencarian nama gagal: tombol ke-0 adalah Accept, tombol ke-1 adalah Revert
+            if (acceptBtn == null && buttons.Length > 0) acceptBtn = buttons[0];
+            if (revertBtn == null && buttons.Length > 1) revertBtn = buttons[1];
+
+            // Pasang event click secara dinamis
+            if (acceptBtn != null)
+            {
+                acceptBtn.onClick.RemoveListener(AcceptChanges);
+                acceptBtn.onClick.AddListener(AcceptChanges);
+
+                // Cari komponen teks di dalam tombol Accept untuk countdown
+                if (countdownText == null)
+                {
+                    countdownText = acceptBtn.GetComponentInChildren<TMP_Text>(true);
+                }
+                if (countdownLegacyText == null)
+                {
+                    countdownLegacyText = acceptBtn.GetComponentInChildren<Text>(true);
+                }
+                Debug.Log($"[SystemSettingsManager] Sukses menghubungkan tombol Accept: {acceptBtn.gameObject.name}");
+            }
+
+            if (revertBtn != null)
+            {
+                revertBtn.onClick.RemoveListener(RevertChanges);
+                revertBtn.onClick.AddListener(RevertChanges);
+                Debug.Log($"[SystemSettingsManager] Sukses menghubungkan tombol Revert: {revertBtn.gameObject.name}");
+            }
+        }
+
+        if (countdownText == null && countdownLegacyText == null)
+        {
+            countdownText = FindComponentDeep<TMP_Text>(transform, "Countdown");
+            if (countdownText == null) countdownLegacyText = FindComponentDeep<Text>(transform, "Countdown");
+        }
 
         // Cetak debug log untuk memverifikasi pencarian otomatis
         Debug.Log($"[SystemSettingsManager] Auto-assignment report:\n" +

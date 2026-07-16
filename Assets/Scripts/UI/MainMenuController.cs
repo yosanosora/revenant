@@ -74,7 +74,7 @@ public class MainMenuController : MonoBehaviour
         }
         if (InventoryManager.Instance != null)
         {
-            InventoryManager.Instance.LoadInventory(new System.Collections.Generic.List<SavedItem>(), 0);
+            InventoryManager.Instance.LoadInventory(new System.Collections.Generic.List<SavedItem>(), 300);
         }
 
         // Pindah ke scene awal

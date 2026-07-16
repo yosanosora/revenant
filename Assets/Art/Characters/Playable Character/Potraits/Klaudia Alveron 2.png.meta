@@ -1,9 +1,5 @@
 fileFormatVersion: 2
-<<<<<<< HEAD:Assets/Art/Characters/Playable Character/Potraits/Klaudia Alveron 2.png.meta
-guid: ad93b0e6a45f1ab47bdfcbcb3376bfb1
-=======
 guid: d4a3bb3946d2dd1438268b02788106af
->>>>>>> origin/feature/pause-menu:Assets/Art/Characters/Potraits/Klaudia Alveron 2.png.meta
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -50,11 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-<<<<<<< HEAD:Assets/Art/Characters/Playable Character/Potraits/Klaudia Alveron 2.png.meta
-  spriteMode: 2
-=======
   spriteMode: 1
->>>>>>> origin/feature/pause-menu:Assets/Art/Characters/Potraits/Klaudia Alveron 2.png.meta
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -133,11 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-<<<<<<< HEAD:Assets/Art/Characters/Playable Character/Potraits/Klaudia Alveron 2.png.meta
-    spriteID: 
-=======
     spriteID: 5e97eb03825dee720800000000000000
->>>>>>> origin/feature/pause-menu:Assets/Art/Characters/Potraits/Klaudia Alveron 2.png.meta
     internalID: 0
     vertices: []
     indices: 

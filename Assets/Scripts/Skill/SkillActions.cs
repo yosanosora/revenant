@@ -54,10 +54,11 @@ public static class SkillActions
     }
 
     // --- HELPER ROUTINES ---
-
+ 
     private static void ApplyAOEDamage(Transform casterPos, float damage, float radius, Combat combat)
     {
-        Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(casterPos.position, radius, enemyLayer);
+        Vector2 center = (Vector2)casterPos.position + new Vector2(0, 0.8f);
+        Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(center, radius, enemyLayer);
         foreach (Collider2D enemy in hitEnemies)
         {
             HealthSystem enemyHP = enemy.GetComponent<HealthSystem>();
@@ -71,7 +72,7 @@ public static class SkillActions
             }
         }
     }
-
+ 
     private static IEnumerator AzureTempestRoutine(Transform casterPos, float totalDamage, Combat combat)
     {
         // Misal 5 tebasan super cepat di area depan
@@ -82,7 +83,7 @@ public static class SkillActions
         {
             // BoxCast lurus ke depan
             float facingDir = Mathf.Sign(casterPos.localScale.x);
-            Vector2 boxCenter = (Vector2)casterPos.position + new Vector2(facingDir * 1.5f, 0);
+            Vector2 boxCenter = (Vector2)casterPos.position + new Vector2(facingDir * 1.5f, 0.8f);
             Collider2D[] enemies = Physics2D.OverlapBoxAll(boxCenter, new Vector2(3f, 2f), 0, enemyLayer);
             
             foreach(var e in enemies)
@@ -93,24 +94,25 @@ public static class SkillActions
             yield return new WaitForSeconds(0.15f); // jeda tiap tebasan
         }
     }
-
+ 
     private static IEnumerator DashLineAttackRoutine(Rigidbody2D rb, Transform casterPos, float damage, Combat combat)
     {
         if (rb == null) yield break;
-
+ 
         float dashDuration = 0.2f;
         float dashSpeed = 15f;
         float timer = 0f;
         float facingDir = Mathf.Sign(casterPos.localScale.x);
-
+ 
         // Kumpulkan musuh yang tertabrak agar tidak double hit
         System.Collections.Generic.HashSet<Collider2D> alreadyHit = new();
-
+ 
         while (timer < dashDuration)
         {
             rb.linearVelocity = new Vector2(facingDir * dashSpeed, rb.linearVelocity.y);
             
-            Collider2D[] enemies = Physics2D.OverlapBoxAll(casterPos.position, new Vector2(1f, 1.5f), 0, enemyLayer);
+            Vector2 boxCenter = (Vector2)casterPos.position + new Vector2(facingDir * 1.0f, 0.8f);
+            Collider2D[] enemies = Physics2D.OverlapBoxAll(boxCenter, new Vector2(2.0f, 2.0f), 0, enemyLayer);
             foreach (var e in enemies)
             {
                 if (!alreadyHit.Contains(e))
@@ -120,11 +122,11 @@ public static class SkillActions
                     alreadyHit.Add(e);
                 }
             }
-
+ 
             timer += Time.deltaTime;
             yield return null;
         }
-
+ 
         rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
     }
 

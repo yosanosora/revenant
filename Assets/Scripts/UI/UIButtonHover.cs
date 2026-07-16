@@ -26,6 +26,10 @@ public class UIButtonHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHa
     private void Start()
     {
         originalScale = transform.localScale;
+        if (originalScale == Vector3.zero)
+        {
+            originalScale = Vector3.one;
+        }
         targetScale = originalScale;
 
         // Cari objek Border secara otomatis di child jika belum di-assign

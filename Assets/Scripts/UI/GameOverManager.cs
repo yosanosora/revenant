@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using TMPro;
 
 public class GameOverManager : MonoBehaviour
 {
@@ -104,6 +105,15 @@ public class GameOverManager : MonoBehaviour
         StartCoroutine(FadeScreenIn());
     }
 
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.F4))
+        {
+            Debug.Log("[GameOverManager] F4 key pressed! Debug-triggering Game Over...");
+            TriggerGameOver();
+        }
+    }
+
     public void TriggerGameOver()
     {
         if (flowCoroutine != null)
@@ -165,6 +175,8 @@ public class GameOverManager : MonoBehaviour
         if (gameOverPanel != null)
         {
             gameOverPanel.SetActive(true);
+            gameOverPanel.transform.SetAsLastSibling();
+            LogUIHierarchy();
         }
 
         if (gameOverCanvasGroup != null)
@@ -181,6 +193,66 @@ public class GameOverManager : MonoBehaviour
                 yield return null;
             }
             gameOverCanvasGroup.alpha = 1f;
+        }
+    }
+
+    private void LogUIHierarchy()
+    {
+        Debug.Log("[GameOverManager] Diagnostic Log:");
+        if (gameOverPanel == null)
+        {
+            Debug.LogError("[GameOverManager] gameOverPanel is NULL!");
+            return;
+        }
+
+        Debug.Log($"[GameOverManager] Panel Active: {gameOverPanel.activeSelf} | ActiveInHierarchy: {gameOverPanel.activeInHierarchy}");
+        CanvasGroup cg = gameOverPanel.GetComponent<CanvasGroup>();
+        if (cg != null)
+        {
+            Debug.Log($"[GameOverManager] Panel CanvasGroup: alpha={cg.alpha}, interactable={cg.interactable}, blocksRaycasts={cg.blocksRaycasts}");
+        }
+
+        // Cari ButtonContainer
+        Transform container = gameOverPanel.transform.Find("ButtonContainer");
+        if (container == null)
+        {
+            container = gameOverPanel.GetComponentInChildren<UnityEngine.UI.HorizontalLayoutGroup>()?.transform;
+        }
+
+        if (container != null)
+        {
+            Debug.Log($"[GameOverManager] ButtonContainer found: {container.name} | Active: {container.gameObject.activeSelf} | ActiveInHierarchy: {container.gameObject.activeInHierarchy}");
+            RectTransform rect = container.GetComponent<RectTransform>();
+            if (rect != null)
+            {
+                Debug.Log($"[GameOverManager] ButtonContainer RectTransform: anchoredPosition={rect.anchoredPosition}, sizeDelta={rect.sizeDelta}, scale={rect.localScale}");
+            }
+
+            // Loop children (buttons)
+            for (int i = 0; i < container.childCount; i++)
+            {
+                Transform child = container.GetChild(i);
+                Debug.Log($"[GameOverManager] Child {i}: {child.name} | Active: {child.gameObject.activeSelf} | ActiveInHierarchy: {child.gameObject.activeInHierarchy} | Scale: {child.localScale}");
+                RectTransform childRect = child.GetComponent<RectTransform>();
+                if (childRect != null)
+                {
+                    Debug.Log($"[GameOverManager] Child {i} RectTransform: anchoredPosition={childRect.anchoredPosition}, sizeDelta={childRect.sizeDelta}, scale={childRect.localScale}");
+                }
+                
+                TMP_Text txt = child.GetComponentInChildren<TMP_Text>();
+                if (txt != null)
+                {
+                    Debug.Log($"[GameOverManager] Child {i} Text: '{txt.text}' | Active: {txt.gameObject.activeInHierarchy} | Color: {txt.color}");
+                }
+                else
+                {
+                    Debug.LogWarning($"[GameOverManager] Child {i} does not have TMP_Text!");
+                }
+            }
+        }
+        else
+        {
+            Debug.LogError("[GameOverManager] ButtonContainer NOT found under gameOverPanel!");
         }
     }
 

@@ -25,6 +25,48 @@ public class PlayerSetup : MonoBehaviour
 
         stats = new Stats();
 
+        if (data == null)
+        {
+            // Fallback 1: Coba cari dari PartyManager jika ada
+            if (PartyManager.Instance != null && PartyManager.Instance.allDatabaseCharacters != null)
+            {
+                data = PartyManager.Instance.allDatabaseCharacters.Find(c => c != null && (c.name.Contains("Lugh") || c.characterName.Contains("Lugh")));
+            }
+        }
+
+        if (data == null)
+        {
+            // Fallback 2: Cari di semua objek memori yang termuat (sangat aman di build maupun editor)
+            CharacterData[] allData = Resources.FindObjectsOfTypeAll<CharacterData>();
+            foreach (var cd in allData)
+            {
+                if (cd != null && (cd.name == "Lugh" || cd.characterName == "Lugh"))
+                {
+                    data = cd;
+                    Debug.Log($"[PlayerSetup] Berhasil me-load data Lugh via FindObjectsOfTypeAll: {cd.name}");
+                    break;
+                }
+            }
+        }
+
+#if UNITY_EDITOR
+        if (data == null)
+        {
+            // Fallback 3: Muat langsung dari path aset default (Editor-only fallback terkuat)
+            data = UnityEditor.AssetDatabase.LoadAssetAtPath<CharacterData>("Assets/ScriptableObjects/Characters/Lugh.asset");
+            if (data != null)
+            {
+                Debug.Log("[PlayerSetup] Berhasil me-load data Lugh secara langsung dari path default Editor.");
+            }
+        }
+#endif
+
+        if (data == null)
+        {
+            Debug.LogError("[PlayerSetup] CharacterData 'data' is null! Pastikan data karakter sudah di-assign di Inspector pada Player prefab / instance.");
+            return;
+        }
+
         stats.name = data.characterName;
         stats.baseHP = data.baseHP;
         stats.baseMana = data.baseMana;

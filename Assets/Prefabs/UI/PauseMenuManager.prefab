@@ -138,7 +138,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxSlots: 32
   items: []
-  gold: 500
+  gold: 300
 --- !u!1 &4704538895546857058
 GameObject:
   m_ObjectHideFlags: 0
