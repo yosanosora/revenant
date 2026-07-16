@@ -21,6 +21,11 @@ public class AllyAI : MonoBehaviour
     public Transform attackPoint;
     public Vector2 attackBoxSize = new Vector2(2f, 1.5f);
 
+    [Header("Ranged Attack")]
+    public bool isRangedAttack = false;
+    public GameObject projectilePrefab;
+    public Transform projectileSpawnPoint;
+
     private Rigidbody2D rb;
     private Animator anim;
     private Combat combat;
@@ -271,15 +276,39 @@ public class AllyAI : MonoBehaviour
 
     public void DealDamage()
     {
-        if (attackPoint == null) return;
-        Collider2D[] hitEnemies = Physics2D.OverlapBoxAll(attackPoint.position, attackBoxSize, 0f, enemyLayer);
-
-        foreach (Collider2D enemy in hitEnemies)
+        if (isRangedAttack && projectilePrefab != null)
         {
-            HealthSystem enemyHealth = enemy.GetComponent<HealthSystem>();
-            if (enemyHealth != null && enemyHealth.currentHP > 0)
+            Transform spawnPt = projectileSpawnPoint != null ? projectileSpawnPoint : (attackPoint != null ? attackPoint : transform);
+            GameObject proj = Instantiate(projectilePrefab, spawnPt.position, spawnPt.rotation);
+            
+            bool facingRight = transform.localScale.x > 0;
+            if (!facingRight)
             {
-                combat.AttackTarget(enemyHealth, attackKnockback);
+                proj.transform.localScale = new Vector3(-Mathf.Abs(proj.transform.localScale.x), proj.transform.localScale.y, proj.transform.localScale.z);
+            }
+            else
+            {
+                proj.transform.localScale = new Vector3(Mathf.Abs(proj.transform.localScale.x), proj.transform.localScale.y, proj.transform.localScale.z);
+            }
+
+            AllyProjectile allyProj = proj.GetComponent<AllyProjectile>();
+            if (allyProj != null)
+            {
+                allyProj.Setup(combat, attackKnockback, facingRight);
+            }
+        }
+        else
+        {
+            if (attackPoint == null) return;
+            Collider2D[] hitEnemies = Physics2D.OverlapBoxAll(attackPoint.position, attackBoxSize, 0f, enemyLayer);
+
+            foreach (Collider2D enemy in hitEnemies)
+            {
+                HealthSystem enemyHealth = enemy.GetComponent<HealthSystem>();
+                if (enemyHealth != null && enemyHealth.currentHP > 0)
+                {
+                    combat.AttackTarget(enemyHealth, attackKnockback);
+                }
             }
         }
     }
