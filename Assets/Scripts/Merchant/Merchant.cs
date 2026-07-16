@@ -37,6 +37,9 @@ public class Merchant : MonoBehaviour
     {
         if (player == null) return;
 
+        // Batasi interaksi jika game sedang dipause, player mati (Game Over), atau dalam cutscene
+        if (Time.timeScale == 0f) return;
+
         // Cek jarak antara player dan NPC merchant
         float distance = Vector2.Distance(transform.position, player.position);
         isPlayerNear = (distance <= interactionRadius);

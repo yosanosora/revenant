@@ -44,6 +44,16 @@ public class PauseManager : MonoBehaviour
             return;
         }
 
+        // Batasi jika player sedang mati (HP <= 0) agar tidak bisa pause ketika layar Game Over tampil
+        if (PlayerSetup.instance != null)
+        {
+            HealthSystem pHealth = PlayerSetup.instance.GetComponent<HealthSystem>();
+            if (pHealth != null && pHealth.currentHP <= 0)
+            {
+                return;
+            }
+        }
+
         // Batasi jika Merchant Shop sedang terbuka (karena toko menggunakan ESC untuk menutup dirinya sendiri)
         if (MerchantShopUI.Instance != null && MerchantShopUI.Instance.shopPanel != null && MerchantShopUI.Instance.shopPanel.activeSelf)
         {
