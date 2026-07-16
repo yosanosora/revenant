@@ -14472,7 +14472,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6608666355341189694, guid: 650f4a77f07f4cf40832fedcbd0b4354, type: 3}
       propertyPath: isEditorDefaultSpawn
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7560074427532893564, guid: 650f4a77f07f4cf40832fedcbd0b4354, type: 3}
       propertyPath: m_Name

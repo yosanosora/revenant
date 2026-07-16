@@ -23,6 +23,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Valeria.unity
     guid: 4ba86bc7f1fb0f1419a9ea10a6dab101
+  - enabled: 1
+    path: Assets/Scenes/Elderwood.unity
+    guid: ea48891c94f10d44c99f156319d4d602
+  - enabled: 1
+    path: Assets/Scenes/Eldrheim.unity
+    guid: c070495299bad1448aeffbfdd4f2a4bf
+  - enabled: 1
+    path: Assets/Scenes/Capital.unity
+    guid: 7374bc1c1cf93ef4ea94a80256e7d397
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

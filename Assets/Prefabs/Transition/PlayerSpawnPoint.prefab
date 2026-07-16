@@ -46,7 +46,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerPrefab: {fileID: 7590742593060047347, guid: 3455752736873ad4aac4f6a47e5c5c1a, type: 3}
+  alliesToSpawn:
+  - characterName: Alden
+    allyPrefab: {fileID: 7717714240797116967, guid: 5619116d17c5df74b87478da47979121, type: 3}
+    requiredFlag: 
+  - characterName: Eleanor
+    allyPrefab: {fileID: 0}
+    requiredFlag: 
+  - characterName: Klaudia
+    allyPrefab: {fileID: 0}
+    requiredFlag: 
   defaultSpawnName: PlayerSpawnPoint1
+  isEditorDefaultSpawn: 0
 --- !u!114 &3165050300660000526
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63,3 +74,6 @@ MonoBehaviour:
   cam: {fileID: 0}
   areaMinX: -10
   areaMaxX: 13
+  areaMinY: 0
+  areaMaxY: 0
+  spawnBGM: {fileID: 0}

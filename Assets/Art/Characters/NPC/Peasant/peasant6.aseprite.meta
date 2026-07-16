@@ -2,7 +2,127 @@ fileFormatVersion: 2
 guid: 7161c5a97fc696344a8a72c40b500f37
 ScriptedImporter:
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: idle_down
+    second: {fileID: 7400000, guid: 3b3682f1604d0d041a046f143d173a11, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: idle_left
+    second: {fileID: 7400000, guid: e13c6b9e7a3766a4c87b09cf65585a92, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: idle_right
+    second: {fileID: 7400000, guid: 5d8bc3564d3ccfc42b1ced63707935be, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: idle_up
+    second: {fileID: 7400000, guid: ac849c216745f134b96762ccfa30414f, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: jump_down
+    second: {fileID: 7400000, guid: 19fb4f7e51e776e459644ce3eaccee91, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: jump_left
+    second: {fileID: 7400000, guid: 3469447e4a6c5404e8981ce705912f5d, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: jump_right
+    second: {fileID: 7400000, guid: 542a834d44ed5f343989e67ee1ee2049, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: jump_up
+    second: {fileID: 7400000, guid: 77f8012ebbb66d94fbf126fe29f75bfa, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: pull_down
+    second: {fileID: 7400000, guid: 65781300692672940ab330acaf895c34, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: pull_left
+    second: {fileID: 7400000, guid: 222bcf6b7117c1b4c88a1116aaa83647, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: pull_right
+    second: {fileID: 7400000, guid: a16b875f78f0a034fa5f20aa3bb507b0, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: pull_up
+    second: {fileID: 7400000, guid: 2e070d5039798614dbb4c4b40437055a, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: push_down
+    second: {fileID: 7400000, guid: 5fdfa657bd4b6e740b6aaffb758f3ceb, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: push_left
+    second: {fileID: 7400000, guid: 0c65666769f75954a88d6399bfb1d166, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: push_right
+    second: {fileID: 7400000, guid: 028149951ad094b4c970ad7bcc2227ff, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: push_up
+    second: {fileID: 7400000, guid: 7bc2d3693a676bc4d923b331fdc1a2c8, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: run_down
+    second: {fileID: 7400000, guid: dc80eb21e7af6d74bb6d16a61a6159fa, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: run_left
+    second: {fileID: 7400000, guid: 9880847bbf105fa4c8df88f15320876b, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: run_right
+    second: {fileID: 7400000, guid: 4590786126863a94fa114636f9de9ddb, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: run_up
+    second: {fileID: 7400000, guid: 742ee84908f382e48afd1cbf885bda2c, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: walk_down
+    second: {fileID: 7400000, guid: 3d45072c5d15c0f48905686bbb87275a, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: walk_left
+    second: {fileID: 7400000, guid: bcdd16d1896f9f34fa5b12579aa5e76b, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: walk_right
+    second: {fileID: 7400000, guid: 6ffac03ed2ef4654ebabe24fc59e13fb, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: walk_up
+    second: {fileID: 7400000, guid: e1c0c5e0ff7a5744caadfcb5e1bacf97, type: 2}
   serializedVersion: 2
   userData: 
   assetBundleName: 

@@ -1,12 +1,20 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerSpawner : MonoBehaviour
 {
     public GameObject playerPrefab;
     
+    [System.Serializable]
+    public class AllySpawnData
+    {
+        public string characterName; // Misal: "Alden", "Eleanor", "Klaudia"
+        public GameObject allyPrefab;
+        public string requiredFlag;
+    }
+
     [Header("Ally Spawn Settings")]
-    public GameObject allyPrefab;
-    public string allyRequiredFlag = "Alden_Joined";
+    public List<AllySpawnData> alliesToSpawn = new List<AllySpawnData>();
     
     [Tooltip("Default Spawn Name")]
     public string defaultSpawnName; 
@@ -41,14 +49,27 @@ public class PlayerSpawner : MonoBehaviour
         }
 #endif
 
-        if (allyPrefab != null && !string.IsNullOrEmpty(allyRequiredFlag))
+        foreach (var allyData in alliesToSpawn)
         {
-            if (FlagManager.instance != null && FlagManager.instance.HasFlag(allyRequiredFlag))
+            if (allyData.allyPrefab != null && !string.IsNullOrEmpty(allyData.requiredFlag))
             {
-                GameObject ally = GameObject.FindGameObjectWithTag("Ally");
-                if (ally == null)
+                if (FlagManager.instance != null && FlagManager.instance.HasFlag(allyData.requiredFlag))
                 {
-                    Instantiate(allyPrefab);
+                    bool isAlreadySpawned = false;
+                    AllySetup[] allAllies = FindObjectsByType<AllySetup>(FindObjectsSortMode.None);
+                    foreach (AllySetup existingAlly in allAllies)
+                    {
+                        if (existingAlly.data != null && existingAlly.data.characterName == allyData.characterName)
+                        {
+                            isAlreadySpawned = true;
+                            break;
+                        }
+                    }
+
+                    if (!isAlreadySpawned)
+                    {
+                        Instantiate(allyData.allyPrefab);
+                    }
                 }
             }
         }
