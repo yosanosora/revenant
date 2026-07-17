@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Revenant.slnx",
+    "dotnet.defaultSolution": "revenant.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

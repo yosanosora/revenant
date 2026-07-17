@@ -32,7 +32,7 @@ public class SaveData
     public string bgmName;
 
     public SavedCharacterStats playerStats;
-    public SavedCharacterStats allyStats; // Can be null if no ally
+    public List<SavedCharacterStats> alliesStats = new List<SavedCharacterStats>();
 
     public List<SavedItem> inventoryItems = new List<SavedItem>();
     public int gold;

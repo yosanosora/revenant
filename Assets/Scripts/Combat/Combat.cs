@@ -10,6 +10,12 @@ public class Combat : MonoBehaviour
 
     public void AttackTarget(HealthSystem target, float knockbackPower = 0f)
     {
+        if (stats == null) 
+        {
+            Debug.LogError($"Stats null di Combat pada {gameObject.name}. Pastikan Setup script sudah dijalankan dan data terisi.");
+            return;
+        }
+        
         float damage = (stats.Attack * 0.8f) - (target.GetDefense() * 0.5f);
         damage = Mathf.Max(damage, 1f);
 

@@ -1,29 +1,22 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
----
-!u!114 &11400000
+--- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: { fileID: 0 }
-  m_PrefabInstance: { fileID: 0 }
-  m_PrefabAsset: { fileID: 0 }
-  m_GameObject: { fileID: 0 }
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script:
-    { fileID: 11500000, guid: 81ed92c534ab1424f835825c87d91b0b, type: 3 }
+  m_Script: {fileID: 11500000, guid: 81ed92c534ab1424f835825c87d91b0b, type: 3}
   m_Name: Eleanor
-  m_EditorClassIdentifier:
+  m_EditorClassIdentifier: 
   characterName: Eleanor
-  portrait:
-    {
-      fileID: -2219815104059798284,
-      guid: 0bb3ca0132aee744e9f95fec835f6155,
-      type: 3,
-    }
+  portrait: {fileID: -2219815104059798284, guid: 0bb3ca0132aee744e9f95fec835f6155, type: 3}
   joinFlag: Eleanor_Joined
   baseHP: 130
-  baseMana: 45
+  baseMana: 35
   baseAttack: 25
   baseDefense: 9
-  baseSpeed: 5
+  baseSpeed: 7

@@ -16228,7 +16228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6934787494633960536, guid: 3f83b55e6689bdb448c47592964412ca, type: 3}
       propertyPath: saveAreaID
-      value: elderwood_area_1
+      value: elderwood_area_2
       objectReference: {fileID: 0}
     - target: {fileID: 6934787494633960536, guid: 3f83b55e6689bdb448c47592964412ca, type: 3}
       propertyPath: loadSpawnPoint

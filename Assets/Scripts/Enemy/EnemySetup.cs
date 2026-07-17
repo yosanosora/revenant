@@ -3,7 +3,7 @@ using UnityEngine;
 public class EnemySetup : MonoBehaviour
 {
     public EnemyData data;
-    private Stats stats;
+    public Stats stats { get; private set; }
 
     public int minLevel;
     public int maxLevel;

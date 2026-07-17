@@ -87,7 +87,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1736587849
   m_SortingLayer: 4
-  m_SortingOrder: 4
+  m_SortingOrder: 7
   m_Sprite: {fileID: 4729606205655721961, guid: 3f15a173a69aa394c98e61d6a2a06b27, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -112,7 +112,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levelUpSFX: {fileID: 0}
-  attackSFX: {fileID: 8300000, guid: 2670533f98b94d0409ef98f0d2ca0f1b, type: 3}
+  attackSFX: {fileID: 8300000, guid: 56c89928d3ee4324c9ebb980a346afdd, type: 3}
   hurtSFX: {fileID: 0}
   dieSFX: {fileID: 0}
   jumpSFX: {fileID: 0}
@@ -274,6 +274,7 @@ MonoBehaviour:
   moveSpeed: 8
   followDistance: 4
   sightRange: 8
+  teleportDistance: 15
   attackRange: 2
   attackCooldown: 1.5
   attackKnockback: 3
@@ -282,6 +283,9 @@ MonoBehaviour:
     m_Bits: 256
   attackPoint: {fileID: 2578233334630733602}
   attackBoxSize: {x: 2, y: 2}
+  isRangedAttack: 0
+  projectilePrefab: {fileID: 0}
+  projectileSpawnPoint: {fileID: 0}
 --- !u!114 &2238401263608538121
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -294,7 +298,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58cba1c5e41fc50489c9756e41950a22, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 6c7e77bc98d044145a6fc4085a51d9da, type: 2}
+  data: {fileID: 11400000, guid: 50dff6ad4aecf6a4fb14bf5365335962, type: 2}
   initialLevel: 8
   stats:
     name: 

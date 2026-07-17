@@ -118,7 +118,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1736587849
   m_SortingLayer: 4
-  m_SortingOrder: 4
+  m_SortingOrder: 6
   m_Sprite: {fileID: 4729606205655721961, guid: b4ca01e07f26ca741b66e3ef03f80a7e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -302,9 +302,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentState: 0
   requiredFlag: Alden_Joined
-  moveSpeed: 8
+  moveSpeed: 9
   followDistance: 4
   sightRange: 8
+  teleportDistance: 15
   attackRange: 2.5
   attackCooldown: 1.5
   attackKnockback: 3
@@ -313,6 +314,9 @@ MonoBehaviour:
     m_Bits: 256
   attackPoint: {fileID: 2972499546749454718}
   attackBoxSize: {x: 3.6, y: 2}
+  isRangedAttack: 0
+  projectilePrefab: {fileID: 0}
+  projectileSpawnPoint: {fileID: 0}
 --- !u!114 &4634387217611286945
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -325,7 +329,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58cba1c5e41fc50489c9756e41950a22, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: d3de3411aa98f6a4c898ef8edb233547, type: 2}
+  data: {fileID: 11400000, guid: 623c8d86214fb174fa914b9cf5699fa8, type: 2}
   initialLevel: 3
   stats:
     name: 

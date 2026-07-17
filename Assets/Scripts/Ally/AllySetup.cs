@@ -8,7 +8,11 @@ public class AllySetup : MonoBehaviour
 
     void Awake()
     {
-        if (data == null) return;
+        if (data == null) 
+        {
+            Debug.LogError($"CharacterData belum di-assign di AllySetup pada prefab {gameObject.name}! Ini menyebabkan error pada Combat dan Level.");
+            return;
+        }
 
         stats = new Stats();
         stats.name = data.characterName;

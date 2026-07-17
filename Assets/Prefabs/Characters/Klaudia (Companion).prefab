@@ -149,7 +149,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1736587849
   m_SortingLayer: 4
-  m_SortingOrder: 4
+  m_SortingOrder: 8
   m_Sprite: {fileID: -148617073940163930, guid: aded704e049be2a4b9e9c6f8690ff919, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -174,7 +174,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levelUpSFX: {fileID: 0}
-  attackSFX: {fileID: 8300000, guid: 2670533f98b94d0409ef98f0d2ca0f1b, type: 3}
+  attackSFX: {fileID: 8300000, guid: 56c89928d3ee4324c9ebb980a346afdd, type: 3}
   hurtSFX: {fileID: 0}
   dieSFX: {fileID: 0}
   jumpSFX: {fileID: 0}
@@ -333,9 +333,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentState: 0
   requiredFlag: Klaudia_Joined
-  moveSpeed: 8
+  moveSpeed: 7
   followDistance: 4
   sightRange: 8
+  teleportDistance: 15
   attackRange: 6
   attackCooldown: 1.5
   attackKnockback: 3
@@ -359,7 +360,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58cba1c5e41fc50489c9756e41950a22, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  data: {fileID: 11400000, guid: 84a3eaec0aede524589ebf22e76bd9cc, type: 2}
+  data: {fileID: 11400000, guid: dfea5cb72e0039d47b68366020f88cfb, type: 2}
   initialLevel: 16
   stats:
     name: 

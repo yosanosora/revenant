@@ -112,17 +112,22 @@ public class SaveManager : MonoBehaviour
         }
 
         // Ally Stats
-        AllySetup ally = FindObjectOfType<AllySetup>();
-        if (ally != null)
+        AllySetup[] allAllies = FindObjectsByType<AllySetup>(FindObjectsSortMode.None);
+        foreach (AllySetup ally in allAllies)
         {
-            data.allyStats = new SavedCharacterStats();
-            data.allyStats.stats = ally.stats;
-            
-            HealthSystem hpSystem = ally.GetComponent<HealthSystem>();
-            if (hpSystem != null) data.allyStats.currentHP = hpSystem.currentHP;
-            
-            ManaSystem mpSystem = ally.GetComponent<ManaSystem>();
-            if (mpSystem != null) data.allyStats.currentMana = mpSystem.currentMana;
+            if (ally.stats != null)
+            {
+                SavedCharacterStats savedAlly = new SavedCharacterStats();
+                savedAlly.stats = ally.stats;
+                
+                HealthSystem hpSystem = ally.GetComponent<HealthSystem>();
+                if (hpSystem != null) savedAlly.currentHP = hpSystem.currentHP;
+                
+                ManaSystem mpSystem = ally.GetComponent<ManaSystem>();
+                if (mpSystem != null) savedAlly.currentMana = mpSystem.currentMana;
+
+                data.alliesStats.Add(savedAlly);
+            }
         }
 
         // Inventory
@@ -172,10 +177,9 @@ public class SaveManager : MonoBehaviour
 
     private IEnumerator LoadProcess(SaveData data)
     {
-        // Load Scene
-        yield return SceneManager.LoadSceneAsync(data.sceneName);
-
-        // Update Flags & Inventory IMMEDIATELY so that Start() methods (like TutorialManager) can read them correctly
+        // Update Flags & Inventory SEBELUM pindah scene
+        // Dengan ini, saat scene baru di-load dan script Awake (seperti PlayerSpawner) berjalan, 
+        // mereka bisa langsung membaca flag dengan benar.
         if (FlagManager.instance != null)
         {
             FlagManager.instance.SetFlags(data.flags);
@@ -184,6 +188,9 @@ public class SaveManager : MonoBehaviour
         {
             InventoryManager.Instance.LoadInventory(data.inventoryItems, data.gold);
         }
+
+        // Load Scene
+        yield return SceneManager.LoadSceneAsync(data.sceneName);
 
         // Tunggu satu frame agar semua script spawner (seperti SceneSpawnPoint) selesai dijalankan.
         // Dengan begitu, posisi player dari Save Data tidak akan tertimpa.
@@ -225,18 +232,29 @@ public class SaveManager : MonoBehaviour
             );
         }
 
-        // Update Ally
-        AllySetup ally = FindObjectOfType<AllySetup>();
-        if (ally != null && data.allyStats != null)
+        // Update Allies
+        AllySetup[] allAlliesLoad = FindObjectsByType<AllySetup>(FindObjectsSortMode.None);
+        if (data.alliesStats != null)
         {
-            ally.transform.position = loadPos;
-            ally.LoadStats(data.allyStats.stats);
-            
-            HealthSystem hpSystem = ally.GetComponent<HealthSystem>();
-            if (hpSystem != null) hpSystem.currentHP = data.allyStats.currentHP;
-            
-            ManaSystem mpSystem = ally.GetComponent<ManaSystem>();
-            if (mpSystem != null) mpSystem.SetMana(data.allyStats.currentMana);
+            foreach (SavedCharacterStats savedAlly in data.alliesStats)
+            {
+                foreach (AllySetup allyLoad in allAlliesLoad)
+                {
+                    if (allyLoad.stats != null && allyLoad.stats.name == savedAlly.stats.name)
+                    {
+                        allyLoad.transform.position = loadPos;
+                        allyLoad.LoadStats(savedAlly.stats);
+                        
+                        HealthSystem hpSystem = allyLoad.GetComponent<HealthSystem>();
+                        if (hpSystem != null) hpSystem.currentHP = savedAlly.currentHP;
+                        
+                        ManaSystem mpSystem = allyLoad.GetComponent<ManaSystem>();
+                        if (mpSystem != null) mpSystem.SetMana(savedAlly.currentMana);
+                        
+                        break;
+                    }
+                }
+            }
         }
 
         // Update BGM

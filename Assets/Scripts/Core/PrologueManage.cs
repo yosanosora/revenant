@@ -9,6 +9,8 @@ public class PrologueManager : MonoBehaviour
     public Image sceneImage;
     [Tooltip("Isi dengan nama scene selanjutnya (misal: Shoreham)")]
     public string nextSceneToLoad = "";
+    [Tooltip("Isi dengan nama titik spawn di scene selanjutnya (misal: playerspawnpoint1)")]
+    public string targetSpawnName = "playerspawnpoint1";
     [Header("Audio")]
     [Tooltip("Musik latar yang dimainkan selama prologue")]
     public AudioClip sceneBGM;
@@ -79,6 +81,10 @@ public class PrologueManager : MonoBehaviour
         else
         {
             Debug.Log("Prologue Selesai");
+            if (!string.IsNullOrEmpty(targetSpawnName))
+            {
+                GameData.targetSpawnPoint = targetSpawnName;
+            }
             if (!string.IsNullOrEmpty(nextSceneToLoad))
             {
                 UnityEngine.SceneManagement.SceneManager.LoadScene(nextSceneToLoad);

@@ -152,7 +152,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1736587849
   m_SortingLayer: 4
-  m_SortingOrder: 7
+  m_SortingOrder: 9
   m_Sprite: {fileID: 4729606205655721961, guid: 6eaf34ad055e77149a05c8a4cb0e39cf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -181,7 +181,7 @@ MonoBehaviour:
   hurtSFX: {fileID: 0}
   dieSFX: {fileID: 0}
   jumpSFX: {fileID: 8300000, guid: 685686981830c2e439a66fc8cfba9e24, type: 3}
-  footstepSFX: {fileID: 8300000, guid: a61bcaeb910a0894bac26103307aa630, type: 3}
+  footstepSFX: {fileID: 8300000, guid: 56c89928d3ee4324c9ebb980a346afdd, type: 3}
 --- !u!95 &7587498333773323148
 Animator:
   serializedVersion: 7

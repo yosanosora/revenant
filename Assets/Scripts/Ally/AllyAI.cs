@@ -12,6 +12,7 @@ public class AllyAI : MonoBehaviour
     public float moveSpeed = 3f;
     public float followDistance = 3f;
     public float sightRange = 8f;
+    public float teleportDistance = 15f;
 
     [Header("Combat")]
     public float attackRange = 1.5f;
@@ -103,6 +104,16 @@ public class AllyAI : MonoBehaviour
 
         if (currentState == AllyState.Dead || currentState == AllyState.Stunned || playerTarget == null) return;
 
+        float distToPlayer = Vector2.Distance(transform.position, playerTarget.position);
+        
+        if (distToPlayer > teleportDistance)
+        {
+            transform.position = playerTarget.position;
+            ChangeState(AllyState.Idle);
+            currentEnemyTarget = null;
+            return;
+        }
+
         FindNearestEnemy();
 
         if (currentEnemyTarget != null)
@@ -121,8 +132,6 @@ public class AllyAI : MonoBehaviour
         }
         else
         {
-            float distToPlayer = Vector2.Distance(transform.position, playerTarget.position);
-
             if (distToPlayer > followDistance)
             {
                 ChangeState(AllyState.Walk);
@@ -209,8 +218,8 @@ public class AllyAI : MonoBehaviour
         else if (currentState == AllyState.Dead)
         {
             isAttacking = false;
-            anim.SetBool("isMoving", false);
             anim.ResetTrigger("Attack");
+            if (anim != null) anim.SetBool("isDead", true);
             rb.linearVelocity = Vector2.zero;
             this.enabled = false;
         }

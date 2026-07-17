@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KnightIntermediate
   m_EditorClassIdentifier: 
   enemyName: Knight Intermediate
-  baseHP: 120
+  baseHP: 100
   baseAttack: 20
   baseDefense: 8
   baseSpeed: 5

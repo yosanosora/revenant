@@ -11,6 +11,7 @@ public class EnemyXP : MonoBehaviour
 
     public void DistributeXP()
     {
+        if (setup == null) return;
         int level = setup.GetLevel();
         bool isBoss = setup.IsBoss();
         bool isTutorial = setup.IsTutorial();

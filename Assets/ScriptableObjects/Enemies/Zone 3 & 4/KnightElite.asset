@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KnightElite
   m_EditorClassIdentifier: 
   enemyName: Knight Elite
-  baseHP: 140
+  baseHP: 120
   baseAttack: 30
   baseDefense: 9
   baseSpeed: 5

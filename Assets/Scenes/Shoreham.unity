@@ -16050,6 +16050,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 25ff6b117bc9373439ae26a137a0ed8e, type: 2}
   - {fileID: 11400000, guid: 025a973c5d1c76b45ba75582b4d4f4ff, type: 2}
   - {fileID: 11400000, guid: 3e79040a0c8791749bb596fe93a05953, type: 2}
+  - {fileID: 11400000, guid: edcdede3c17959247b3c1de6a07110ac, type: 2}
+  - {fileID: 11400000, guid: cf20297fb67707a40abbe32b7462d0ce, type: 2}
   interactionRadius: 2.5
   interactionPromptIcon: {fileID: 0}
 --- !u!1 &1986851605

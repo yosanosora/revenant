@@ -137,6 +137,8 @@ public class HealthSystem : MonoBehaviour
 
     private void SetStunState(bool isStunned)
     {
+        if (isDead) return;
+
         PlayerController pc = GetComponent<PlayerController>();
         if (pc != null) pc.isStunned = isStunned;
 
@@ -167,9 +169,19 @@ public class HealthSystem : MonoBehaviour
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
         if (rb != null) rb.linearVelocity = Vector2.zero;
 
-        GetComponent<Animator>().SetBool("isDead", true);
+        Animator anim = GetComponent<Animator>();
+        Debug.Log($"[{gameObject.name}] Die() dipanggil. Mengatur isDead ke true di Animator...");
+        if (anim != null) 
+        {
+            anim.SetBool("isDead", true);
+            Debug.Log($"[{gameObject.name}] isDead berhasil diset ke true. Status current isDead: {anim.GetBool("isDead")}");
+        }
+        else
+        {
+            Debug.LogError($"[{gameObject.name}] Animator TIDAK DITEMUKAN saat mati!");
+        }
 
-        if (gameObject.CompareTag("Player"))
+        if (gameObject.CompareTag("Player") || gameObject.CompareTag("Ally"))
         {
             PlayerController controller = GetComponent<PlayerController>();
             if (controller != null) controller.enabled = false;
@@ -177,7 +189,7 @@ public class HealthSystem : MonoBehaviour
             Combat combat = GetComponent<Combat>();
             if (combat != null) combat.enabled = false;
 
-            if (GameOverManager.Instance != null)
+            if (gameObject.CompareTag("Player") && GameOverManager.Instance != null)
             {
                 GameOverManager.Instance.TriggerGameOver();
             }
@@ -198,6 +210,13 @@ public class HealthSystem : MonoBehaviour
         
         PlayerController controller = GetComponent<PlayerController>();
         if (controller != null) controller.enabled = true;
+
+        AllyAI ally = GetComponent<AllyAI>();
+        if (ally != null) 
+        {
+            ally.enabled = true;
+            ally.ChangeState(AllyAI.AllyState.Idle);
+        }
 
         Combat combat = GetComponent<Combat>();
         if (combat != null) combat.enabled = true;

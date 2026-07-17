@@ -49,13 +49,13 @@ MonoBehaviour:
   alliesToSpawn:
   - characterName: Alden
     allyPrefab: {fileID: 7717714240797116967, guid: 5619116d17c5df74b87478da47979121, type: 3}
-    requiredFlag: 
+    requiredFlag: Alden_Joined
   - characterName: Eleanor
     allyPrefab: {fileID: 2030842769899703459, guid: 2e4f772f2e1d41d4587e57ef4ffaf346, type: 3}
-    requiredFlag: 
+    requiredFlag: Eleanor_Joined
   - characterName: Klaudia
     allyPrefab: {fileID: 8304475019249432131, guid: 53bef134493fa064a9ca4b53f4c68651, type: 3}
-    requiredFlag: 
+    requiredFlag: Klaudia_Joined
   defaultSpawnName: PlayerSpawnPoint1
   isEditorDefaultSpawn: 0
 --- !u!114 &3165050300660000526

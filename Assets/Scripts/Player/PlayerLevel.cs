@@ -15,6 +15,7 @@ public class PlayerLevel : MonoBehaviour
 
     public float GetXPRequired()
     {
+        if (stats == null) return 999999f;
         return 50f * Mathf.Pow(stats.level, 1.5f);
     }
 
@@ -49,7 +50,14 @@ public class PlayerLevel : MonoBehaviour
         HealthSystem health = GetComponent<HealthSystem>();
         if (health != null)
         {
-            health.currentHP = health.GetMaxHP();
+            if (health.currentHP <= 0) 
+            {
+                health.Revive(1f);
+            }
+            else 
+            {
+                health.currentHP = health.GetMaxHP();
+            }
         }
 
         ManaSystem mana = GetComponent<ManaSystem>();

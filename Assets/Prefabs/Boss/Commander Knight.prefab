@@ -615,7 +615,7 @@ MonoBehaviour:
   hurtSFX: {fileID: 0}
   dieSFX: {fileID: 0}
   jumpSFX: {fileID: 0}
-  footstepSFX: {fileID: 8300000, guid: a61bcaeb910a0894bac26103307aa630, type: 3}
+  footstepSFX: {fileID: 8300000, guid: 56c89928d3ee4324c9ebb980a346afdd, type: 3}
 --- !u!61 &2128211944304783589
 BoxCollider2D:
   m_ObjectHideFlags: 0

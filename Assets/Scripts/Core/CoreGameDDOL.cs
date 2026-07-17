@@ -57,6 +57,11 @@ public class CoreGameDDOL : MonoBehaviour
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         UpdateCanvasVisibility(scene.name);
+        
+        if (UIReferences.instance != null && UIReferences.instance.loadingPanel != null)
+        {
+            UIReferences.instance.loadingPanel.SetActive(false);
+        }
     }
 
     private void UpdateCanvasVisibility(string sceneName)
