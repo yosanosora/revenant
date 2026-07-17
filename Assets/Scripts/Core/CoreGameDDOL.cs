@@ -77,6 +77,10 @@ public class CoreGameDDOL : MonoBehaviour
             if (isMenuScene)
             {
                 DestroyGameplayObjects();
+                if (MusicManager.Instance != null)
+                {
+                    MusicManager.Instance.StopMusic();
+                }
             }
         }
     }

@@ -20,22 +20,25 @@ public class GameOverManager : MonoBehaviour
     public float uiFadeDuration = 1.0f;
 
     private Coroutine flowCoroutine;
+    private Coroutine fadeCoroutine;
 
     private void Awake()
     {
         if (Instance == null)
         {
             Instance = this;
-            // Sembunyikan panel menggunakan CanvasGroup agar GameObject tetap aktif untuk menjalankan Coroutine
+            if (gameOverPanel != null && gameOverCanvasGroup == null)
+            {
+                gameOverCanvasGroup = gameOverPanel.GetComponent<CanvasGroup>();
+                if (gameOverCanvasGroup == null)
+                    gameOverCanvasGroup = gameOverPanel.AddComponent<CanvasGroup>();
+            }
+
             if (gameOverCanvasGroup != null)
             {
                 gameOverCanvasGroup.alpha = 0f;
                 gameOverCanvasGroup.interactable = false;
                 gameOverCanvasGroup.blocksRaycasts = false;
-            }
-            else if (gameOverPanel != null)
-            {
-                gameOverPanel.SetActive(false);
             }
         }
         else
@@ -56,16 +59,41 @@ public class GameOverManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // Reset status panel game over ketika scene baru dimuat (misal setelah restart)
+        if (flowCoroutine != null)
+        {
+            StopCoroutine(flowCoroutine);
+            flowCoroutine = null;
+        }
+
+        if (fadeCoroutine != null)
+        {
+            if (gameObject.activeInHierarchy) StopCoroutine(fadeCoroutine);
+            else if (CoreGameDDOL.instance != null) CoreGameDDOL.instance.StopCoroutine(fadeCoroutine);
+            fadeCoroutine = null;
+        }
+
+        // Jika kita masuk ke scene tanpa Loading/Fade, pastikan alpha dipaksa ke 0 agar tidak nyangkut
+        if (UIReferences.instance != null && UIReferences.instance.fadePanel != null)
+        {
+            CanvasGroup fadeCG = UIReferences.instance.fadePanel.GetComponent<CanvasGroup>();
+            if (fadeCG != null && fadeCG.alpha > 0f)
+            {
+                // Biarkan coroutine perlahan mengubahnya ke 0
+            }
+        }
+
+        if (gameOverPanel != null && gameOverCanvasGroup == null)
+        {
+            gameOverCanvasGroup = gameOverPanel.GetComponent<CanvasGroup>();
+            if (gameOverCanvasGroup == null)
+                gameOverCanvasGroup = gameOverPanel.AddComponent<CanvasGroup>();
+        }
+
         if (gameOverCanvasGroup != null)
         {
             gameOverCanvasGroup.alpha = 0f;
             gameOverCanvasGroup.interactable = false;
             gameOverCanvasGroup.blocksRaycasts = false;
-        }
-        else if (gameOverPanel != null)
-        {
-            gameOverPanel.SetActive(false);
         }
 
         // Hidupkan kembali Player dan Ally jika mereka mati agar tidak terbaring/tidur saat restart
@@ -102,7 +130,14 @@ public class GameOverManager : MonoBehaviour
         }
 
         // Fade out layar hitam agar game kembali terlihat secara perlahan
-        StartCoroutine(FadeScreenIn());
+        if (gameObject.activeInHierarchy)
+        {
+            fadeCoroutine = StartCoroutine(FadeScreenIn());
+        }
+        else if (CoreGameDDOL.instance != null)
+        {
+            fadeCoroutine = CoreGameDDOL.instance.StartCoroutine(FadeScreenIn());
+        }
     }
 
     private void Update()

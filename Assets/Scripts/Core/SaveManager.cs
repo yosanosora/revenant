@@ -172,6 +172,7 @@ public class SaveManager : MonoBehaviour
         string json = File.ReadAllText(saveFilePath);
         SaveData data = JsonUtility.FromJson<SaveData>(json);
 
+        Time.timeScale = 1f; // Pastikan waktu berjalan kembali saat memuat game
         StartCoroutine(LoadProcess(data));
     }
 

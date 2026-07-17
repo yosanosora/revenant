@@ -104,6 +104,9 @@ public class AllyAI : MonoBehaviour
 
         if (currentState == AllyState.Dead || currentState == AllyState.Stunned || playerTarget == null) return;
 
+        SkillCaster sc = GetComponent<SkillCaster>();
+        if (sc != null && sc.isCasting) return;
+
         float distToPlayer = Vector2.Distance(transform.position, playerTarget.position);
         
         if (distToPlayer > teleportDistance)
@@ -191,6 +194,9 @@ public class AllyAI : MonoBehaviour
 
     void FaceTarget(Vector2 targetPos)
     {
+        SkillCaster sc = GetComponent<SkillCaster>();
+        if (sc != null && sc.isCasting) return;
+
         Vector2 direction = (targetPos - (Vector2)transform.position).normalized;
         if (direction.x > 0.01f)
             transform.localScale = new Vector3(Mathf.Abs(originalScale.x), originalScale.y, originalScale.z);

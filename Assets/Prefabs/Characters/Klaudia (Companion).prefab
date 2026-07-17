@@ -71,6 +71,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6122690128153957888}
+  - component: {fileID: 8819422269433745586}
   - component: {fileID: 7367696155669903284}
   - component: {fileID: 4470782551379665052}
   - component: {fileID: 1069879776996521221}
@@ -106,6 +107,23 @@ Transform:
   - {fileID: 746768987236006936}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8819422269433745586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8304475019249432131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb8ebe1c1e2be4245befd9047506915c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skills:
+  - skillData: {fileID: 11400000, guid: f5d8c735b6bce2845ba60d27ab642d14, type: 2}
+    currentCooldown: 0
+  isPlayer: 0
+  isCasting: 0
 --- !u!212 &7367696155669903284
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -178,7 +196,7 @@ MonoBehaviour:
   hurtSFX: {fileID: 0}
   dieSFX: {fileID: 0}
   jumpSFX: {fileID: 0}
-  footstepSFX: {fileID: 8300000, guid: a61bcaeb910a0894bac26103307aa630, type: 3}
+  footstepSFX: {fileID: 8300000, guid: e4a04772463d2434ca82050116bcd2ea, type: 3}
 --- !u!50 &1069879776996521221
 Rigidbody2D:
   serializedVersion: 5

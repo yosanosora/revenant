@@ -209,7 +209,18 @@ public class HealthSystem : MonoBehaviour
         currentHP = GetMaxHP() * percentage;
         
         PlayerController controller = GetComponent<PlayerController>();
-        if (controller != null) controller.enabled = true;
+        if (controller != null) 
+        {
+            controller.enabled = true;
+            controller.isStunned = false;
+            controller.EndAttack();
+        }
+
+        SkillCaster sc = GetComponent<SkillCaster>();
+        if (sc != null)
+        {
+            sc.OnSkillAnimationEnd();
+        }
 
         AllyAI ally = GetComponent<AllyAI>();
         if (ally != null) 

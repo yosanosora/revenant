@@ -70,11 +70,16 @@ public class PlayerController : MonoBehaviour
 
         moveInput = Input.GetAxis("Horizontal");
 
-        if (moveInput > 0) transform.localScale = new Vector3(1, 1, 1);
-        else if (moveInput < 0) transform.localScale = new Vector3(-1, 1, 1);
+        SkillCaster sc = GetComponent<SkillCaster>();
+        bool isCasting = sc != null && sc.isCasting;
 
+        if (!isCasting && !isAttacking)
+        {
+            if (moveInput > 0) transform.localScale = new Vector3(1, 1, 1);
+            else if (moveInput < 0) transform.localScale = new Vector3(-1, 1, 1);
+        }
 
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        if (Input.GetKeyDown(KeyCode.Space) && isGrounded && !isCasting)
         {
             GetComponent<CharacterSFX>().PlayJump();
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
@@ -108,6 +113,14 @@ public class PlayerController : MonoBehaviour
         if (isAttacking)
         {
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            return;
+        }
+
+        SkillCaster sc = GetComponent<SkillCaster>();
+        if (sc != null && sc.isCasting)
+        {
+            // Do not override x velocity here, as some skills (e.g. DashAttack) need to move the player.
+            // Just don't apply regular movement.
             return;
         }
 

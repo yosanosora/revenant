@@ -17,6 +17,9 @@ public class SkillCaster : MonoBehaviour
     public List<CharacterSkill> skills = new List<CharacterSkill>(4);
 
     public bool isPlayer = false;
+    
+    [HideInInspector]
+    public bool isCasting = false;
 
     private Animator anim;
     private ManaSystem mana;
@@ -128,6 +131,10 @@ public class SkillCaster : MonoBehaviour
     {
         Debug.Log($"{gameObject.name} mulai mempersiapkan {skillName}!");
 
+        isCasting = true;
+        Rigidbody2D rb = GetComponent<Rigidbody2D>();
+        if (rb != null) rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+        
         // Simpan data skill ini untuk dieksekusi saat Animation Event terpanggil
         pendingSkillName = skillName;
         pendingSkillDamage = baseDmg;
@@ -140,19 +147,33 @@ public class SkillCaster : MonoBehaviour
     }
 
     /// <summary>
-    /// Fungsi ini WAJIB dipanggil dari Jendela Animation (Add Animation Event)
-    /// tepat pada frame di mana karakter mengayunkan pedang / memukul.
+    /// Fungsi ini dipanggil dari Animation Event. Bisa diisi String (e.g. "DashAttack") untuk aksi modular.
     /// </summary>
-    public void OnSkillAnimationEvent()
+    public void OnSkillAnimationEvent(string actionType)
     {
-        if (string.IsNullOrEmpty(pendingSkillName)) return;
+        // Jika parameter string dikosongkan, gunakan nama skill lama sbg fallback
+        string actionToExecute = string.IsNullOrEmpty(actionType) ? pendingSkillName : actionType;
 
-        Debug.Log($"[Animation Event] Mengeksekusi damage fisik untuk {pendingSkillName}!");
+        if (string.IsNullOrEmpty(actionToExecute)) return;
+
+        Debug.Log($"[Animation Event] Mengeksekusi aksi: {actionToExecute}!");
         
         // Delegasikan ke Script Logika Fisiknya
-        SkillActions.Execute(this, pendingSkillName, pendingSkillDamage, stats, anim, combat);
+        SkillActions.Execute(this, actionToExecute, pendingSkillDamage, stats, anim, combat);
         
-        // Kosongkan agar tidak terpanggil dua kali
+        // Jika kita menggunakan fallback (actionType kosong), kosongkan pending agar tidak double
+        if (string.IsNullOrEmpty(actionType))
+        {
+            pendingSkillName = "";
+        }
+    }
+
+    /// <summary>
+    /// Panggil di frame terakhir animasi skill (Animation Event) untuk melepas lock pergerakan.
+    /// </summary>
+    public void OnSkillAnimationEnd()
+    {
+        isCasting = false;
         pendingSkillName = "";
     }
 }

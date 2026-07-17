@@ -15,5 +15,5 @@ MonoBehaviour:
   enemyName: King Goblin
   baseHP: 400
   baseAttack: 25
-  baseDefense: 9
+  baseDefense: 8
   baseSpeed: 5

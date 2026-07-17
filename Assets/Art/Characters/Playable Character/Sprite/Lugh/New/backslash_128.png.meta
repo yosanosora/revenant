@@ -259,12 +259,12 @@ TextureImporter:
       name: backslash_128_0
       rect:
         serializedVersion: 2
-        x: 51
-        y: 416
-        width: 35
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 52
+        y: 417
+        width: 33
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -281,12 +281,12 @@ TextureImporter:
       name: backslash_128_1
       rect:
         serializedVersion: 2
-        x: 178
-        y: 417
-        width: 54
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 179
+        y: 418
+        width: 52
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -303,12 +303,12 @@ TextureImporter:
       name: backslash_128_2
       rect:
         serializedVersion: 2
-        x: 291
-        y: 417
-        width: 68
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 292
+        y: 418
+        width: 66
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -325,12 +325,12 @@ TextureImporter:
       name: backslash_128_3
       rect:
         serializedVersion: 2
-        x: 416
-        y: 417
-        width: 69
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 417
+        y: 418
+        width: 67
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -347,12 +347,12 @@ TextureImporter:
       name: backslash_128_4
       rect:
         serializedVersion: 2
-        x: 543
-        y: 417
-        width: 42
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 544
+        y: 418
+        width: 40
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -369,12 +369,12 @@ TextureImporter:
       name: backslash_128_5
       rect:
         serializedVersion: 2
-        x: 679
-        y: 417
-        width: 34
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 680
+        y: 418
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -391,12 +391,12 @@ TextureImporter:
       name: backslash_128_6
       rect:
         serializedVersion: 2
-        x: 817
-        y: 417
-        width: 33
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 818
+        y: 418
+        width: 31
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -413,12 +413,12 @@ TextureImporter:
       name: backslash_128_7
       rect:
         serializedVersion: 2
-        x: 941
-        y: 417
-        width: 28
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 942
+        y: 418
+        width: 26
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -435,12 +435,12 @@ TextureImporter:
       name: backslash_128_8
       rect:
         serializedVersion: 2
-        x: 1055
-        y: 417
-        width: 43
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1056
+        y: 418
+        width: 41
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -457,12 +457,12 @@ TextureImporter:
       name: backslash_128_9
       rect:
         serializedVersion: 2
-        x: 1184
-        y: 417
-        width: 62
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1185
+        y: 418
+        width: 60
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -479,12 +479,12 @@ TextureImporter:
       name: backslash_128_10
       rect:
         serializedVersion: 2
-        x: 1325
-        y: 417
-        width: 70
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1326
+        y: 418
+        width: 68
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -501,12 +501,12 @@ TextureImporter:
       name: backslash_128_11
       rect:
         serializedVersion: 2
-        x: 1462
-        y: 417
-        width: 61
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1463
+        y: 418
+        width: 59
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -523,12 +523,12 @@ TextureImporter:
       name: backslash_128_12
       rect:
         serializedVersion: 2
-        x: 1590
-        y: 417
-        width: 61
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1591
+        y: 418
+        width: 59
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -545,12 +545,12 @@ TextureImporter:
       name: backslash_128_13
       rect:
         serializedVersion: 2
-        x: 51
-        y: 289
-        width: 57
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 52
+        y: 290
+        width: 55
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -567,12 +567,12 @@ TextureImporter:
       name: backslash_128_14
       rect:
         serializedVersion: 2
-        x: 172
-        y: 289
-        width: 62
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 173
+        y: 290
+        width: 60
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -589,12 +589,12 @@ TextureImporter:
       name: backslash_128_15
       rect:
         serializedVersion: 2
-        x: 266
-        y: 289
-        width: 65
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 267
+        y: 290
+        width: 63
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -611,19 +611,19 @@ TextureImporter:
       name: backslash_128_16
       rect:
         serializedVersion: 2
-        x: 395
-        y: 289
-        width: 70
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 396
+        y: 290
+        width: 68
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 957626ac508cc8030800000000000000
+      spriteID: 6985bdaa5bb9dab4d91e0cdb4a0ce915
       internalID: 3498390937755871065
       vertices: []
       indices: 
@@ -633,19 +633,19 @@ TextureImporter:
       name: backslash_128_17
       rect:
         serializedVersion: 2
-        x: 542
-        y: 289
-        width: 51
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 543
+        y: 290
+        width: 49
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7606ce7ae9a518fe0800000000000000
+      spriteID: dcd5b84ad1ac5c94f81970ee72be550f
       internalID: -1188569189180481433
       vertices: []
       indices: 
@@ -655,19 +655,19 @@ TextureImporter:
       name: backslash_128_18
       rect:
         serializedVersion: 2
-        x: 682
-        y: 289
-        width: 39
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 683
+        y: 290
+        width: 37
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93d38f347f2fb38c0800000000000000
+      spriteID: baa0a338b44e8a04b949fbae71990051
       internalID: -4018351098686849735
       vertices: []
       indices: 
@@ -677,19 +677,19 @@ TextureImporter:
       name: backslash_128_19
       rect:
         serializedVersion: 2
-        x: 807
-        y: 289
-        width: 39
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 808
+        y: 290
+        width: 37
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 081664aee9f1e7d90800000000000000
+      spriteID: e51ce2dc64233044cb5f5479d3d0f161
       internalID: -7098201195293548160
       vertices: []
       indices: 
@@ -699,19 +699,19 @@ TextureImporter:
       name: backslash_128_20
       rect:
         serializedVersion: 2
-        x: 940
-        y: 289
-        width: 40
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 941
+        y: 290
+        width: 38
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 15b155ee39975e2f0800000000000000
+      spriteID: 2b6b45cbc9b56bc4485d649677b8b1b8
       internalID: -944214870598542511
       vertices: []
       indices: 
@@ -721,19 +721,19 @@ TextureImporter:
       name: backslash_128_21
       rect:
         serializedVersion: 2
-        x: 1064
-        y: 289
-        width: 44
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1065
+        y: 290
+        width: 42
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7fe4a7f7ba5d2aeb0800000000000000
+      spriteID: 47f029dfc1ff31949bb0b5389d095f0b
       internalID: -4709967327721271561
       vertices: []
       indices: 
@@ -743,19 +743,19 @@ TextureImporter:
       name: backslash_128_22
       rect:
         serializedVersion: 2
-        x: 1163
-        y: 289
-        width: 67
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1164
+        y: 290
+        width: 65
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c9e3ca5cff7adffb0800000000000000
+      spriteID: ead952821b404ba4186f9c7c5d6c44a4
       internalID: -4612345726382621028
       vertices: []
       indices: 
@@ -765,19 +765,19 @@ TextureImporter:
       name: backslash_128_23
       rect:
         serializedVersion: 2
-        x: 1307
-        y: 287
-        width: 71
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1308
+        y: 288
+        width: 69
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 20ef5b2c7884d20d0800000000000000
+      spriteID: 52f7a3825bf8a6a40abc6aac325469ad
       internalID: -3446018391944069630
       vertices: []
       indices: 
@@ -787,19 +787,19 @@ TextureImporter:
       name: backslash_128_24
       rect:
         serializedVersion: 2
-        x: 1459
-        y: 286
-        width: 47
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1460
+        y: 287
+        width: 45
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 957d77c42a167fac0800000000000000
+      spriteID: d88d6c5137e304345819571b9d247e0c
       internalID: -3821478409105057959
       vertices: []
       indices: 
@@ -809,19 +809,19 @@ TextureImporter:
       name: backslash_128_25
       rect:
         serializedVersion: 2
-        x: 1587
-        y: 289
-        width: 47
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1588
+        y: 290
+        width: 45
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c5f9c2cb1360c5c0800000000000000
+      spriteID: f976d5f7340a60f478959e944f9b568e
       internalID: -4197245881826019904
       vertices: []
       indices: 
@@ -831,19 +831,19 @@ TextureImporter:
       name: backslash_128_26
       rect:
         serializedVersion: 2
-        x: 42
-        y: 160
-        width: 31
-        height: 56
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 43
+        y: 161
+        width: 29
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b4447d489f369aaf0800000000000000
+      spriteID: 4212a94cf649244498a9b98960fac215
       internalID: -384666369836759989
       vertices: []
       indices: 
@@ -853,19 +853,19 @@ TextureImporter:
       name: backslash_128_27
       rect:
         serializedVersion: 2
-        x: 155
-        y: 160
-        width: 52
-        height: 56
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 156
+        y: 161
+        width: 50
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c7cd88d00e7877820800000000000000
+      spriteID: 4a1149557de61e9499dc7e2599bda1bc
       internalID: 2915948680115182716
       vertices: []
       indices: 
@@ -875,19 +875,19 @@ TextureImporter:
       name: backslash_128_28
       rect:
         serializedVersion: 2
-        x: 283
-        y: 160
-        width: 71
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 284
+        y: 161
+        width: 69
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a9bd3ebb2973cbbe0800000000000000
+      spriteID: fa6a9ca6df0b3fd4b8006f771722caf8
       internalID: -1460231075817858150
       vertices: []
       indices: 
@@ -897,19 +897,19 @@ TextureImporter:
       name: backslash_128_29
       rect:
         serializedVersion: 2
-        x: 439
-        y: 160
-        width: 43
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 440
+        y: 161
+        width: 41
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6d564d4377e463440800000000000000
+      spriteID: b250a1293100f5a4ba416aae58bdf26b
       internalID: 4915202317215884758
       vertices: []
       indices: 
@@ -919,19 +919,19 @@ TextureImporter:
       name: backslash_128_30
       rect:
         serializedVersion: 2
-        x: 568
-        y: 160
-        width: 26
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 569
+        y: 161
+        width: 24
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f61122bfa7cb849b0800000000000000
+      spriteID: 9ea16adab7482b749ad81118af47f870
       internalID: -5095615741984370321
       vertices: []
       indices: 
@@ -941,19 +941,19 @@ TextureImporter:
       name: backslash_128_31
       rect:
         serializedVersion: 2
-        x: 596
-        y: 170
-        width: 16
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 597
+        y: 171
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2b2b39e7a879d51e0800000000000000
+      spriteID: 578b4253d3ecdea448f22246b427db76
       internalID: -2207441621256785230
       vertices: []
       indices: 
@@ -963,19 +963,19 @@ TextureImporter:
       name: backslash_128_32
       rect:
         serializedVersion: 2
-        x: 696
-        y: 160
-        width: 26
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 697
+        y: 161
+        width: 24
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 75e2ceed3f730d280800000000000000
+      spriteID: 65360c5cfb879134ea41d8c1c880a594
       internalID: -9020648533066502569
       vertices: []
       indices: 
@@ -985,19 +985,19 @@ TextureImporter:
       name: backslash_128_33
       rect:
         serializedVersion: 2
-        x: 816
-        y: 160
-        width: 31
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 817
+        y: 161
+        width: 29
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d94027584c81b68e0800000000000000
+      spriteID: 5c601e18afa275242999fa5388626671
       internalID: -1699237202070731619
       vertices: []
       indices: 
@@ -1007,19 +1007,19 @@ TextureImporter:
       name: backslash_128_34
       rect:
         serializedVersion: 2
-        x: 954
-        y: 160
-        width: 24
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 955
+        y: 161
+        width: 22
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5f39d398c1077abe0800000000000000
+      spriteID: 5094e86e743522f4eb59eaeaefc74400
       internalID: -1466079885821897739
       vertices: []
       indices: 
@@ -1029,19 +1029,19 @@ TextureImporter:
       name: backslash_128_35
       rect:
         serializedVersion: 2
-        x: 1079
-        y: 160
-        width: 45
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1080
+        y: 161
+        width: 43
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a4d30eda022d73fd0800000000000000
+      spriteID: f3a8ac0ff6c7b784fbd42a9902324fe8
       internalID: -2362188441734595254
       vertices: []
       indices: 
@@ -1051,19 +1051,19 @@ TextureImporter:
       name: backslash_128_36
       rect:
         serializedVersion: 2
-        x: 1172
-        y: 156
-        width: 80
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1173
+        y: 157
+        width: 78
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fa84ed63c665600b0800000000000000
+      spriteID: e63e7a68f63405b46b2efe6309929cd5
       internalID: -5762823650396976977
       vertices: []
       indices: 
@@ -1073,19 +1073,19 @@ TextureImporter:
       name: backslash_128_37
       rect:
         serializedVersion: 2
-        x: 1295
-        y: 157
-        width: 60
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1296
+        y: 158
+        width: 58
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b1129c62cd9ab7dd0800000000000000
+      spriteID: 0b982bff5e944b54585bfe75548d0cbd
       internalID: -2487207606183452389
       vertices: []
       indices: 
@@ -1095,19 +1095,19 @@ TextureImporter:
       name: backslash_128_38
       rect:
         serializedVersion: 2
-        x: 1423
-        y: 160
-        width: 60
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1424
+        y: 161
+        width: 58
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: deb1700296e774070800000000000000
+      spriteID: ced20c4a2d91a1148963828b192121d1
       internalID: 8090574245568388077
       vertices: []
       indices: 
@@ -1117,19 +1117,19 @@ TextureImporter:
       name: backslash_128_39
       rect:
         serializedVersion: 2
-        x: 1552
-        y: 160
-        width: 59
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1553
+        y: 161
+        width: 57
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e37df533f288a28d0800000000000000
+      spriteID: e643921d39e498f49a4a4a7f9533cd46
       internalID: -2870332076188510402
       vertices: []
       indices: 
@@ -1139,19 +1139,19 @@ TextureImporter:
       name: backslash_128_40
       rect:
         serializedVersion: 2
-        x: 20
-        y: 33
-        width: 57
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 21
+        y: 34
+        width: 55
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c1daaea752bc96150800000000000000
+      spriteID: 10aef6ac3e410984d854fdbbb1890ae7
       internalID: 5866443351463210268
       vertices: []
       indices: 
@@ -1161,19 +1161,19 @@ TextureImporter:
       name: backslash_128_41
       rect:
         serializedVersion: 2
-        x: 150
-        y: 33
-        width: 62
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 151
+        y: 34
+        width: 60
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c6077583a60be0610800000000000000
+      spriteID: ed0291ff2674b9142aa6f2e533a8811d
       internalID: 1589401688766640236
       vertices: []
       indices: 
@@ -1183,19 +1183,19 @@ TextureImporter:
       name: backslash_128_42
       rect:
         serializedVersion: 2
-        x: 309
-        y: 33
-        width: 65
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 310
+        y: 34
+        width: 63
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93e7711c44ae68600800000000000000
+      spriteID: ce23552ea2116934092231ec959d98fb
       internalID: 470320792125013561
       vertices: []
       indices: 
@@ -1205,19 +1205,19 @@ TextureImporter:
       name: backslash_128_43
       rect:
         serializedVersion: 2
-        x: 431
-        y: 33
-        width: 70
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 432
+        y: 34
+        width: 68
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fe8bd091ab585b620800000000000000
+      spriteID: 072a88259ca852948bb69aaa4a21f91a
       internalID: 2789282578556631279
       vertices: []
       indices: 
@@ -1227,19 +1227,19 @@ TextureImporter:
       name: backslash_128_44
       rect:
         serializedVersion: 2
-        x: 559
-        y: 33
-        width: 51
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 34
+        width: 49
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ed5a522a9fd0c6c20800000000000000
+      spriteID: f4bcb16cab01e1741b592250b9f566c1
       internalID: 3200948800971974110
       vertices: []
       indices: 
@@ -1249,19 +1249,19 @@ TextureImporter:
       name: backslash_128_45
       rect:
         serializedVersion: 2
-        x: 687
-        y: 33
-        width: 39
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 688
+        y: 34
+        width: 37
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7c30b2f9e3799bc40800000000000000
+      spriteID: e141b1beabeedeb4a8417858b8c55f28
       internalID: 5528616312788157383
       vertices: []
       indices: 
@@ -1271,19 +1271,19 @@ TextureImporter:
       name: backslash_128_46
       rect:
         serializedVersion: 2
-        x: 818
-        y: 33
-        width: 39
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 819
+        y: 34
+        width: 37
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 25ad2175a5a1567b0800000000000000
+      spriteID: a24bfcf4fd4c31549b1b07f1528b0f13
       internalID: -5231746416810730926
       vertices: []
       indices: 
@@ -1293,19 +1293,19 @@ TextureImporter:
       name: backslash_128_47
       rect:
         serializedVersion: 2
-        x: 940
-        y: 33
-        width: 41
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 941
+        y: 34
+        width: 39
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a762d66d07d0d1b00800000000000000
+      spriteID: b0c195cec89b29f468f438b38efa3ad4
       internalID: 800811087026792058
       vertices: []
       indices: 
@@ -1315,19 +1315,19 @@ TextureImporter:
       name: backslash_128_48
       rect:
         serializedVersion: 2
-        x: 1068
-        y: 33
-        width: 44
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1069
+        y: 34
+        width: 42
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9af7a6ce8f20278d0800000000000000
+      spriteID: 62ed9cd576a0c7c49bd7f04fd4888b94
       internalID: -2850212346030555223
       vertices: []
       indices: 
@@ -1337,19 +1337,19 @@ TextureImporter:
       name: backslash_128_49
       rect:
         serializedVersion: 2
-        x: 1202
-        y: 33
-        width: 67
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1203
+        y: 34
+        width: 65
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8a066334373a486e0800000000000000
+      spriteID: af8964c27a1afa449af326a3f38f214a
       internalID: -1836163032616116056
       vertices: []
       indices: 
@@ -1359,19 +1359,19 @@ TextureImporter:
       name: backslash_128_50
       rect:
         serializedVersion: 2
-        x: 1310
-        y: 31
-        width: 71
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1311
+        y: 32
+        width: 69
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a69ecbf0c885e1850800000000000000
+      spriteID: a9e420ab13a61674eab3c52193d2635a
       internalID: 6349609883221682538
       vertices: []
       indices: 
@@ -1381,19 +1381,19 @@ TextureImporter:
       name: backslash_128_51
       rect:
         serializedVersion: 2
-        x: 1438
-        y: 30
-        width: 47
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1439
+        y: 31
+        width: 45
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: af194720d740997b0800000000000000
+      spriteID: 2183d0eff1543eb428896f6afd3d64ea
       internalID: -5217133758373391878
       vertices: []
       indices: 
@@ -1403,19 +1403,19 @@ TextureImporter:
       name: backslash_128_52
       rect:
         serializedVersion: 2
-        x: 1566
-        y: 33
-        width: 47
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1567
+        y: 34
+        width: 45
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 758ec7f79bc1701e0800000000000000
+      spriteID: bb2cbffdcf49bfa42a345b52458f52b7
       internalID: -2231783507305371561
       vertices: []
       indices: 
@@ -1425,7 +1425,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1bd2544b0315717408b905deb2e63b31
     internalID: 0
     vertices: []
     indices: 

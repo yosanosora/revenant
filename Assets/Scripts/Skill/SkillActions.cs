@@ -10,7 +10,36 @@ public static class SkillActions
     {
         switch (skillName)
         {
-            // ================== LUGH SKILLS ==================
+            // ================== MODULAR ACTIONS ==================
+            case "MeleeHit":
+                ApplyMeleeHit(caster.transform, damage, combat);
+                break;
+            case "MeleeHitStep":
+                ApplyMeleeHit(caster.transform, damage, combat);
+                if (caster.GetComponent<Rigidbody2D>() != null)
+                {
+                    float facingDir = Mathf.Sign(caster.transform.localScale.x);
+                    caster.GetComponent<Rigidbody2D>().AddForce(new Vector2(facingDir * 300f, 0));
+                }
+                break;
+            case "DashAttack":
+                caster.StartCoroutine(DashLineAttackRoutine(caster.GetComponent<Rigidbody2D>(), caster.transform, damage, combat));
+                break;
+            case "AOEHit":
+                ApplyAOEDamage(caster.transform, damage, 3f, combat);
+                if (VFXManager.instance != null) VFXManager.instance.PlayHitVFX(caster.transform.position);
+                break;
+            case "HealParty":
+                ApplyPartyHeal(damage);
+                break;
+            case "BuffPartyAttack":
+                caster.StartCoroutine(BuffPartyRoutine(0.10f, 0f, 6f));
+                break;
+            case "BuffPartyDefense":
+                caster.StartCoroutine(BuffPartyRoutine(0f, 0.10f, 6f));
+                break;
+
+            // ================== LUGH SKILLS (Legacy Fallback) ==================
             case "Azure Tempest":
                 // 30 * Level, multi hit
                 caster.StartCoroutine(AzureTempestRoutine(caster.transform, damage, combat));
@@ -144,5 +173,62 @@ public static class SkillActions
 
         stats.buffAttack -= addedAtk;
         stats.buffDefense -= addedDef;
+    }
+
+    private static void ApplyMeleeHit(Transform casterPos, float damage, Combat combat)
+    {
+        float facingDir = Mathf.Sign(casterPos.localScale.x);
+        Vector2 boxCenter = (Vector2)casterPos.position + new Vector2(facingDir * 1.5f, 0.8f);
+        Collider2D[] enemies = Physics2D.OverlapBoxAll(boxCenter, new Vector2(3f, 2f), 0, enemyLayer);
+        
+        foreach(var e in enemies)
+        {
+            HealthSystem hp = e.GetComponent<HealthSystem>();
+            if (hp != null) hp.TakeDamage(damage, new Vector2(facingDir * 3f, 0));
+        }
+    }
+
+    private static void ApplyPartyHeal(float amount)
+    {
+        // Heal Player
+        if (PlayerSetup.instance != null)
+        {
+            HealthSystem hp = PlayerSetup.instance.GetComponent<HealthSystem>();
+            if (hp != null && hp.currentHP > 0) hp.Heal(amount);
+        }
+
+        // Heal Allies
+        AllySetup[] allies = Object.FindObjectsByType<AllySetup>(FindObjectsSortMode.None);
+        foreach (AllySetup ally in allies)
+        {
+            HealthSystem hp = ally.GetComponent<HealthSystem>();
+            if (hp != null && hp.currentHP > 0) hp.Heal(amount);
+        }
+    }
+
+    private static IEnumerator BuffPartyRoutine(float attackPct, float defPct, float duration)
+    {
+        // Buff Player
+        if (PlayerSetup.instance != null)
+        {
+            Stats s = PlayerSetup.instance.stats;
+            if (s != null)
+            {
+                PlayerSetup.instance.StartCoroutine(BuffRoutine(s, attackPct, defPct, duration));
+            }
+        }
+
+        // Buff Allies
+        AllySetup[] allies = Object.FindObjectsByType<AllySetup>(FindObjectsSortMode.None);
+        foreach (AllySetup ally in allies)
+        {
+            Stats s = ally.stats;
+            if (s != null)
+            {
+                ally.StartCoroutine(BuffRoutine(s, attackPct, defPct, duration));
+            }
+        }
+        
+        yield return null;
     }
 }

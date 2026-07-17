@@ -178,7 +178,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelUpSFX: {fileID: 8300000, guid: 6934405023a83cf468060178c6bef7d4, type: 3}
   attackSFX: {fileID: 8300000, guid: 2670533f98b94d0409ef98f0d2ca0f1b, type: 3}
-  hurtSFX: {fileID: 0}
+  hurtSFX: {fileID: 8300000, guid: c9f61a39716d60b4f9896b693cddc94a, type: 3}
   dieSFX: {fileID: 0}
   jumpSFX: {fileID: 8300000, guid: 685686981830c2e439a66fc8cfba9e24, type: 3}
   footstepSFX: {fileID: 8300000, guid: 56c89928d3ee4324c9ebb980a346afdd, type: 3}
@@ -221,11 +221,10 @@ MonoBehaviour:
     currentCooldown: 0
   - skillData: {fileID: 11400000, guid: 48d267eed2d970b4f8a94b8decfba7f1, type: 2}
     currentCooldown: 0
-  - skillData: {fileID: 11400000, guid: e344b1fdca233e745a70587cf8b63be9, type: 2}
-    currentCooldown: 0
   - skillData: {fileID: 11400000, guid: 62cdc5dac03ae1748adc94c535b0feb6, type: 2}
     currentCooldown: 0
   isPlayer: 1
+  isCasting: 0
 --- !u!114 &3419929162349032397
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -16,8 +16,8 @@ MonoBehaviour:
   icon: {fileID: 21300000, guid: 99c459e05085d8348bd935e4e3ed5108, type: 3}
   description: Dash forward with a swift, precise thrust that pierces through enemies
     in a straight line, dealing low damage
-  baseDamage: 15
-  manaCost: 5
+  baseDamage: 6
+  manaCost: 10
   cooldown: 4
   skillType: 1
   requiredLevel: 3
