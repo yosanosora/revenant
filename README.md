@@ -75,10 +75,12 @@ Open project di Unity dan jalankan di editor.
 
 ---
 
-## 👥 Team
+## 👥 Development Team
 
-* Developer: Your Name
-* Designer: Your Name
+* David Reinhardt 
+* Faiq Alveron
+* Revan Leofard
+* Yosan Celestria
 
 ---
 
